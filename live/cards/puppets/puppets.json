@@ -22352,6 +22352,174 @@
         "Journey to the West \u2014 Chapter 9: The White Dragon-Horse"
       ],
       "cut": true
+    },
+    "jttw-10-tiger-vanguard": {
+      "look": "Fierce striped Tiger Vanguard captain in ochre-and-iron Ming brigandine, roaring on Yellow Wind Ridge",
+      "size": 0.183,
+      "versions": [
+        "day"
+      ],
+      "parts": [
+        "body"
+      ],
+      "hinges": {},
+      "moves": {
+        "tilt": {
+          "_tilt": 6
+        }
+      },
+      "cycles": {},
+      "uses": [
+        "Journey to the West \u2014 Chapter 10: High Cloud Village"
+      ],
+      "cut": true
+    },
+    "jttw-10-hollow-tiger-coat": {
+      "look": "Hollow straw-stuffed striped tiger-coat decoy propped on a stick",
+      "size": 0.15,
+      "versions": [
+        "day"
+      ],
+      "parts": [
+        "body"
+      ],
+      "hinges": {},
+      "moves": {
+        "tilt": {
+          "_tilt": 6
+        }
+      },
+      "cycles": {},
+      "uses": [
+        "Journey to the West \u2014 Chapter 10: High Cloud Village"
+      ],
+      "cut": true
+    },
+    "jttw-10-silver-snort-ring": {
+      "look": "Shimmering silver cloud-ring snorted by the White Dragon-Horse",
+      "size": 0.024,
+      "versions": [
+        "day"
+      ],
+      "parts": [
+        "body"
+      ],
+      "hinges": {},
+      "moves": {
+        "tilt": {
+          "_tilt": 6
+        }
+      },
+      "cycles": {},
+      "uses": [
+        "Journey to the West \u2014 Chapter 10: High Cloud Village"
+      ],
+      "cut": true
+    },
+    "jttw-10-pigsy-wind-puff": {
+      "look": "Swirling blue-and-pearl wind-puff Pigsy turns into to zoom away",
+      "size": 0.085,
+      "versions": [
+        "day"
+      ],
+      "parts": [
+        "body"
+      ],
+      "hinges": {},
+      "moves": {
+        "tilt": {
+          "_tilt": 6
+        }
+      },
+      "cycles": {},
+      "uses": [
+        "Journey to the West \u2014 Chapter 10: High Cloud Village"
+      ],
+      "cut": true
+    },
+    "jttw-10-samadhi-gale-swirl": {
+      "look": "Roaring golden Samadhi Yellow Gale vortex of wind and sand",
+      "size": 0.3,
+      "versions": [
+        "day"
+      ],
+      "parts": [
+        "body"
+      ],
+      "hinges": {},
+      "moves": {
+        "tilt": {
+          "_tilt": 6
+        }
+      },
+      "cycles": {},
+      "uses": [
+        "Journey to the West \u2014 Chapter 10: High Cloud Village"
+      ],
+      "cut": true
+    },
+    "jttw-10-floral-quilt-flipped": {
+      "look": "Embroidered peony silk quilt flung high into the air",
+      "size": 0.13,
+      "versions": [
+        "day"
+      ],
+      "parts": [
+        "body"
+      ],
+      "hinges": {},
+      "moves": {
+        "tilt": {
+          "_tilt": 6
+        }
+      },
+      "cycles": {},
+      "uses": [
+        "Journey to the West \u2014 Chapter 10: High Cloud Village"
+      ],
+      "cut": true
+    },
+    "jttw-10-floral-quilt-tucked": {
+      "look": "Plump embroidered peony silk quilt mound tucked over a hidden sleeper",
+      "size": 0.05,
+      "versions": [
+        "day"
+      ],
+      "parts": [
+        "body"
+      ],
+      "hinges": {},
+      "moves": {
+        "tilt": {
+          "_tilt": 6
+        }
+      },
+      "cycles": {},
+      "uses": [
+        "Journey to the West \u2014 Chapter 10: High Cloud Village"
+      ],
+      "cut": true
+    },
+    "jttw-10-find-courtyard-cricket-jar": {
+      "look": "Hidden find: a green cricket peeking from a carved clay cricket jar",
+      "size": 0.03,
+      "versions": [
+        "day"
+      ],
+      "parts": [
+        "body"
+      ],
+      "hinges": {},
+      "moves": {
+        "tilt": {
+          "_tilt": 6
+        }
+      },
+      "cycles": {},
+      "uses": [
+        "Journey to the West \u2014 Chapter 10: High Cloud Village"
+      ],
+      "cut": true
     }
   },
   "jttw-01-waterfall-curtain": {
