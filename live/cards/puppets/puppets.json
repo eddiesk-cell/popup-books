@@ -23088,6 +23088,27 @@
       ],
       "cut": true
     },
+    "jttw-12-closed-temple-window": {
+      "look": "Carved Ming dark-rosewood closed double-leaf lattice temple window with paper panes",
+      "size": 0.15,
+      "versions": [
+        "day"
+      ],
+      "parts": [
+        "body"
+      ],
+      "hinges": {},
+      "moves": {
+        "tilt": {
+          "_tilt": 6
+        }
+      },
+      "cycles": {},
+      "uses": [
+        "Journey to the West \u2014 Chapter 12: Flowing-Sand River"
+      ],
+      "cut": true
+    },
     "jttw-12-guanyin-lotus-nimbus": {
       "look": "Glowing golden lotus pedestal cradled by curling Ming xiangyun clouds",
       "size": 0.155,

@@ -555,7 +555,7 @@ const modelOf = file => models[file] ??= loader.loadAsync(`chars/${file.split("/
   .then(g => {
     g.animations.forEach(a => { const t0 = Math.min(...a.tracks.map(k => k.times[0])); if (t0 > 0 && t0 < Infinity) { new Set(a.tracks.map(k => k.times)).forEach(t => t.forEach((v, i) => (t[i] = v - t0))); a.resetDuration(); } });  // every clip starts at 0: one whose first key is late (0.042 s in some exports) holds a frame at each loop's wrap. Tracks share their times arrays, so each array moves once
     g.scene.updateMatrixWorld(true);
-    const mb = new THREE.Box3(); g.scene.traverse(o => o.isMesh && !o.name.startsWith("Icosphere") && o.matrixWorld.determinant() !== 0 && mb.expandByObject(o));
+    const mb = new THREE.Box3(); g.scene.traverse(o => o.isMesh && !o.name.startsWith("Icosphere") && o.userData.measure !== false && o.matrixWorld.determinant() !== 0 && mb.expandByObject(o));
     const modelH = !mb.isEmpty() && mb.max.y > mb.min.y ? mb.max.y - mb.min.y : 1;
     g.calmClips = {};
     g.animations = g.animations.map(a => {
@@ -576,7 +576,7 @@ async function character(c, sp) {
   model.traverse(o => { if (o.isMesh) { o.visible = !o.name.startsWith("Icosphere"); o.castShadow = o.receiveShadow = true; o.frustumCulled = false; } });
   pivot.rotation.y = rad(c.face ?? -90); pivot.add(model); body.add(pivot);
   body.updateMatrixWorld(true);
-  const box = new THREE.Box3(); model.traverse(o => o.isMesh && o.visible && o.matrixWorld.determinant() !== 0 && box.expandByObject(o));  // the hidden bone-shape sphere is not measured, nor a spare head stored at scale 0 (its skinned box is NaN and blanked the page: toad request 00:51)
+  const box = new THREE.Box3(); model.traverse(o => o.isMesh && o.visible && o.userData.measure !== false && o.matrixWorld.determinant() !== 0 && box.expandByObject(o));  // a node marked "measure": false in its glTF extras (Wukong's feathered cap) is not part of the height: c.height is the body (Eddie 2026-11-30)  // the hidden bone-shape sphere is not measured, nor a spare head stored at scale 0 (its skinned box is NaN and blanked the page: toad request 00:51)
   const size = box.getSize(new THREE.Vector3()), mid = box.getCenter(new THREE.Vector3());
   let cx = mid.x, cz = mid.z;
   if (c.model.includes("standee")) {  // a standee is its card plus a flat paper tab behind it: centre on the card (its upper half), not on the box, or the card

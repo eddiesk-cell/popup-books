@@ -83,7 +83,7 @@ export async function extra3d(e, puppetDef, { stage = "day", cast = [], pups = [
   if (/animal/.test(e.model)) window.live?.gradeAnimal?.(model, stage);  // the paper cards' night and eve grade, as the cast's 3D animals (live.js)
   model.traverse(o => { if (o.isMesh) { o.visible = !o.name.startsWith("Icosphere"); o.castShadow = !COARSE; o.receiveShadow = true; o.frustumCulled = false; } });  // a tablet: the runner's soft contact shadow instead
   const roll = new THREE.Group(); pivot.add(model); roll.add(pivot); root.add(roll); root.updateMatrixWorld(true);  // roll: "wall" entries (a gecko on a wall) lie belly to the wall, back to the reader, head along its walk
-  const box = new THREE.Box3(); model.traverse(o => o.isMesh && o.visible && box.expandByObject(o));
+  const box = new THREE.Box3(); model.traverse(o => o.isMesh && o.visible && o.userData.measure !== false && box.expandByObject(o));
   const size = box.getSize(new THREE.Vector3()), mid = box.getCenter(new THREE.Vector3()), s0 = H / size.y;
   pivot.scale.setScalar(s0);
   pivot.position.set(-mid.x * s0, -box.min.y * s0 - (/swim|glide/.test(def.gait) && m.float ? (m.float - 0.25) * H : 0), -mid.z * s0);  // feet on its spot; a swimmer as deep as motion.json floats it (the runner sinks it 0.25 of its height)
