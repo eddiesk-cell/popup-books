@@ -1,7 +1,7 @@
 {
  "chars": "gourd-",
  "title": "Khun Borom and the Great Gourd",
-  "released": true,
+ "released": true,
  "story": "story.json",
  "translations": "translations.json",
  "timing": "voice/timing.json",
@@ -50,6 +50,28 @@
     "voice": {
      "start": "game.2.start",
      "praise": "game.2.praise"
+    },
+    "phone": {
+     "view": {
+      "close": true,
+      "clear": 0,
+      "skip": [
+       "gourd",
+       "vine",
+       "lion",
+       "punyeu",
+       "nyanyeu"
+      ],
+      "pitch": 28,
+      "xm": 0.05,
+      "zoom": 1,
+      "landscape": {
+       "pitch": 22,
+       "top": 92,
+       "low": 0.96,
+       "zoom": 1.15
+      }
+     }
     }
    }
   },
@@ -72,6 +94,28 @@
     "voice": {
      "start": "game.3.start",
      "praise": "game.3.praise"
+    },
+    "phone": {
+     "view": {
+      "close": true,
+      "clear": 0,
+      "skip": [
+       "gourd",
+       "vine",
+       "lion",
+       "punyeu",
+       "nyanyeu"
+      ],
+      "pitch": 28,
+      "xm": 0.06,
+      "zoom": 0.96,
+      "landscape": {
+       "pitch": 20,
+       "top": 92,
+       "low": 0.95,
+       "zoom": 1.15
+      }
+     }
     }
    }
   },
@@ -87,7 +131,6 @@
    ],
    "game": {
     "type": "collect",
-    "tap": "light",
     "count": "game.4.count",
     "before": "4.5",
     "start": "Who wants to come out? Tap them and count with me!",
@@ -95,7 +138,11 @@
     "voice": {
      "start": "game.4.start",
      "praise": "game.4.praise"
-    }
+    },
+    "phone": {
+     "fan": 62
+    },
+    "halo": 8414520
    }
   },
   {
@@ -117,6 +164,12 @@
     "voice": {
      "start": "game.5.start",
      "praise": "game.5.praise"
+    },
+    "phone": {
+     "fan": {
+      "gap": 62,
+      "flat": true
+     }
     }
    }
   },
@@ -152,6 +205,16 @@
     "voice": {
      "start": "game.6.start",
      "praise": "game.6.praise"
+    },
+    "phone": {
+     "fan": {
+      "gap": 62,
+      "flat": true,
+      "pin": [
+       "house-frame",
+       "loom"
+      ]
+     }
     }
    }
   },
@@ -199,7 +262,21 @@
      "start": "game.7.start",
      "praise": "game.7.praise"
     },
-    "stop": 0.15
+    "stop": 0.15,
+    "phone": {
+     "fan": {
+      "gap": 62,
+      "flat": true
+     }
+    },
+    "secs": 1.4,
+    "rate": {
+     "p7-c10": 3,
+     "posed-dog": 3,
+     "posed-calf": 3,
+     "posed-duck": 3,
+     "little-lion": 3
+    }
    }
   },
   {
@@ -229,6 +306,12 @@
       "game.8.react.rice-basket",
       "game.8.react.lamp"
      ]
+    },
+    "phone": {
+     "fan": {
+      "gap": 62,
+      "flat": true
+     }
     }
    }
   },
@@ -322,5 +405,11 @@
    "moral.4",
    "moral.5"
   ]
- }
+ },
+ "cast3d": true,
+ "phoneModels": [
+  "gourd-little-lion.glb",
+  "gourd-nya-nyeu.glb",
+  "gourd-pu-nyeu.glb"
+ ]
 }

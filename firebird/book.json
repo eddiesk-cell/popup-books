@@ -157,7 +157,8 @@
      "praise": "game.5.praise"
     },
     "start": "Set out the midnight feast! Match wheat to the bowl, berries to the tray, and bread to the mat.",
-    "praise": "Every treat ready! Painted bowl, birch tray, and woven mat welcome the midnight guest!"
+    "praise": "Every treat ready! Painted bowl, birch tray, and woven mat welcome the midnight guest!",
+    "phone": {"fan":{"gap":60,"flat":true}}
    }
   },
   {

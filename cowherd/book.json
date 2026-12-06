@@ -1,6 +1,7 @@
 {
  "released": true,
  "chars": "cowherd-",
+ "cast3d": true,
  "title": "The Cowherd and the Weaving Maiden",
  "story": "story.json",
  "translations": "translations.json",
@@ -154,7 +155,10 @@
      "praise": "game.5.praise"
     },
     "start": "The sky is grey. Can you find the last little bits of colour?",
-    "praise": "You found every colour. The sky misses its weaver."
+    "praise": "You found every colour. The sky misses its weaver.",
+    "phone": {
+     "fan": 62
+    }
    }
   },
   {
@@ -204,7 +208,16 @@
      "praise": "game.6.praise"
     },
     "start": "The wind is coming! Help the magpies hide in the willow tree. Tap a magpie, then the tree.",
-    "praise": "All the magpies are safe. Thank you!"
+    "praise": "All the magpies are safe. Thank you!",
+    "phone": {
+     "fan": {
+      "gap": 62,
+      "flat": true,
+      "pin": [
+       "willow"
+      ]
+     }
+    }
    }
   },
   {
@@ -232,7 +245,16 @@
      "praise": "game.7.praise"
     },
     "start": "Help Niulang get ready! Tap the things he needs for the journey.",
-    "praise": "Ready! Hold on tight!"
+    "praise": "Ready! Hold on tight!",
+    "phone": {
+     "fan": {
+      "gap": 62,
+      "flat": true,
+      "pin": [
+       "carry-pole"
+      ]
+     }
+    }
    }
   },
   {
@@ -332,7 +354,36 @@
      "praise": "game.9.praise"
     },
     "start": "Call the magpies! Tap a magpie, then its place on the bridge.",
-    "praise": "The bridge is whole! Thank you, magpies!"
+    "praise": "The bridge is whole! Thank you, magpies!",
+    "phone": {
+     "pairs": [
+      [
+       "magpie-1",
+       "bridge-1"
+      ],
+      [
+       "magpie-5",
+       "bridge-5"
+      ],
+      [
+       "magpie-9",
+       "bridge-9"
+      ],
+      [
+       "magpie-12",
+       "bridge-12"
+      ]
+     ],
+     "fan": {
+      "gap": 62,
+      "pin": [
+       "bridge-1",
+       "bridge-5",
+       "bridge-9",
+       "bridge-12"
+      ]
+     }
+    }
    }
   },
   {
@@ -360,7 +411,10 @@
      "praise": "game.10.praise"
     },
     "start": "Find the family in the sky! Tap Zhinü's star, Niulang's star and the two little stars.",
-    "praise": "You found the whole family in the sky!"
+    "praise": "You found the whole family in the sky!",
+    "phone": {
+     "fan": 62
+    }
    }
   },
   {
@@ -374,5 +428,10 @@
     "moral.5"
    ]
   }
+ ],
+ "phoneModels": [
+  "cowherd-niulang.glb",
+  "cowherd-old-ox.glb",
+  "cowherd-zhinu.glb"
  ]
 }

@@ -9,7 +9,6 @@ const BOOKS_JSON = new URL("../landing/books.json", BASE);
 const DEMO_KEY = "wst-member-demo-v1";
 const LIVE_SESSION_KEY = "wst-member-session-v1";
 const PKCE_KEY = "wst-member-pkce-v1";
-const WAITLIST_KEY = "wst-member-waitlist-v1";
 
 const COPY = {
   en: {
@@ -20,7 +19,6 @@ const COPY = {
     memberBadge: "Member",
     freeBadge: "Free account",
     cancelledBadge: "Cancelled",
-    demoBadge: "Demo mode",
     close: "Close",
     langToggle: "ລາວ",
     parentTitle: "For parents",
@@ -40,7 +38,6 @@ const COPY = {
     sendLink: "Send sign-in link",
     emailInvalid: "Please enter a valid email address.",
     linkSent: (e) => `Sign-in link sent to ${e}. Check your inbox.`,
-    demoSignedIn: (p, e) => `Signed in (${p}, demo) as ${e}.`,
     privacyFoot: "No ads. No tracking. Parent account only.",
     memberTitle: "Your Membership",
     signedInAs: "Signed in as",
@@ -48,6 +45,9 @@ const COPY = {
     planFreeDesc: "Kapi and the Crocodile is free forever.",
     planMemberDesc: "All pop-up storybooks are unlocked.",
     planCancelledUntil: (d) => `Active until ${d}.`,
+    paymentsSoonHeading: "Membership opens soon",
+    paymentsSoonBody: "Email alerts are not open yet. Check back soon.",
+    notifyUnavailable: "Email alerts are not open yet.",
     paymentsOffHeading: "Membership opens soon, leave your email",
     paymentsOffBody: "We will let you know the day full membership opens. Kapi stays free in the meantime.",
     notifyBtn: "Notify me",
@@ -58,9 +58,6 @@ const COPY = {
     cancelAnytime: "Cancel any time",
     gumroadBtn: "Membership",
     gumroadHint: "Opens secure Gumroad checkout with your parent email pre-filled. Cancel any time.",
-    demoControlsTitle: "Demo preview (no keys configured)",
-    demoMakeMember: "Demo: Activate membership",
-    demoMakeFree: "Demo: Switch to free account",
     signOut: "Sign out",
     lockedTag: "Members' Story",
     lockedSubOut: "This story is for members. Sign in with a parent account, or read Kapi free.",
@@ -84,7 +81,6 @@ const COPY = {
     memberBadge: "ສະມາຊິກ",
     freeBadge: "ບັນຊີຟຣີ",
     cancelledBadge: "ຍົກເລີກແລ້ວ",
-    demoBadge: "ໂໝດທົດລອງ",
     close: "ປິດ",
     langToggle: "EN",
     parentTitle: "ສຳລັບຜູ້ປົກຄອງ",
@@ -104,7 +100,6 @@ const COPY = {
     sendLink: "ສົ່ງລິ້ງເຂົ້າສູ່ລະບົບ",
     emailInvalid: "ກະລຸນາໃສ່ອີເມວໃຫ້ຖືກຕ້ອງ.",
     linkSent: (e) => `ສົ່ງລິ້ງເຂົ້າສູ່ລະບົບໄປທີ່ ${e} ແລ້ວ. ກວດກ່ອງຈົດໝາຍຂອງທ່ານ.`,
-    demoSignedIn: (p, e) => `ເຂົ້າສູ່ລະບົບແລ້ວ (${p}, ທົດລອງ) ດ້ວຍ ${e}.`,
     privacyFoot: "ບໍ່ມີໂຄສະນາ. ບໍ່ມີການຕິດຕາມ. ບັນຊີສຳລັບຜູ້ປົກຄອງເທົ່ານັ້ນ.",
     memberTitle: "ສະມາຊິກຂອງທ່ານ",
     signedInAs: "ເຂົ້າສູ່ລະບົບດ້ວຍ",
@@ -112,6 +107,9 @@ const COPY = {
     planFreeDesc: "ປຶ້ມ ກາປີ ກັບ ແຂ້ ອ່ານຟຣີຕະຫຼອດໄປ.",
     planMemberDesc: "ເປີດອ່ານປຶ້ມນິທານປັອບອັບທຸກເຫຼັ້ມແລ້ວ.",
     planCancelledUntil: (d) => `ໃຊ້ງານໄດ້ຈົນເຖິງ ${d}.`,
+    paymentsSoonHeading: "ສະມາຊິກຈະເປີດໄວໆນີ້",
+    paymentsSoonBody: "ຍັງບໍ່ເປີດຮັບອີເມວແຈ້ງເຕືອນເທື່ອ. ກັບມາເບິ່ງໃໝ່ໄວໆນີ້.",
+    notifyUnavailable: "ຍັງບໍ່ເປີດຮັບອີເມວແຈ້ງເຕືອນເທື່ອ.",
     paymentsOffHeading: "ລະບົບສະມາຊິກຈະເປີດໄວໆນີ້, ຝາກອີເມວຂອງທ່ານໄວ້",
     paymentsOffBody: "ພວກເຮົາຈະແຈ້ງໃຫ້ທ່ານຊາບໃນມື້ເປີດສະມາຊິກ. ປຶ້ມ ກາປີ ອ່ານຟຣີໄດ້ສະເໝີ.",
     notifyBtn: "ແຈ້ງເຕືອນຂ້ອຍ",
@@ -122,9 +120,6 @@ const COPY = {
     cancelAnytime: "ຍົກເລີກໄດ້ທຸກເວລາ",
     gumroadBtn: "ສະມາຊິກ",
     gumroadHint: "ເປີດໜ້າຊຳລະເງິນ Gumroad ພ້ອມອີເມວຜູ້ປົກຄອງຂອງທ່ານ. ຍົກເລີກໄດ້ທຸກເວລາ.",
-    demoControlsTitle: "ໂໝດທົດລອງ (ຍັງບໍ່ໄດ້ໃສ່ຄີຈິງ)",
-    demoMakeMember: "ທົດລອງ: ເປີດສະຖານະສະມາຊິກ",
-    demoMakeFree: "ທົດລອງ: ປ່ຽນເປັນບັນຊີຟຣີ",
     signOut: "ອອກຈາກລະບົບ",
     lockedTag: "ນິທານສຳລັບສະມາຊິກ",
     lockedSubOut: "ເລື່ອງນີ້ສຳລັບສະມາຊິກ. ເຂົ້າສູ່ລະບົບຜູ້ປົກຄອງ ຫຼື ອ່ານປຶ້ມ ກາປີ ຟຣີ.",
@@ -467,7 +462,7 @@ async function startWebCheckout(plan = "monthly") {
       reason: "payments_off",
       provider: config.paymentProvider,
       plan,
-      message: COPY[lang].paymentsOffHeading,
+      message: isDemo ? COPY[lang].paymentsSoonHeading : COPY[lang].paymentsOffHeading,
     };
   }
   if (config.paymentProvider === "gumroad") {
@@ -502,7 +497,7 @@ async function startStoreBilling(store = "apple", productId = "saya_member_month
       reason: "payments_off",
       store,
       productId,
-      message: COPY[lang].paymentsOffHeading,
+      message: isDemo ? COPY[lang].paymentsSoonHeading : COPY[lang].paymentsOffHeading,
     };
   }
   // Phase 4 stub (Capacitor iOS/Android): invoke StoreKit / Google Play Billing plugin,
@@ -525,7 +520,7 @@ async function signInWithOAuth(provider) {
     saveDemoState();
     syncUI();
     notify();
-    renderModal("membership", COPY[lang].demoSignedIn(provider === "apple" ? "Apple" : "Google", email));
+    renderModal("membership");
     return;
   }
 
@@ -553,7 +548,7 @@ async function signInWithEmail(email) {
     saveDemoState();
     syncUI();
     notify();
-    renderModal("membership", COPY[lang].demoSignedIn("Email", clean));
+    renderModal("membership");
     return { ok: true };
   }
 
@@ -575,11 +570,9 @@ async function saveWaitlistEmail(email) {
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(clean)) {
     return { ok: false, error: COPY[lang].emailInvalid };
   }
+  // shortcut: without Supabase keys there is no server store, so never claim an email was saved
   if (isDemo) {
-    const list = JSON.parse(storageGet(WAITLIST_KEY) || "[]");
-    if (!list.includes(clean)) list.push(clean);
-    storageSet(WAITLIST_KEY, JSON.stringify(list));
-    return { ok: true, message: COPY[lang].notifySaved(clean) };
+    return { ok: false, error: COPY[lang].notifyUnavailable };
   }
 
   const base = config.supabaseUrl.replace(/\/+$/, "");
@@ -668,6 +661,7 @@ function openSignIn() {
     openMembership();
     return;
   }
+  lang = detectLang();
   if (!parentGatePassed) freshChallenge();
   renderModal("signin");
 }
@@ -677,6 +671,7 @@ function openMembership() {
     openSignIn();
     return;
   }
+  lang = detectLang();
   renderModal("membership");
 }
 
@@ -694,7 +689,7 @@ function renderModal(mode, statusMsg = "", isErr = false) {
 
   let bodyHtml = "";
   let heading = t.signInTitle;
-  let badge = isDemo ? `<span class="wst-badge">${escapeHtml(t.demoBadge)}</span>` : "";
+  let badge = "";
 
   if (mode === "signin" && !parentGatePassed) {
     heading = t.parentTitle;
@@ -741,7 +736,7 @@ function renderModal(mode, statusMsg = "", isErr = false) {
       : state.membership.status === "cancelled"
         ? `<span class="wst-badge">${escapeHtml(t.cancelledBadge)}</span>`
         : `<span class="wst-badge">${escapeHtml(t.freeBadge)}</span>`;
-    badge = `${statusBadge}${isDemo ? ` <span class="wst-badge">${escapeHtml(t.demoBadge)}</span>` : ""}`;
+    badge = statusBadge;
 
     const planDesc = memberActive
       ? state.membership.status === "cancelled" && state.membership.periodEnd
@@ -752,21 +747,27 @@ function renderModal(mode, statusMsg = "", isErr = false) {
     const mPrice = config.plans?.monthly?.price || t.priceSoon;
     const yPrice = config.plans?.yearly?.price || t.priceSoon;
 
-    const paymentSection =
-      config.payments === "off"
-        ? `
-          <div class="wst-box" data-wst-payments="off">
-            <strong class="wst-label">${escapeHtml(t.paymentsOffHeading)}</strong>
-            <p class="wst-sub" style="margin-bottom:10px;font-size:14.5px">${escapeHtml(t.paymentsOffBody)}</p>
-            <div class="wst-plan-grid">
-              <div class="wst-plan-chip"><strong>${escapeHtml(t.monthlyPlan)}</strong><span>${escapeHtml(mPrice)} · ${escapeHtml(t.cancelAnytime)}</span></div>
-              <div class="wst-plan-chip"><strong>${escapeHtml(t.yearlyPlan)}</strong><span>${escapeHtml(yPrice)} · ${escapeHtml(t.cancelAnytime)}</span></div>
-            </div>
+    // shortcut: hide the Notify form until Supabase keys exist so we never promise to save an email we do not keep
+    const waitlistHtml = isDemo
+      ? ""
+      : `
             <form id="wst-waitlist-form" class="wst-input-row" novalidate>
               <input id="wst-waitlist-email" class="wst-input" type="email" value="${escapeHtml(state.user?.email || "")}" placeholder="${escapeHtml(t.emailPlaceholder)}" required>
               <button type="submit" class="wst-btn primary">${escapeHtml(t.notifyBtn)}</button>
             </form>
-            <p class="wst-status" id="wst-waitlist-status" hidden></p>
+            <p class="wst-status" id="wst-waitlist-status" hidden></p>`;
+
+    const paymentSection =
+      config.payments === "off"
+        ? `
+          <div class="wst-box" data-wst-payments="off">
+            <strong class="wst-label">${escapeHtml(isDemo ? t.paymentsSoonHeading : t.paymentsOffHeading)}</strong>
+            <p class="wst-sub" style="margin-bottom:10px;font-size:14.5px">${escapeHtml(isDemo ? t.paymentsSoonBody : t.paymentsOffBody)}</p>
+            <div class="wst-plan-grid">
+              <div class="wst-plan-chip"><strong>${escapeHtml(t.monthlyPlan)}</strong><span>${escapeHtml(mPrice)} · ${escapeHtml(t.cancelAnytime)}</span></div>
+              <div class="wst-plan-chip"><strong>${escapeHtml(t.yearlyPlan)}</strong><span>${escapeHtml(yPrice)} · ${escapeHtml(t.cancelAnytime)}</span></div>
+            </div>
+            ${waitlistHtml}
           </div>
         `
         : (() => {
@@ -790,17 +791,6 @@ function renderModal(mode, statusMsg = "", isErr = false) {
             `;
           })();
 
-    const demoSection = isDemo
-      ? `
-        <div class="wst-box wst-box-dashed">
-          <span class="wst-label" style="font-size:13.5px">${escapeHtml(t.demoControlsTitle)}</span>
-          <button type="button" class="wst-btn subtle" id="wst-demo-toggle">
-            ${escapeHtml(memberActive ? t.demoMakeFree : t.demoMakeMember)}
-          </button>
-        </div>
-      `
-      : "";
-
     bodyHtml = `
       <div class="wst-stack">
         <div class="wst-box">
@@ -810,7 +800,6 @@ function renderModal(mode, statusMsg = "", isErr = false) {
         </div>
         ${statusMsg ? `<p class="wst-status${isErr ? " err" : ""}">${escapeHtml(statusMsg)}</p>` : ""}
         ${paymentSection}
-        ${demoSection}
         <button type="button" class="wst-btn subtle" id="wst-signout-btn">${escapeHtml(t.signOut)}</button>
       </div>
       ${legalLinksHtml()}
@@ -821,7 +810,7 @@ function renderModal(mode, statusMsg = "", isErr = false) {
     <div class="wst-card">
       <div class="wst-head">
         <div class="wst-head-left">
-          <div class="wst-row">${badge}</div>
+          ${badge ? `<div class="wst-row">${badge}</div>` : ""}
           <h2 class="wst-title">${escapeHtml(heading)}</h2>
         </div>
         <div class="wst-head-actions">
@@ -948,17 +937,6 @@ function renderModal(mode, statusMsg = "", isErr = false) {
   el.querySelector("#wst-buy-monthly")?.addEventListener("click", () => startWebCheckout("monthly"));
   el.querySelector("#wst-buy-yearly")?.addEventListener("click", () => startWebCheckout("yearly"));
 
-  el.querySelector("#wst-demo-toggle")?.addEventListener("click", () => {
-    const active = isActiveMembership(state.membership);
-    if (active) {
-      setMember({ status: "free", source: "web", periodEnd: null });
-    } else {
-      const nextMonth = new Date(Date.now() + 30 * 86400_000).toISOString();
-      setMember({ status: "active", source: "web", periodEnd: nextMonth });
-    }
-    renderModal("membership");
-  });
-
   el.querySelector("#wst-signout-btn")?.addEventListener("click", signOut);
 }
 
@@ -1029,7 +1007,6 @@ async function syncLockScreen() {
       <div class="wst-lock-seal">${ICON_LOCK}</div>
       <div class="wst-row" style="justify-content:center;margin-bottom:8px">
         <span class="wst-badge">${escapeHtml(t.lockedTag)}</span>
-        ${isDemo ? `<span class="wst-badge">${escapeHtml(t.demoBadge)}</span>` : ""}
       </div>
       <h2 class="wst-title">${escapeHtml(titleEn)}</h2>
       ${subLo ? `<p style="margin:4px 0 0;color:var(--wst-gold);font-size:17px">${escapeHtml(subLo)}</p>` : ""}

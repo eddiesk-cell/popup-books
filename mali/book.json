@@ -1,5 +1,6 @@
 {
  "released": true,
+ "cast3d": true,
  "chars": "mali-",
  "title": "Mali and the Lantern Market",
  "story": "story.json",
@@ -208,5 +209,8 @@
    "moral.4",
    "moral.5"
   ]
- }
+ },
+ "phoneModels": [
+  "mali.glb"
+ ]
 }

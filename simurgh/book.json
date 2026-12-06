@@ -216,7 +216,8 @@
     "voice": {
      "start": "game.7.start",
      "praise": "game.7.praise"
-    }
+    },
+    "phone": {"fan":{"gap":62,"flat":true}}
    }
   },
   {
@@ -307,7 +308,8 @@
     "voice": {
      "start": "game.10.start",
      "praise": "game.10.praise"
-    }
+    },
+    "phone": {"fan":{"gap":62,"flat":true}}
    }
   },
   {

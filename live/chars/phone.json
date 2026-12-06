@@ -1,0 +1,215 @@
+{
+ "models": [
+  "cowherd-niulang.glb",
+  "cowherd-old-ox.glb",
+  "cowherd-zhinu.glb",
+  "gourd-little-lion.glb",
+  "gourd-nya-nyeu.glb",
+  "gourd-pu-nyeu.glb",
+  "kapi-bobo.glb",
+  "kapi-lulu.glb",
+  "kapi.glb",
+  "mali.glb",
+  "toad-boy-v2.glb",
+  "toad-boy.glb",
+  "toad-girl-v2.glb",
+  "toad-girl.glb",
+  "toad-kankak.glb",
+  "toad-man-v2.glb",
+  "toad-man.glb",
+  "toad-oldwoman-v2.glb",
+  "toad-oldwoman.glb",
+  "toad-skyking-lo.glb",
+  "toad-skyking.glb",
+  "toad-villager5.glb",
+  "toad-villager6.glb",
+  "toad-villager7.glb",
+  "toad-villager8.glb",
+  "turtle-matsing.glb"
+ ],
+ "shipped": [
+  {
+   "file": "cowherd-niulang.glb",
+   "phone": "cowherd-niulang.phone.glb",
+   "fullKB": 3539,
+   "phoneKB": 1001,
+   "ssim": 0.9968
+  },
+  {
+   "file": "cowherd-old-ox.glb",
+   "phone": "cowherd-old-ox.phone.glb",
+   "fullKB": 1294,
+   "phoneKB": 431,
+   "ssim": 0.9989
+  },
+  {
+   "file": "cowherd-zhinu.glb",
+   "phone": "cowherd-zhinu.phone.glb",
+   "fullKB": 3965,
+   "phoneKB": 994,
+   "ssim": 0.9911
+  },
+  {
+   "file": "gourd-little-lion.glb",
+   "phone": "gourd-little-lion.phone.glb",
+   "fullKB": 914,
+   "phoneKB": 366,
+   "ssim": 0.9995
+  },
+  {
+   "file": "gourd-nya-nyeu.glb",
+   "phone": "gourd-nya-nyeu.phone.glb",
+   "fullKB": 2573,
+   "phoneKB": 613,
+   "ssim": 0.9968
+  },
+  {
+   "file": "gourd-pu-nyeu.glb",
+   "phone": "gourd-pu-nyeu.phone.glb",
+   "fullKB": 2095,
+   "phoneKB": 532,
+   "ssim": 0.9977
+  },
+  {
+   "file": "kapi-bobo.glb",
+   "phone": "kapi-bobo.phone.glb",
+   "fullKB": 864,
+   "phoneKB": 415,
+   "ssim": 0.9967
+  },
+  {
+   "file": "kapi-lulu.glb",
+   "phone": "kapi-lulu.phone.glb",
+   "fullKB": 858,
+   "phoneKB": 409,
+   "ssim": 0.9965
+  },
+  {
+   "file": "kapi.glb",
+   "phone": "kapi.phone.glb",
+   "fullKB": 1648,
+   "phoneKB": 542,
+   "ssim": 0.9952
+  },
+  {
+   "file": "mali.glb",
+   "phone": "mali.phone.glb",
+   "fullKB": 2095,
+   "phoneKB": 535,
+   "ssim": 0.9916
+  },
+  {
+   "file": "toad-boy-v2.glb",
+   "phone": "toad-boy-v2.phone.glb",
+   "fullKB": 1358,
+   "phoneKB": 387,
+   "ssim": 0.999
+  },
+  {
+   "file": "toad-boy.glb",
+   "phone": "toad-boy.phone.glb",
+   "fullKB": 1368,
+   "phoneKB": 394,
+   "ssim": 0.999
+  },
+  {
+   "file": "toad-girl-v2.glb",
+   "phone": "toad-girl-v2.phone.glb",
+   "fullKB": 1192,
+   "phoneKB": 362,
+   "ssim": 0.9988
+  },
+  {
+   "file": "toad-girl.glb",
+   "phone": "toad-girl.phone.glb",
+   "fullKB": 1205,
+   "phoneKB": 193,
+   "ssim": 0.9987
+  },
+  {
+   "file": "toad-kankak.glb",
+   "phone": "toad-kankak.phone.glb",
+   "fullKB": 1186,
+   "phoneKB": 730,
+   "ssim": 0.9845
+  },
+  {
+   "file": "toad-man-v2.glb",
+   "phone": "toad-man-v2.phone.glb",
+   "fullKB": 1905,
+   "phoneKB": 480,
+   "ssim": 0.9982
+  },
+  {
+   "file": "toad-man.glb",
+   "phone": "toad-man.phone.glb",
+   "fullKB": 1919,
+   "phoneKB": 490,
+   "ssim": 0.9984
+  },
+  {
+   "file": "toad-oldwoman-v2.glb",
+   "phone": "toad-oldwoman-v2.phone.glb",
+   "fullKB": 938,
+   "phoneKB": 302,
+   "ssim": 0.9988
+  },
+  {
+   "file": "toad-oldwoman.glb",
+   "phone": "toad-oldwoman.phone.glb",
+   "fullKB": 952,
+   "phoneKB": 312,
+   "ssim": 0.9988
+  },
+  {
+   "file": "toad-skyking-lo.glb",
+   "phone": "toad-skyking-lo.phone.glb",
+   "fullKB": 2204,
+   "phoneKB": 641,
+   "ssim": 0.9896
+  },
+  {
+   "file": "toad-skyking.glb",
+   "phone": "toad-skyking.phone.glb",
+   "fullKB": 1355,
+   "phoneKB": 585,
+   "ssim": 0.9948
+  },
+  {
+   "file": "toad-villager5.glb",
+   "phone": "toad-villager5.phone.glb",
+   "fullKB": 1987,
+   "phoneKB": 536,
+   "ssim": 0.9987
+  },
+  {
+   "file": "toad-villager6.glb",
+   "phone": "toad-villager6.phone.glb",
+   "fullKB": 1921,
+   "phoneKB": 520,
+   "ssim": 0.999
+  },
+  {
+   "file": "toad-villager7.glb",
+   "phone": "toad-villager7.phone.glb",
+   "fullKB": 1929,
+   "phoneKB": 492,
+   "ssim": 0.999
+  },
+  {
+   "file": "toad-villager8.glb",
+   "phone": "toad-villager8.phone.glb",
+   "fullKB": 1003,
+   "phoneKB": 324,
+   "ssim": 0.9992
+  },
+  {
+   "file": "turtle-matsing.glb",
+   "phone": "turtle-matsing.phone.glb",
+   "fullKB": 1193,
+   "phoneKB": 666,
+   "ssim": 0.9943
+  }
+ ],
+ "dropped": []
+}

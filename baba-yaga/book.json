@@ -281,7 +281,8 @@
      "praise": "game.9.praise"
     },
     "start": "Share the lantern's warm golden light! Tap all four frost-stars along the silver-birch branches to wake them.",
-    "praise": "Twinkle and shine! Four golden frost-stars light the snowy path right toward home!"
+    "praise": "Twinkle and shine! Four golden frost-stars light the snowy path right toward home!",
+    "phone": {"fan":62}
    }
   },
   {
@@ -316,7 +317,8 @@
      "praise": "game.10.praise"
     },
     "start": "Share the feast! Match cakes to the platter, the teapot to the cup, and pine nuts to the bowl.",
-    "praise": "Warmth for all! Honey cakes, hot berry tea, and laughter fill the cosy Russian cottage!"
+    "praise": "Warmth for all! Honey cakes, hot berry tea, and laughter fill the cosy Russian cottage!",
+    "phone": {"fan":{"gap":60,"flat":true}}
    }
   },
   {

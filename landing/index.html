@@ -3,10 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Wonder of Saya Tales</title>
-<meta name="description" content="Pop-up books that wake when you touch them.">
+<title>Wonder of Saya's Tales — Interactive 3D Pop-Up Folk Tales</title>
+<meta name="description" content="Interactive 3D pop-up folk tales for children that wake when you touch them. Read aloud in English and Lao with five subtitle languages and tap-to-learn word cards.">
 <meta name="color-scheme" content="dark">
-<link rel="icon" href="data:,">
+<meta name="theme-color" content="#1c1009">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wonder of Saya's Tales">
+<meta property="og:title" content="Wonder of Saya's Tales — Interactive 3D Pop-Up Folk Tales">
+<meta property="og:description" content="Interactive 3D pop-up folk tales for children that wake when you touch them. Read aloud in English and Lao with five subtitle languages and tap-to-learn word cards.">
+<meta property="og:url" content="https://tales.gurulao.com/landing/">
+<meta property="og:image" content="https://tales.gurulao.com/landing/styles/epic/poster-wide.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="../favicon.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../favicon-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
 <script>/* shortcut: the poster is chosen here by the same three aspect breaks as styles/epic.js; change both together */
 for (const [m, n] of [["(min-aspect-ratio: 21/20)", "wide"], ["(min-aspect-ratio: 29/50) and (max-aspect-ratio: 21/20)", "mid"], ["(max-aspect-ratio: 29/50)", "tall"]]) document.head.insertAdjacentHTML("beforeend", `<link rel="preload" as="image" href="styles/epic/poster-${n}.webp?v=hero2" media="${m}">`);</script>
 <link rel="preload" as="image" href="logo.webp" type="image/webp">
@@ -17,6 +28,7 @@ for (const [m, n] of [["(min-aspect-ratio: 21/20)", "wide"], ["(min-aspect-ratio
 <link rel="stylesheet" href="../fonts/cinzel/cinzel.css">
 <link rel="stylesheet" href="../fonts/noto-sans-lao/noto-sans-lao.css">
 <link rel="stylesheet" href="landing.css">
+<script>(()=>{const v="8166e392f",re=/\.(glb|webp|png|jpg|jpeg|m4a|mp3|woff2|json)(?:[?#]|$)/i,tag=u=>{if(typeof u!=="string")return u;const a=u.startsWith(location.origin+"/");if(!a&&/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(u))return u;if(!re.test(u)||/[?&]v=/.test(u)||/\/tex\/[0-9a-f]{16}\./.test(u)||/(?:^|\/)(?:config|books)\.json(?:[?#]|$)/i.test(u))return u;const[p,h]=u.split("#");return p+(p.includes("?")?"&":"?")+"v="+v+(h?"#"+h:"");};const F=window.fetch,C=new Map(),O=new Map();window.fetch=function(i,o){let u=typeof i==="string"?i:i instanceof URL?i.href:i instanceof Request?i.url:null;if(u!=null){const t=tag(u);if(t!==u){if(typeof i==="string"||i instanceof URL)i=t;else i=new Request(t,i);u=t;}const m=(o?.method||(i instanceof Request?i.method:"GET")).toUpperCase();if(m==="GET"&&!o?.signal&&!(o?.headers&&new Headers(o.headers).has("range"))){const abs=new URL(u,location.href).href;if(/\/spread\.json(?:\?|$)/.test(abs)){let p=C.get(abs);if(!p){p=F.call(this,i,o).then(r=>{if(!r.ok)C.delete(abs);return r;},e=>{C.delete(abs);throw e;});C.set(abs,p);setTimeout(()=>C.delete(abs),15000);}return p.then(r=>r.clone());}if(/\/(?:spread\.glb|[^/]+\.m4a)(?:\?|$)/.test(abs)){const p=O.get(abs);if(p){O.delete(abs);return p;}const n=F.call(this,i,o).then(r=>{if(!r.ok)O.delete(abs);return r;},e=>{O.delete(abs);throw e;});O.set(abs,n);setTimeout(()=>O.delete(abs),15000);return n;}}}return F.call(this,i,o);};for(const P of[HTMLImageElement.prototype,HTMLMediaElement.prototype]){const d=Object.getOwnPropertyDescriptor(P,"src");if(d&&d.set)Object.defineProperty(P,"src",{...d,set(u){d.set.call(this,tag(u));}});}const A=window.Audio;if(A){const W=function(u){return u!==undefined?new A(tag(u)):new A();};W.prototype=A.prototype;window.Audio=W;}})();</script>
 <link rel="modulepreload" href="../dist/c-VJTIOQ2J.js">
 </head>
 <body>
@@ -50,7 +62,7 @@ for (const [m, n] of [["(min-aspect-ratio: 21/20)", "wide"], ["(min-aspect-ratio
 <footer class="imprint"><nav class="imprint-links" aria-label="Membership and legal"><a href="./legal/membership.html">Membership</a><a href="./legal/terms.html">Terms</a><a href="./legal/privacy.html">Privacy</a><a href="./legal/refunds.html">Refunds</a><a href="./legal/contact.html">Contact</a></nav><p>Published by Saya</p><p class="c">&copy; 2026 Saya. All rights reserved. Wonder of Saya's Tales.</p></footer>
 
 
-<script type="module" src="../dist/landing-NFTQSE7F.js"></script>
+<script type="module" src="../dist/landing-RJJZUGCJ.js"></script>
 <script type="module" src="../members/members.js"></script>
 </body>
 </html>

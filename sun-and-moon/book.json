@@ -95,7 +95,8 @@
      "praise": "game.3.praise"
     },
     "start": "Set out welcome gifts! Match plantains to the brass tray, shells to the mat, and coconuts to the bowl.",
-    "praise": "Everything looks welcoming! The grand Calabar courtyard is ready for Mmong's big visit!"
+    "praise": "Everything looks welcoming! The grand Calabar courtyard is ready for Mmong's big visit!",
+    "phone": {"fan":{"gap":62,"flat":true}}
    }
   },
   {
@@ -186,7 +187,8 @@
      "praise": "game.6.praise"
     },
     "start": "Keep things dry! Match the brass tray to the shelf, basket to the bench, and drum to the step.",
-    "praise": "High and dry! Every courtyard treasure rests safely above the knee-deep turquoise waves!"
+    "praise": "High and dry! Every courtyard treasure rests safely above the knee-deep turquoise waves!",
+    "phone": {"fan":{"gap":62,"flat":true}}
    }
   },
   {
@@ -271,7 +273,8 @@
      "praise": "game.9.praise"
     },
     "start": "Light up Utin and Ofiong's new sky home! Tap all four twilight stars in the clouds.",
-    "praise": "Twinkle and shine! Four bright twilight stars glow across the wide velvet sky!"
+    "praise": "Twinkle and shine! Four bright twilight stars glow across the wide velvet sky!",
+    "phone": {"fan":62}
    }
   },
   {

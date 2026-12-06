@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pop-up book</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../fonts/noto-sans-lao/noto-sans-lao.css">
+<link rel="stylesheet" href="../fonts/noto-sans-lao/noto-sans-lao.css?v=8166e392f">
 <style>
   :root { --ink: #f6e7c8; --glow: #ffb45a; --night: #07080f; }
   /* readalong.js places its page and book button by these; on a phone the button goes under the language row */
@@ -14,7 +14,8 @@
     font-family: "Noto Sans Lao", Georgia, "Times New Roman", serif; overflow: hidden; touch-action: none; user-select: none; }
   #view { position: fixed; inset: 0; width: 100%; height: 100%; display: block; outline: none; }
   [hidden] { display: none !important; }
-  button, #start { font: inherit; text-decoration: none; color: var(--night); background: var(--glow); border: 0; border-radius: 999px; padding: .5em 1.3em; cursor: pointer; }
+  button, #start, #nextch { font: inherit; text-decoration: none; color: var(--night); background: var(--glow); border: 0; border-radius: 999px; padding: .5em 1.3em; cursor: pointer; }
+  #nextch[disabled] { opacity: .65; cursor: default; }
   button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
   #note { position: fixed; top: 50%; left: 50%; translate: -50% -50%; text-align: center; font-size: clamp(16px, 2.4vw, 26px);
     text-shadow: 0 2px 10px #000; pointer-events: none; }
@@ -31,7 +32,9 @@
   #arrive.veil .bk, #arrive.veil .sh { display: none; }
   #arrive.calm .bk, #arrive.calm .cv { animation: none; } #arrive.calm .cv { transform: rotateY(-168deg); }
   #note.stub { top: auto; bottom: 14vh; translate: -50%; color: #ffd27a; font-size: 15px; }
-  #title { position: fixed; z-index: 2; left: 50%; top: 19vh; translate: -50%; width: min(86vw, 22em); text-align: center; pointer-events: none; font-style: italic; font-size: clamp(26px, 8vw, 40px); line-height: 1.15;
+  #note.card { pointer-events: auto; cursor: pointer; width: min(80vw, 18em); padding: 18px 22px; color: #f6e7c8; background: var(--leather, #2a1c14); border-radius: 10px; text-shadow: none; font-size: clamp(17px, 2.4vw, 22px); line-height: 1.35;
+    box-shadow: inset 0 0 0 2px var(--leather, #2a1c14), inset 0 0 0 3px var(--gold, #d9a441), 0 8px 22px #000a; }  /* a file did not arrive: tap to try again (live.js STILL) */
+  #title { position: fixed; z-index: 2; left: 50%; top: 64px; translate: -50%; width: min(88vw, 22em); text-align: center; pointer-events: none; font-style: italic; font-size: clamp(28px, 7.6vw, 42px); line-height: 1.15;
     color: #ffe9a8; text-shadow: 0 2px 10px #000c, 0 0 24px #000a; }
   #title[hidden] { display: none; }
   #msg { position: fixed; bottom: max(18vh, 140px); left: 50%; translate: -50%; width: min(80vw, 34em); text-align: center; opacity: 0;
@@ -82,7 +85,8 @@
   .en span { opacity: .55; transition: opacity .15s; } .en .said { opacity: 1; }
   .en .now { color: var(--glow); text-shadow: 0 0 8px var(--glow); }
   /* the moral: a calm page over the closed book; its words are read in the bar and glow in the read-along page */
-  #moral { position: fixed; inset: 0; z-index: 4; display: grid; place-content: center; gap: 3vh; text-align: center;
+  #moral { position: fixed; inset: 0; z-index: 4; display: grid; place-content: safe center; gap: 3vh; text-align: center;
+    box-sizing: border-box; padding: var(--moral-top, 16px) 16px max(24px, 11vh); overflow-y: auto;
     background: radial-gradient(circle at 50% 50%, #1c1a2cd0 0%, #07080ff0 75%); }
   #moral h2 { margin: 0; font-weight: normal; font-style: italic; font-size: clamp(28px, 5vw, 56px); opacity: .85; }
   #moral .row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; padding: 0 16px; font-size: clamp(16px, 2vw, 22px); }
@@ -124,18 +128,28 @@
     font-size: clamp(16px, 2.2vw, 24px); max-width: min(70vw, 24em); text-align: center; box-shadow: 0 6px 18px #0007; border: 3px solid var(--glow); }
   #lbub::after { content: ""; position: absolute; left: 50%; bottom: -12px; translate: -50%; border: 11px solid transparent; border-top-color: var(--glow); border-bottom: 0; }
   #lbub { width: max-content; } #lbub .miss { background: #ffd34d; color: #2a2230 !important; text-decoration: none; border-radius: 6px; padding: 0 4px; font-weight: bold; }
-  /* a phone: the languages keep to one row (it scrolls if it must), sound and Reset take the row under it, above the read-along page */
-  @media (max-width: 560px) {  /* a phone: eight icons in one row */
-    #top { gap: 4px; } #top > button, #top .sub { width: 32px; height: 32px; } #top > button svg, #top .sub svg { width: 18px; height: 18px; }
+  /* V-16: keep all 9 icons (incl. #wst-acct-btn) on one phone row clear of .ra-page (--ra-top: 64px) */
+  @media (max-width: 560px) {
+    #top { left: 62px; right: 8px; gap: 3px; flex-wrap: nowrap; }
+    #top > button, #top .sub { width: min(32px, calc((100vw - 96px) / 9)); height: min(32px, calc((100vw - 96px) / 9)); flex: none; }
+    #top > button svg, #top .sub svg { width: 17px; height: 17px; }
   }
+  #confirm { position: fixed; inset: 0; z-index: 80; display: grid; place-items: center; background: #07080fcc; padding: 16px; }
+  #confirm .box { width: min(84vw, 20em); padding: 20px 22px; text-align: center; background: var(--leather, #2a1c14); color: var(--ink); border-radius: 12px;
+    box-shadow: inset 0 0 0 2px var(--leather, #2a1c14), inset 0 0 0 3px var(--gold, #d9a441), 0 10px 28px #000c; font-size: clamp(16px, 2.2vw, 20px); }
+  #confirm p { margin: 0 0 16px; line-height: 1.35; } #confirm .row { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+  #confirm #cfNo { background: transparent; color: var(--ink); border: 1px solid #f6e7c866; }
 </style>
-<link rel="modulepreload" href="../dist/c-NP2PNBX3.js">
+<script>(()=>{const v="8166e392f",re=/\.(glb|webp|png|jpg|jpeg|m4a|mp3|woff2|json)(?:[?#]|$)/i,tag=u=>{if(typeof u!=="string")return u;const a=u.startsWith(location.origin+"/");if(!a&&/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(u))return u;if(!re.test(u)||/[?&]v=/.test(u)||/\/tex\/[0-9a-f]{16}\./.test(u)||/(?:^|\/)(?:config|books)\.json(?:[?#]|$)/i.test(u))return u;const[p,h]=u.split("#");return p+(p.includes("?")?"&":"?")+"v="+v+(h?"#"+h:"");};const F=window.fetch,C=new Map(),O=new Map();window.fetch=function(i,o){let u=typeof i==="string"?i:i instanceof URL?i.href:i instanceof Request?i.url:null;if(u!=null){const t=tag(u);if(t!==u){if(typeof i==="string"||i instanceof URL)i=t;else i=new Request(t,i);u=t;}const m=(o?.method||(i instanceof Request?i.method:"GET")).toUpperCase();if(m==="GET"&&!o?.signal&&!(o?.headers&&new Headers(o.headers).has("range"))){const abs=new URL(u,location.href).href;if(/\/spread\.json(?:\?|$)/.test(abs)){let p=C.get(abs);if(!p){p=F.call(this,i,o).then(r=>{if(!r.ok)C.delete(abs);return r;},e=>{C.delete(abs);throw e;});C.set(abs,p);setTimeout(()=>C.delete(abs),15000);}return p.then(r=>r.clone());}if(/\/(?:spread\.glb|[^/]+\.m4a)(?:\?|$)/.test(abs)){const p=O.get(abs);if(p){O.delete(abs);return p;}const n=F.call(this,i,o).then(r=>{if(!r.ok)O.delete(abs);return r;},e=>{O.delete(abs);throw e;});O.set(abs,n);setTimeout(()=>O.delete(abs),15000);return n;}}}return F.call(this,i,o);};for(const P of[HTMLImageElement.prototype,HTMLMediaElement.prototype]){const d=Object.getOwnPropertyDescriptor(P,"src");if(d&&d.set)Object.defineProperty(P,"src",{...d,set(u){d.set.call(this,tag(u));}});}const A=window.Audio;if(A){const W=function(u){return u!==undefined?new A(tag(u)):new A();};W.prototype=A.prototype;window.Audio=W;}})();</script>
+<link rel="modulepreload" href="../dist/c-42VCAXAR.js">
 <link rel="modulepreload" href="../dist/c-5OCFJGW3.js">
 <link rel="modulepreload" href="../dist/c-VHNSBD2M.js">
 </head>
 <body>
 <canvas id="view" tabindex="0" aria-label="The pop-up book. Drag the bottom of a page to turn it, drag elsewhere to look around, tap things to make them react. Arrow keys turn the page."></canvas>
 <div id="arrive" hidden><div class="sh"></div><div class="bk"><i class="pg"></i><i class="pg"></i><div class="cv"></div></div></div>
+<script>{ const q = new URLSearchParams(location.search), b = q.get("book") || "kapi", s = q.get("s") || "s01", d = b === "kapi" || s.includes("/") ? s : `${b}-${s.split("/").pop().replace(`${b}-`, "")}`;  /* live.js dirOf(): the first spread's two files start with the page, before the modules are read; the cache hands them to load() */
+  for (const f of ["spread.json", "spread.glb"]) fetch(`${d}/${f}`).catch(() => {}); }</script>
 <script>if (/[?&]from=shelf/.test(location.search)) { const a = document.getElementById("arrive"); a.hidden = false; a.classList.add("veil"); }  /* the veil from the first paint, before the module runs */</script>
 <div id="note">Opening the book…</div>
 <div id="top"><div id="voices" role="group" aria-label="Narrator voice"></div><div id="langs" role="group" aria-label="Subtitle language"></div>
@@ -149,16 +163,17 @@
 <div id="sbub" hidden></div>
 <button id="lbub" hidden aria-label="Hear it again"></button>
 <div id="moral" hidden><h2>The End</h2><div class="row"><a id="start" role="button" href="./">Start from the beginning</a><button id="tolib">Back to the library</button><button id="again">Read it again</button><button id="back">Back</button></div><div class="imprint"><img src="imprint-logo.webp" alt="Wonder of Saya's Tales" width="180" height="119"><p>Published by Saya</p><p class="c">&copy; 2026 Saya. All rights reserved.</p></div></div>
+<div id="confirm" role="dialog" aria-modal="true" aria-labelledby="cfMsg" hidden><div class="box"><p id="cfMsg"></p><div class="row"><button id="cfYes"></button><button id="cfNo">Cancel</button></div></div></div>
 <div id="rnav" hidden><button id="rback" aria-label="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button id="rnext"><span>Next</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6"/></svg></button></div>
 <div id="bar"><div id="dots" hidden aria-hidden="true"></div><div id="read" class="rd"></div><button id="replay" aria-label="Read this page again">&#8635; Read again</button></div>
-<script src="../readalong.js" data-source="#read" data-theme="firefly" defer></script>
+<script src="../readalong.js?v=8166e392f" data-source="#read" data-theme="firefly" defer></script>
 <script>  /* each book's read-along theme; the deferred readalong.js above reads it once the page has loaded */
   const ra = document.currentScript.previousElementSibling, book = new URLSearchParams(location.search).get("book") || "kapi";
   document.getElementById("start").href = `?book=${book}&s=s01`;  // a plain link, so it works even when an old cached live.js has no handler for it
   Object.assign(ra.dataset, { theme: { mali: "lantern" }[book] || "firefly", story: `../${book}/story.json`, voice: `../${book}/voice/` });
 </script>
-<script type="module" src="../dist/live-BP56F6OU.js"></script>
-<script type="module" src="paperswap.js"></script>
-<script type="module" src="../members/members.js"></script>
+<script type="module" src="../dist/live-ZKVV52IK.js"></script>
+<script type="module" src="paperswap.js?v=8166e392f"></script>
+<script type="module" src="../members/members.js?v=8166e392f"></script>
 </body>
 </html>

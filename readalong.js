@@ -15,8 +15,9 @@
   const remember = on => { try { localStorage.setItem("readalong", on ? "on" : "off"); } catch {} };
 
   // Andika (SIL, drawn for children learning to read), self-hosted beside this script under the Open Font License
+  const needLao = !document.querySelector('link[href*="noto-sans-lao.css"]');
   document.head.insertAdjacentHTML("beforeend",
-    `<link rel="stylesheet" href="${new URL("fonts/andika/andika.css", me.src)}"><link rel="stylesheet" href="${new URL("fonts/noto-sans-lao/noto-sans-lao.css", me.src)}">`);
+    `<link rel="stylesheet" href="${new URL("fonts/andika/andika.css", me.src)}">${needLao ? `<link rel="stylesheet" href="${new URL("fonts/noto-sans-lao/noto-sans-lao.css", me.src)}">` : ""}`);
   const style = document.createElement("style");
   style.textContent = `
   .ra-page { position: fixed; z-index: 50; left: 0; right: 0; top: var(--ra-top, max(12vh, 80px)); margin: auto; width: min(88vw, 30em);
@@ -27,8 +28,8 @@
     box-shadow: 0 .4em 2.2em #0007, inset 0 0 1.4em var(--inner);
     opacity: 0; scale: .96; transition: opacity .5s, scale .5s; animation: ra-float 7s ease-in-out infinite; }
   .ra-page.show { opacity: 1; scale: 1; }
-  /* something important is behind the page: only the glass steps aside; the words stay whole, with a soft halo */
-  html.ra-dim .ra-page.show { background: none; border-color: transparent; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  /* something important is behind the page: the glass thins to a soft veil (no blur: the scene shows through); the words stay whole, with a soft halo */
+  html.ra-dim .ra-page.show { background: var(--veil); border-color: transparent; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
   html.ra-dim .ra-page::before { opacity: 0; }
   html.ra-dim .ra-page { --outline: 0 0 1px var(--halo), 0 0 2px var(--halo), 0 0 3px var(--halo), 0 0 6px var(--halo), 0 0 12px var(--halo); }
   html.ra-dim .ra-page span:not(.now), html.ra-dim .ra-sub { text-shadow: var(--outline); }  /* a tight outline, so the words hold over a busy painting */
@@ -40,10 +41,11 @@
     background: radial-gradient(60% 40% at 50% 0%, var(--shine), transparent 70%); }
   .ra-page p { margin: 0; position: relative; }
   .ra-en span { display: inline-block; }  /* the glow leaves at once, so only one word ever shines */
-  .ra-en .said { color: var(--said); opacity: .78; }  /* read words step back a little: the child keeps their place */
-  .ra-en .now { color: var(--now); opacity: 1; text-shadow: var(--glow); transform: translateY(-.07em) scale(1.08);
+  .ra-en .said { color: var(--said); opacity: .84; }  /* read words step back a little: the child keeps their place */
+  .ra-en .now { color: var(--now); opacity: 1; text-shadow: var(--glow); transform: translateY(-.07em);  /* no scale: a long word grown 8% covered the spaces beside it ("widecrane-embroideredsleeve", jttw-13 4.4) */
     transition: color .12s, text-shadow .12s, transform .12s; }
   .ra-sub { font-size: .68em; margin-top: .2em !important; opacity: .9; }
+  .ra-sub:lang(lo), .ra-sub:lang(th), .ra-sub:lang(zh), .ra-sub:lang(ja) { font-size: max(16px, .68em); }  /* stacked marks and CJK need at least 16 px on phones */
   .ra-sub:empty { display: none; }
   .ra-spark { position: absolute; width: .3em; height: .3em; margin: -.15em; border-radius: 50%; pointer-events: none;
     background: radial-gradient(var(--spark), transparent 70%); animation: ra-spark .9s ease-out forwards; }
@@ -60,10 +62,10 @@
     .ra-en { white-space: nowrap; } .ra-en.ra-wrap { white-space: normal; } }  /* one line, its font fitted to the width (fit()); past the 15 px floor it may wrap */
   [data-theme="firefly"] { --ink: #fbf4dd; --said: #fff1c2; --now: #ffe27a; --spark: #fff7a8; --shine: #d8ffc420;
     --glow: 0 0 .25em #ffd54a, 0 0 .8em #ffb300aa; --edge: #d6ffc438; --inner: #aaffaa14;
-    --glass: linear-gradient(160deg, #0e281eb8, #08161ab8); --halo: #04100c; }
-  [data-theme="lantern"] { --ink: #3b2412; --said: #5a3010; --now: #7a2600; --spark: #ffb347; --shine: #ffffff66;
+    --glass: linear-gradient(160deg, #0e281ec7, #08161ac7); --veil: linear-gradient(160deg, #0e281e59, #08161a59); --halo: #04100c; }
+  [data-theme="lantern"] { --ink: #3b2412; --said: #4a270d; --now: #7a2600; --spark: #ffb347; --shine: #ffffff66;
     --glow: 0 0 .3em #ffcf6b, 0 0 .9em #ffa53a; --edge: #a05a1e59; --inner: #ffc87859;
-    --glass: linear-gradient(170deg, #fff4dedb, #f7deb8d1); --halo: #fff4de; }`;
+    --glass: linear-gradient(170deg, #fff4dedb, #f7deb8d1); --veil: linear-gradient(170deg, #fff4de66, #f7deb861); --halo: #fff4de; }`;
   document.head.append(style);
 
   const page = document.createElement("div"), btn = document.createElement("button");

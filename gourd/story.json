@@ -369,7 +369,7 @@
     },
     {
      "id": "5.2",
-     "text": "But they did not share. \"This is OUR mango tree!\" \"No! It is OUR mango tree!\"",
+     "text": "But they did not share. \"This is OUR mango tree!\" \"No, it is OUR mango tree!\"",
      "say": [
       [
        "narrator",
@@ -381,13 +381,13 @@
       ],
       [
        "square",
-       "No! It is our mango tree!"
+       "No, it is our mango tree!"
       ]
      ]
     },
     {
      "id": "5.3",
-     "text": "\"We came out of the round door. We are the best!\" \"No! We came out of the square door. WE are the best!\"",
+     "text": "\"We came out of the round door. We are the best!\" \"No, we came out of the square door. WE are the best!\"",
      "say": [
       [
        "round",
@@ -395,7 +395,7 @@
       ],
       [
        "square",
-       "No! We came out of the square door. We are the best!"
+       "No, we came out of the square door. We are the best!"
       ]
      ]
     },

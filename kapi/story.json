@@ -593,11 +593,11 @@
   },
   {
    "id": "moral.5",
-   "text": "Heart has two meanings: the heart inside your body, and the heart of a fruit, the seed in the middle.",
+   "text": "Heart has two meanings. One is the heart inside your body, and one is the seed inside a fruit.",
    "say": [
     [
      "narrator",
-     "Heart has two meanings: the heart inside your body, and the heart of a fruit, the seed in the middle."
+     "Heart has two meanings. One is the heart inside your body, and one is the seed inside a fruit."
     ]
    ]
   }

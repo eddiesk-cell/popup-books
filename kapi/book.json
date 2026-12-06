@@ -1,4 +1,5 @@
 {
+ "cast3d": true,
  "learn": true,
  "released": true,
  "chars": "kapi-",
@@ -97,7 +98,10 @@
      "praise": "game.4.praise"
     },
     "start": "It is dark. Can you light the fireflies? Tap them!",
-    "halo": "#d9ec5c"
+    "halo": "#d9ec5c",
+    "phone": {
+     "fan": 62
+    }
    }
   },
   {
@@ -150,7 +154,10 @@
      "praise": "game.6.praise"
     },
     "start": "Bobo is worried. Tap the stars to see his thoughts!",
-    "halo": "#ffd257"
+    "halo": "#ffd257",
+    "phone": {
+     "fan": 62
+    }
    }
   },
   {
@@ -220,15 +227,15 @@
     "leap": {
      "clip": "Jump",
      "to": [
-      0.08,
-      0.1149,
-      0.3
+      0.03,
+      0.115,
+      0.18
      ],
      "then": "Idle",
      "face": [
       0.03,
-      -2.0,
-      0.0
+      -2,
+      0
      ]
     }
    }
@@ -257,7 +264,18 @@
      "start": "game.10.start",
      "praise": "game.10.praise"
     },
-    "start": "Tap the jamuns to drop the seeds to Lulu!"
+    "start": "Tap the jamuns to drop the seeds to Lulu!",
+    "phone": {
+     "view": {
+      "landscape": {
+       "close": true,
+       "skip": [
+        "bobo",
+        "lulu"
+       ]
+      }
+     }
+    }
    }
   },
   {
@@ -280,5 +298,10 @@
    "moral.4",
    "moral.5"
   ]
- }
+ },
+ "phoneModels": [
+  "kapi-bobo.glb",
+  "kapi-lulu.glb",
+  "kapi.glb"
+ ]
 }

@@ -656,7 +656,7 @@
     },
     {
      "id": "7.6",
-     "text": "Then he bit them all. \"HOT! HOT! HOT!\" They were little red chillies!",
+     "text": "Then he bit them all. \"HOT, HOT, HOT!\" They were little red chillies!",
      "say": [
       [
        "narrator",
@@ -664,7 +664,7 @@
       ],
       [
        "matsing",
-       "HOT! HOT! HOT!"
+       "HOT, HOT, HOT!"
       ],
       [
        "narrator",
@@ -756,11 +756,11 @@
     },
     {
      "id": "8.5",
-     "text": "\"Oh no!\" cried Pagong. \"Please, please, not the river! Anything but the river!\"",
+     "text": "\"Oh no,\" cried Pagong. \"Please, please, not the river! Anything but the river!\"",
      "say": [
       [
        "pagong",
-       "Oh no!"
+       "Oh no,"
       ],
       [
        "narrator",

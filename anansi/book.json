@@ -214,7 +214,8 @@
      "praise": "game.7.praise"
     },
     "start": "Pack the gifts! Match sweet yams to the bowl, the doll to the basket, and the drum to Anansi.",
-    "praise": "Everything is ready! Sweet golden yams, a smiling doll, and a joyful little drum!"
+    "praise": "Everything is ready! Sweet golden yams, a smiling doll, and a joyful little drum!",
+    "phone": {"fan":{"gap":60,"flat":true,"pin":["anansi"]}}
    }
   },
   {
@@ -307,7 +308,8 @@
      "praise": "game.10.praise"
     },
     "start": "Share the tales! Match the python scroll to Aso, leopard scroll to the boy, and fairy scroll to the girl.",
-    "praise": "Wonderful sharing! Laughter and warm magic fill the lantern-lit Ashanti courtyard!"
+    "praise": "Wonderful sharing! Laughter and warm magic fill the lantern-lit Ashanti courtyard!",
+    "phone": {"fan":{"gap":62,"pin":["aso","boy","girl"]}}
    }
   },
   {

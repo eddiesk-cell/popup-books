@@ -2,6 +2,7 @@
  "chars": "toad-",
  "title": "The Toad and the Sky King",
  "released": true,
+ "cast3d": true,
  "story": "story.json",
  "translations": "translations.json",
  "timing": "voice/timing.json",
@@ -33,6 +34,12 @@
     "voice": {
      "start": "game.1.start",
      "praise": "game.1.praise"
+    },
+    "phone": {
+     "fan": {
+      "gap": 62,
+      "flat": true
+     }
     }
    }
   },
@@ -61,6 +68,16 @@
     "voice": {
      "start": "game.2.start",
      "praise": "game.2.praise"
+    },
+    "phone": {
+     "fan": {
+      "gap": 62,
+      "flat": true,
+      "pin": [
+       "buffalo",
+       "kankak"
+      ]
+     }
     }
    }
   },
@@ -118,7 +135,58 @@
      ]
     ],
     "gait": {
-     "bizzy": "fly"
+     "bizzy": "fly",
+     "tik": "float",
+     "pinch": "float",
+     "frog1": "float",
+     "frog2": "float",
+     "frog3": "float",
+     "frog4": "float"
+    },
+    "phone": {
+     "pairs": [
+      [
+       "tik",
+       "mound"
+      ],
+      [
+       "bizzy",
+       "bee-nest"
+      ],
+      [
+       "pinch",
+       "rock-pile"
+      ],
+      [
+       "frog1",
+       "puddle"
+      ]
+     ],
+     "fan": {
+      "gap": 62,
+      "flat": true,
+      "pin": [
+       "bee-nest",
+       "puddle"
+      ]
+     }
+    },
+    "rate": {
+     "tik": 6,
+     "pinch": 3.5,
+     "frog1": 3,
+     "frog2": 3,
+     "frog3": 3,
+     "frog4": 3
+    },
+    "secs": 1.2,
+    "clip": {
+     "tik": "Walk",
+     "pinch": "Walk",
+     "frog1": "Hop",
+     "frog2": "Hop",
+     "frog3": "Hop",
+     "frog4": "Hop"
     }
    }
   },
@@ -164,6 +232,38 @@
       "count.9",
       "count.10"
      ]
+    },
+    "phone": {
+     "view": {
+      "close": true,
+      "clear": 0,
+      "skip": [
+       "road"
+      ],
+      "pitch": 66,
+      "xm": 0.052,
+      "zoom": 1.08,
+      "landscape": {
+       "pitch": 73,
+       "top": 122,
+       "low": 0.98,
+       "zoom": 1.06,
+       "targets": [
+        "road0",
+        "road1",
+        "road2",
+        "road3",
+        "road4",
+        "road5",
+        "road6",
+        "road7",
+        "road8",
+        "road9",
+        "top-cloud",
+        "kankak"
+       ]
+      }
+     }
     }
    }
   },
@@ -209,11 +309,7 @@
     "type": "timing",
     "before": "6.5",
     "targets": [
-     "toes0",
-     "toes1",
-     "toes2",
-     "toes3",
-     "toes4"
+     "toes0"
     ],
     "start": "Can we make him change his mind? Tap his toes when they peek out!",
     "praise": "He laughed... but still no rain!",
@@ -221,6 +317,9 @@
      "start": "game.6.start",
      "praise": "game.6.praise",
      "react": "game.6.react"
+    },
+    "step": {
+     "steps": 5
     }
    }
   },
@@ -274,6 +373,16 @@
     "voice": {
      "start": "game.8.start",
      "praise": "game.8.praise"
+    },
+    "phone": {
+     "fan": {
+      "gap": 62,
+      "flat": true,
+      "pin": [
+       "kankak",
+       "bizzy"
+      ]
+     }
     }
    }
   },
@@ -297,11 +406,36 @@
      "knot3",
      "knot4"
     ],
-    "start": "Slide your finger along the rope to untie each knot!",
+    "start": "Tap each knot on the rope to untie the rain clouds!",
     "praise": "All the clouds are free!",
     "voice": {
      "start": "game.9.start",
      "praise": "game.9.praise"
+    },
+    "phone": {
+     "shift": {
+      "knot1": [
+       0.17,
+       0,
+       0
+      ],
+      "knot2": [
+       0.36,
+       0,
+       0
+      ],
+      "knot3": [
+       -0.09,
+       0,
+       0
+      ],
+      "knot4": [
+       0.06,
+       0,
+       0
+      ]
+     },
+     "fan": 62
     }
    }
   },
@@ -354,6 +488,9 @@
     "voice": {
      "start": "game.10.start",
      "praise": "game.10.praise"
+    },
+    "phone": {
+     "fan": 62
     }
    }
   },
@@ -370,5 +507,10 @@
     "moral.7"
    ]
   }
+ ],
+ "phoneModels": [
+  "toad-girl.glb",
+  "toad-kankak.glb",
+  "toad-skyking-lo.glb"
  ]
 }

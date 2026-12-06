@@ -104,7 +104,8 @@
     "targets": ["pheasant", "monkey", "dog"],
     "start": "Help the three friends dizzy Chief Gorō! Tap Pheasant, Monkey, and Dog to make him spin.",
     "praise": "Round and round spins Chief Gorō! Ker-plunk!",
-    "voice": {"start": "game.7.start", "praise": "game.7.praise"}
+    "voice": {"start": "game.7.start", "praise": "game.7.praise"},
+    "phone": {"fan":{"gap":62,"flat":true}}
    }
   },
   {

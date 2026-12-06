@@ -231,8 +231,8 @@
    "culture": "Indian",
    "region": "asia",
    "spreads": [
-    11,
-    11
+    10,
+    10
    ],
    "status": "ready",
    "link": "../live/?book=kapi&s=s01"
@@ -253,8 +253,8 @@
    "culture": "Lao",
    "region": "sea",
    "spreads": [
-    7,
-    7
+    6,
+    6
    ],
    "status": "ready",
    "link": "../live/?book=mali&s=s01"
@@ -360,8 +360,8 @@
    "culture": "Lao",
    "region": "sea",
    "spreads": [
-    11,
-    11
+    10,
+    10
    ],
    "status": "ready",
    "link": "../live/?book=toad-king&s=s01"

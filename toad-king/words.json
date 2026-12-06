@@ -2494,60 +2494,6 @@
         "s01"
       ]
     },
-    "dung-beetle.0": {
-      "en": "A dung beetle.",
-      "lo": "ແມງກຸດຈີ່.",
-      "th": "ด้วงมูลสัตว์",
-      "zh": "一只屎壳郎。",
-      "ja": "フンコロガシ。",
-      "who": "narrator",
-      "tag": "what"
-    },
-    "dung-beetle.1": {
-      "en": "It rolls a ball of animal dung.",
-      "lo": "ມັນກິ້ງກ້ອນຂີ້ສັດ.",
-      "th": "กลิ้งก้อนมูลสัตว์",
-      "zh": "它推着一个动物的粪球。",
-      "ja": "どうぶつの うんちの たまを ころがすよ。",
-      "who": "narrator",
-      "tag": "does"
-    },
-    "dung-beetle.2": {
-      "en": "Push, push, push!",
-      "lo": "ຊຸກ, ຊຸກ, ຊຸກ!",
-      "th": "ดัน ดัน ดัน!",
-      "zh": "推，推，推！",
-      "ja": "おす、おす、おす！",
-      "who": "narrator",
-      "tag": "does"
-    },
-    "dung-beetle.3": {
-      "en": "The ball is bigger than the beetle.",
-      "lo": "ກ້ອນກົມໃຫຍ່ກວ່າແມງ.",
-      "th": "ก้อนกลมใหญ่กว่าด้วง",
-      "zh": "粪球比甲虫还大。",
-      "ja": "たまは むしより おおきいよ。",
-      "who": "narrator",
-      "tag": "looks"
-    },
-    "dung-beetle.4": {
-      "en": "It has six legs.",
-      "lo": "ມັນມີຫົກຂາ.",
-      "th": "มีหกขา",
-      "zh": "它有六条腿。",
-      "ja": "あしが ろっぽん あるよ。",
-      "who": "narrator",
-      "tag": "fact"
-    },
-    "dung-beetle.5": {
-      "en": "It pushes the ball backwards.",
-      "lo": "ມັນຍູ້ກ້ອນຖອຍຫຼັງ.",
-      "th": "ดันก้อนถอยหลัง",
-      "zh": "它倒着推球。",
-      "ja": "うしろむきで おすよ。",
-      "who": "narrator",
-      "tag": "fact"
-    },
     "thread-spider.0": {
       "en": "A tiny spider.",
       "lo": "ແມງມຸມໂຕນ້ອຍ.",
@@ -2599,69 +2545,6 @@
       "th": "แมงมุมมีแปดขา",
       "zh": "蜘蛛有八条腿。",
       "ja": "クモは あしが はっぽん。",
-      "who": "narrator",
-      "tag": "fact"
-    },
-    "haystack-mouse.0": {
-      "en": "A mouse.",
-      "lo": "ໜູໂຕໜຶ່ງ.",
-      "th": "หนูตัวหนึ่ง",
-      "zh": "一只老鼠。",
-      "ja": "ねずみ。",
-      "who": "narrator",
-      "tag": "what"
-    },
-    "haystack-mouse.1": {
-      "en": "It is very small.",
-      "lo": "ມັນນ້ອຍຫຼາຍ.",
-      "th": "ตัวเล็กมาก",
-      "zh": "它非常小。",
-      "ja": "とっても ちいさいよ。",
-      "who": "narrator",
-      "tag": "looks"
-    },
-    "haystack-mouse.2": {
-      "en": "It has a pink nose.",
-      "lo": "ມັນມີດັງສີບົວ.",
-      "th": "จมูกสีชมพู",
-      "zh": "它有粉红色的鼻子。",
-      "ja": "はなが ピンクいろだよ。",
-      "who": "narrator",
-      "tag": "looks"
-    },
-    "haystack-mouse.3": {
-      "en": "It hides in the straw.",
-      "lo": "ມັນຊ່ອນຢູ່ໃນກອງເຟືອງ.",
-      "th": "ซ่อนอยู่ในกองฟาง",
-      "zh": "它躲在稻草里。",
-      "ja": "わらに かくれるよ。",
-      "who": "narrator",
-      "tag": "does"
-    },
-    "haystack-mouse.4": {
-      "en": "Squeak!",
-      "lo": "ຈີ໊ດ!",
-      "th": "จี๊ด!",
-      "zh": "吱吱！",
-      "ja": "チュー！",
-      "who": "narrator",
-      "tag": "sound"
-    },
-    "haystack-mouse.5": {
-      "en": "It peeks out and ducks back.",
-      "lo": "ມັນແງ່ມອອກມາ ແລ້ວຊ່ອນຄືນ.",
-      "th": "โผล่ออกมาแล้วหลบกลับ",
-      "zh": "它探出头，又缩回去。",
-      "ja": "かおを だして また かくれるよ。",
-      "who": "narrator",
-      "tag": "does"
-    },
-    "haystack-mouse.6": {
-      "en": "A mouse nibbles seeds and grain.",
-      "lo": "ໜູແທະເມັດ ແລະ ເຂົ້າ.",
-      "th": "หนูแทะเมล็ดและข้าว",
-      "zh": "老鼠啃种子和谷粒。",
-      "ja": "ねずみは たねや おこめを かじるよ。",
       "who": "narrator",
       "tag": "fact"
     },
@@ -12162,14 +12045,6 @@
       "butterfly.5",
       "butterfly.6"
     ],
-    "dung-beetle": [
-      "dung-beetle.0",
-      "dung-beetle.1",
-      "dung-beetle.2",
-      "dung-beetle.3",
-      "dung-beetle.4",
-      "dung-beetle.5"
-    ],
     "thread-spider": [
       "thread-spider.0",
       "thread-spider.1",
@@ -12177,15 +12052,6 @@
       "thread-spider.3",
       "thread-spider.4",
       "thread-spider.5"
-    ],
-    "haystack-mouse": [
-      "haystack-mouse.0",
-      "haystack-mouse.1",
-      "haystack-mouse.2",
-      "haystack-mouse.3",
-      "haystack-mouse.4",
-      "haystack-mouse.5",
-      "haystack-mouse.6"
     ],
     "well": [
       "well.0",
@@ -13450,9 +13316,7 @@
     "squirrel",
     "egret",
     "butterfly",
-    "dung-beetle",
     "thread-spider",
-    "haystack-mouse",
     "quail",
     "millipede",
     "cricket",
@@ -13596,26 +13460,12 @@
       "zh": "蝴蝶",
       "ja": "ちょうちょ"
     },
-    "dung-beetle": {
-      "en": "dung beetle",
-      "lo": "ແມງກຸດຈີ່",
-      "th": "ด้วงมูลสัตว์",
-      "zh": "屎壳郎",
-      "ja": "フンコロガシ"
-    },
     "thread-spider": {
       "en": "spider",
       "lo": "ແມງມຸມ",
       "th": "แมงมุม",
       "zh": "蜘蛛",
       "ja": "クモ"
-    },
-    "haystack-mouse": {
-      "en": "mouse",
-      "lo": "ໜູ",
-      "th": "หนู",
-      "zh": "老鼠",
-      "ja": "ねずみ"
     },
     "well": {
       "en": "well",
@@ -14588,15 +14438,11 @@
     "squirrel": "squirrel",
     "egret": "egret",
     "butterfly": "butterfly",
-    "dung-beetle": "dung-beetle",
-    "beetle": "dung-beetle",
     "lapwing": "lapwing",
     "thread-spider": "thread-spider",
     "spider": "thread-spider",
     "sleepy-frog": "sleepy-frog",
     "frog": "sleepy-frog",
-    "haystack-mouse": "haystack-mouse",
-    "mouse": "haystack-mouse",
     "well": "well",
     "bucket": "bucket",
     "crack-tile": "crack-tile",
@@ -14690,7 +14536,7 @@
     "mayflies": "mayflies",
     "bees": "bees",
     "bee-eater": "bee-eater",
-    "bee-nest": "bee-nest",
+    "bee-nest": "bees",
     "footprints": "footprints",
     "old-sandal": "old-sandal",
     "water-strider": "water-strider",
@@ -14995,7 +14841,14 @@
     "groundrow-green-l": "green-fields",
     "groundrow-green-r": "green-fields",
     "leg-green-l": "green-plants",
-    "leg-green-r": "green-plants"
+    "leg-green-r": "green-plants",
+    "toes0": "footstool",
+    "knot0": "knot",
+    "knot1": "knot",
+    "knot2": "knot",
+    "knot3": "knot",
+    "knot4": "knot",
+    "village-scenery": "great-tree"
   },
   "maps": {
     "s02": {

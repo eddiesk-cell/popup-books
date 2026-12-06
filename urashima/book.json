@@ -222,7 +222,8 @@
     "voice": {
      "start": "game.7.start",
      "praise": "game.7.praise"
-    }
+    },
+    "phone": {"fan":62}
    }
   },
   {

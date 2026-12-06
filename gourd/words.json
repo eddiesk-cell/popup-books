@@ -25,7 +25,18 @@
 "zh": "我穿着靛蓝色的粗布衫，头上包着格子头巾。",
 "ja": "あいぞめの シャツに チェックの ぬのを あたまに まいておるよ。",
 "who": "punyeu",
-"tag": "say"
+"tag": "say",
+"sp": [
+"s01",
+"s02",
+"s03",
+"s04",
+"s05",
+"s06",
+"s07",
+"s08",
+"s09"
+]
 },
 "punyeu.3": {
 "en": "I care for the rice field and the quiet valley.",
@@ -85,6 +96,19 @@
 "s11"
 ]
 },
+"punyeu.9": {
+"en": "I wear my bright red mask and long flowing hair to dance at New Year!",
+"lo": "ຂ້ອຍໃສ່ໜ້າກາກສີແດງສົດໃສ ແລະ ຜົມຍາວມາຟ້ອນໃນປີໃໝ່!",
+"th": "ข้าใส่หน้ากากสีแดงสดใสและผมยาวมาฟ้อนรำในวันปีใหม่!",
+"zh": "我戴着鲜红的面具，披着长发在新年欢快地跳舞！",
+"ja": "あかい おめんと ながい かみで しんねんに おどるんじゃよ！",
+"who": "punyeu",
+"tag": "say",
+"sp": [
+"s10",
+"s11"
+]
+},
 "nyanyeu.0": {
 "en": "I am Nya Nyeu. Nya means grandmother in Lao!",
 "lo": "ຂ້ອຍແມ່ນຍ່າເຍີ. ຍ່າແປວ່າແມ່ເຖົ້າໃນພາສາລາວ!",
@@ -110,7 +134,18 @@
 "zh": "我穿着手工织就的老挝筒裙，披着红披肩。",
 "ja": "ておりの ラオスの シンと あかい ショールを きていますよ。",
 "who": "nyanyeu",
-"tag": "say"
+"tag": "say",
+"sp": [
+"s01",
+"s02",
+"s03",
+"s04",
+"s05",
+"s06",
+"s07",
+"s08",
+"s09"
+]
 },
 "nyanyeu.3": {
 "en": "I tend the hearth fire and cook warm sticky rice.",
@@ -128,7 +163,18 @@
 "zh": "我的银发整整齐齐地盘成一个发髻。",
 "ja": "ぎんいろの かみを きれいに おだんごに むすんでいるわ。",
 "who": "nyanyeu",
-"tag": "say"
+"tag": "say",
+"sp": [
+"s01",
+"s02",
+"s03",
+"s04",
+"s05",
+"s06",
+"s07",
+"s08",
+"s09"
+]
 },
 "nyanyeu.5": {
 "en": "Pu Nyeu and I love every child like our own family.",
@@ -163,6 +209,32 @@
 "th": "ดูหน้ากากแสนสนุกของพวกเราตอนกลับมาปีใหม่สิ!",
 "zh": "看我们新年回来时戴着多么欢快的面具！",
 "ja": "しんねんに かえってきたときの たのしい おめんを みてね！",
+"who": "nyanyeu",
+"tag": "say",
+"sp": [
+"s10",
+"s11"
+]
+},
+"nyanyeu.9": {
+"en": "My long shaggy hair swishes as we dance through the festival!",
+"lo": "ຜົມຍາວຂອງຂ້ອຍແກວ່ງໄປມາເວລາພວກເຮົາຟ້ອນໃນງານບຸນ!",
+"th": "ผมยาวของข้าพลิ้วไหวเวลาพวกเราฟ้อนรำในงานบุญ!",
+"zh": "我们在节庆中起舞时，我的长长蓬发随风摆动！",
+"ja": "おまつりで おどると ながい かみが さらさら ゆれるのよ！",
+"who": "nyanyeu",
+"tag": "say",
+"sp": [
+"s10",
+"s11"
+]
+},
+"nyanyeu.10": {
+"en": "Our bright red masks bring smiles and blessings to every child!",
+"lo": "ໜ້າກາກສີແດງສົດໃສຂອງພວກເຮົານຳຮອຍຍິ້ມ ແລະ ພອນມາສູ່ເດັກນ້ອຍທຸກຄົນ!",
+"th": "หน้ากากสีแดงสดใสของพวกเรานำรอยยิ้มและพรมาสู่เด็กๆ ทุกคน!",
+"zh": "我们鲜红的面具给每个孩子带来笑容与祝福！",
+"ja": "あかい おめんが こどもたち みんなに えがおと しあわせを とどけるわ！",
 "who": "nyanyeu",
 "tag": "say",
 "sp": [
@@ -231,7 +303,18 @@
 "zh": "我的脖子上戴着一条亮绿色的项圈。",
 "ja": "くびに あかるい みどりの くびわを つけてるよ。",
 "who": "lion",
-"tag": "say"
+"tag": "say",
+"sp": [
+"s01",
+"s02",
+"s03",
+"s04",
+"s05",
+"s06",
+"s07",
+"s08",
+"s09"
+]
 },
 "lion.7": {
 "en": "Friends who share make the whole valley happy!",
@@ -301,11 +384,11 @@
 "tag": "say"
 },
 "khun-borom.5": {
-"en": "My golden crown shines gently in the morning sun.",
-"lo": "ມົງກຸດຄຳຂອງຂ້ອຍສ່ອງແສງອ່ອນໆໃນແສງແດດຍາມເຊົ້າ.",
-"th": "มงกุฎทองของข้าส่องแสงอ่อนๆ ในแสงแดดยามเช้า",
-"zh": "我的金冠在晨光中泛着柔和的光芒。",
-"ja": "きんの かんむりが あさひに やさしく かがやきます。",
+"en": "My golden crown gleams warmly in the light.",
+"lo": "ມົງກຸດຄຳຂອງຂ້ອຍສ່ອງແສງອົບອຸ່ນໃນແສງສະຫວ່າງ.",
+"th": "มงกุฎทองของข้าเปล่งประกายอบอุ่นในแสงสว่าง",
+"zh": "我的金冠在光芒中泛着温暖的光泽。",
+"ja": "きんの かんむりが ひかりの なかで あたたかく かがやきます。",
 "who": "khunborom",
 "tag": "say"
 },
@@ -778,11 +861,11 @@
 "tag": "does"
 },
 "child.0": {
-"en": "A village child. Laughing and playing in the sunny square!",
-"lo": "ເດັກນ້ອຍ. ຫົວເລາະ ແລະ ຫຼິ້ນຢ່າງມ່ວນຊື່ນຢູ່ເດີ່ນບ້ານ!",
-"th": "เด็กน้อย หัวเราะและเล่นอย่างสนุกสนานในลานบ้าน!",
-"zh": "村里的孩子。在阳光明媚的广场上欢笑玩耍！",
-"ja": "こども。おひさまの したで げんきに わらって あそんでいるよ！",
+"en": "A village child. Curious, lively, and quick to help friends!",
+"lo": "ເດັກນ້ອຍ. ຊ່າງສົງໄສ, ຄຶກຄື້ນ, ແລະ ວ່ອງໄວໃນການຊ່ວຍໝູ່!",
+"th": "เด็กน้อย ช่างสงสัย ร่าเริง และพร้อมช่วยเพื่อนเสมอ!",
+"zh": "村里的孩子。好奇、活泼，总爱热心帮助朋友！",
+"ja": "こども。しりたがりで げんきいっぱい、ともだちを すぐ たすけるよ！",
 "who": "narrator",
 "tag": "what"
 },
@@ -1997,7 +2080,7 @@
 "lo": "ໂນນຫຍ້າ. ຫຍ້າສີຂຽວອ່ອນ ແລະ ດອກໄມ້ປົກຄຸມໂນນດິນ.",
 "th": "เนินหญ้า หญ้าสีเขียวอ่อนและดอกไม้ปกคลุมเนินดิน",
 "zh": "草坡。柔软的绿草和野花覆盖着小土丘。",
-"ja": "くさのおカ。やわらかい みどりと はなが こんもり さいているよ。",
+"ja": "くさのおか。やわらかい みどりと はなが こんもり さいているよ。",
 "who": "narrator",
 "tag": "what"
 },
@@ -2048,7 +2131,7 @@
 },
 "knot.1": {
 "en": "Knock, knock! Someone is singing and laughing inside the shell.",
-"lo": "ກ໊ອກໆ! ມີຄົນກຳລັງຮ້ອງເພງ ແລະ ຫົວເລາະຢູ່ຂ້າງໃນເປືອກ.",
+"lo": "ກຶກໆ! ມີຄົນກຳລັງຮ້ອງເພງ ແລະ ຫົວຢູ່ຂ້າງໃນເປືອກ.",
 "th": "ก๊อกๆ! มีคนกำลังร้องเพลงและหัวเราะอยู่ข้างในเปลือก",
 "zh": "咚咚！有人在葫芦壳里面唱歌和欢笑呢。",
 "ja": "とんとん！ なかで だれかが うたったり わらったり しているよ。",
@@ -3713,7 +3796,8 @@
 "punyeu.5",
 "punyeu.6",
 "punyeu.7",
-"punyeu.8"
+"punyeu.8",
+"punyeu.9"
 ],
 "pu-nyeu": [
 "punyeu.0",
@@ -3724,7 +3808,8 @@
 "punyeu.5",
 "punyeu.6",
 "punyeu.7",
-"punyeu.8"
+"punyeu.8",
+"punyeu.9"
 ],
 "pu-nyeu-newyear": [
 "punyeu.0",
@@ -3735,7 +3820,8 @@
 "punyeu.5",
 "punyeu.6",
 "punyeu.7",
-"punyeu.8"
+"punyeu.8",
+"punyeu.9"
 ],
 "nyanyeu": [
 "nyanyeu.0",
@@ -3746,7 +3832,9 @@
 "nyanyeu.5",
 "nyanyeu.6",
 "nyanyeu.7",
-"nyanyeu.8"
+"nyanyeu.8",
+"nyanyeu.9",
+"nyanyeu.10"
 ],
 "nya-nyeu": [
 "nyanyeu.0",
@@ -3757,7 +3845,9 @@
 "nyanyeu.5",
 "nyanyeu.6",
 "nyanyeu.7",
-"nyanyeu.8"
+"nyanyeu.8",
+"nyanyeu.9",
+"nyanyeu.10"
 ],
 "nya-nyeu-newyear": [
 "nyanyeu.0",
@@ -3768,7 +3858,9 @@
 "nyanyeu.5",
 "nyanyeu.6",
 "nyanyeu.7",
-"nyanyeu.8"
+"nyanyeu.8",
+"nyanyeu.9",
+"nyanyeu.10"
 ],
 "lion": [
 "lion.0",
@@ -4820,7 +4912,7 @@
 "lo": "ໂນນຫຍ້າ",
 "th": "เนินหญ้า",
 "zh": "草坡",
-"ja": "くさのおカ"
+"ja": "くさのおか"
 },
 "knot": {
 "en": "gourd knot",
@@ -5224,7 +5316,6 @@
 "p7-c11": "child",
 "p7-c10": "child",
 "posed-moth": "moth",
-"posed-bat": "bat",
 "dry-stones": "stones",
 "sky-night": "sky",
 "p7-c": "villager",
@@ -5254,8 +5345,10 @@
 "pole1": "lamp",
 "p9-A": "villager",
 "p9-B": "villager",
+"posed-bat": "bat",
 "moon": "moon",
 "sky-day": "sky",
+"vine-foot": "vine",
 "table-a": "table",
 "table-b": "table",
 "rice-baskets": "basket",
