@@ -43,15 +43,28 @@
         "praise": "Ten suns, ready to fly!",
         "phone": {
           "halo": false,
+          "view": {
+            "close": true,
+            "clear": 0,
+            "pitch": 16,
+            "xm": 0.065,
+            "zoom": 1.08,
+            "landscape": {
+              "pitch": 15,
+              "low": 0.95,
+              "zoom": 1.0
+            }
+          },
           "fan": {
+            "inPlane": true,
             "gap": 58,
             "xRange": [
-              0.075,
-              0.885
+              0.1,
+              0.84
             ],
             "yRange": [
-              0.435,
-              0.562
+              0.44,
+              0.6
             ]
           }
         }
