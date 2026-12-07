@@ -1,0 +1,29 @@
+{
+ "puppet": "momotaro-lantern-post",
+ "size": 0.105,
+ "metres_per_pixel": 0.000141,
+ "rest": {},
+ "versions": [
+  "day"
+ ],
+ "hinge_sign_note": "no internal hinges: one-piece cut-out paper puppet.",
+ "note": "Momotaro book 8 paper puppet: Edo wooden garden post with a warm red-and-gold hanging paper festival lantern.",
+ "parts": [
+  {
+   "name": "body",
+   "png": "cards/puppets/momotaro-lantern-post/body.png",
+   "size": [
+    0.0404,
+    0.105
+   ],
+   "pivot": [
+    0.5,
+    0.002
+   ],
+   "parent": null,
+   "attach": null,
+   "z": 0,
+   "hinge": null
+  }
+ ]
+}

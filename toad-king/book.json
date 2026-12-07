@@ -55,6 +55,7 @@
    ],
    "game": {
     "type": "collect",
+    "ordered": true,
     "targets": [
      "buffalo",
      "dog",
@@ -167,7 +168,9 @@
       "flat": true,
       "pin": [
        "bee-nest",
-       "puddle"
+       "puddle",
+       "mound",
+       "tik"
       ]
      }
     },
@@ -187,7 +190,8 @@
      "frog2": "Hop",
      "frog3": "Hop",
      "frog4": "Hop"
-    }
+    },
+    "stop": 0.22
    }
   },
   {
@@ -202,6 +206,7 @@
    ],
    "game": {
     "type": "order",
+    "tapSfx": "tk-i-mud",
     "before": "4.4",
     "targets": [
      "road0",
@@ -320,6 +325,16 @@
     },
     "step": {
      "steps": 5
+    },
+    "phone": {
+     "view": {
+      "close": true,
+      "pitch": 22,
+      "targets": [
+       "toes0",
+       "skyking"
+      ]
+     }
     }
    }
   },
@@ -414,28 +429,42 @@
     },
     "phone": {
      "shift": {
+      "knot0": [
+       0.22,
+       0,
+       0
+      ],
       "knot1": [
-       0.17,
+       0.18,
        0,
        0
       ],
       "knot2": [
-       0.36,
+       0.16,
        0,
        0
       ],
       "knot3": [
-       -0.09,
+       -0.2,
        0,
        0
       ],
       "knot4": [
-       0.06,
+       -0.22,
        0,
        0
       ]
      },
-     "fan": 62
+     "fan": 62,
+     "view": {
+      "close": true,
+      "pitch": 62,
+      "zoom": 1.06,
+      "landscape": {
+       "pitch": 74,
+       "zoom": 1.05
+      }
+     }
     }
    }
   },
@@ -490,7 +519,15 @@
      "praise": "game.10.praise"
     },
     "phone": {
-     "fan": 62
+     "view": {
+      "close": true,
+      "pitch": 20,
+      "zoom": 1.06,
+      "landscape": {
+       "pitch": 20,
+       "zoom": 1.32
+      }
+     }
     }
    }
   },
@@ -510,6 +547,7 @@
  ],
  "phoneModels": [
   "toad-girl.glb",
+  "toad-kankak-s07.glb",
   "toad-kankak.glb",
   "toad-skyking-lo.glb"
  ]

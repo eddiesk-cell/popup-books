@@ -40,11 +40,24 @@
     },
     "phone": {
      "view": {
-      "close": true,
-      "clear": 0,
-      "pitch": 22,
-      "xm": 0.12,
-      "zoom": 0.66
+      "portrait": {
+       "close": true,
+       "clear": 0,
+       "pitch": 28,
+       "xm": 0.14,
+       "zoom": 0.28
+      },
+      "landscape": {
+       "targets": [
+        "peach-giant"
+       ],
+       "close": true,
+       "clear": 0,
+       "pitch": 32,
+       "xm": 0.25,
+       "low": 0.84,
+       "zoom": 0.45
+      }
      }
     }
    }
@@ -130,6 +143,33 @@
     "voice": {
      "start": "game.4.start",
      "praise": "game.4.praise"
+    },
+    "phone": {
+     "view": {
+      "portrait": {
+       "targets": [
+        "dumpling-c",
+        "wooden-oar",
+        "white-sail"
+       ],
+       "pitch": 42,
+       "xm": 0.1,
+       "low": 0.84
+      },
+      "landscape": {
+       "targets": [
+        "dumpling-c",
+        "wooden-oar",
+        "white-sail",
+        "momotaro-offer",
+        "sailboat",
+        "pheasant"
+       ],
+       "pitch": 26,
+       "xm": 0.06,
+       "low": 0.88
+      }
+     }
     }
    }
   },
@@ -162,15 +202,23 @@
     },
     "phone": {
      "view": {
-      "close": true,
-      "clear": 0,
-      "pitch": 24,
-      "xm": 0.08,
-      "zoom": 1.05,
+      "portrait": {
+       "pitch": 42,
+       "xm": 0.08,
+       "top": 0.48,
+       "low": 0.9,
+       "zoom": 1.45
+      },
       "landscape": {
-       "pitch": 20,
-       "low": 0.96,
-       "zoom": 1.32
+       "targets": [
+        "sea-rock-1",
+        "sea-rock-2",
+        "sea-rock-3"
+       ],
+       "pitch": 28,
+       "xm": 0.08,
+       "low": 0.9,
+       "zoom": 1.6
       }
      }
     }
@@ -199,6 +247,33 @@
     "voice": {
      "start": "game.6.start",
      "praise": "game.6.praise"
+    },
+    "phone": {
+     "view": {
+      "portrait": {
+       "targets": [
+        "pheasant",
+        "monkey",
+        "dog"
+       ],
+       "pitch": 42,
+       "xm": 0.1,
+       "top": 0.46,
+       "low": 0.88
+      },
+      "landscape": {
+       "targets": [
+        "momotaro",
+        "pheasant",
+        "monkey",
+        "dog",
+        "blue-ogre"
+       ],
+       "pitch": 26,
+       "xm": 0.06,
+       "low": 0.88
+      }
+     }
     }
    }
   },
@@ -322,7 +397,6 @@
    "game": {
     "type": "collect",
     "tap": "light",
-    "lit_glow": 1,
     "before": "10.3",
     "targets": [
      "fest-lantern-1",
@@ -335,6 +409,37 @@
     "voice": {
      "start": "game.10.start",
      "praise": "game.10.praise"
+    },
+    "halo": false,
+    "phone": {
+     "view": {
+      "portrait": {
+       "targets": [
+        "fest-lantern-1",
+        "fest-lantern-2",
+        "fest-lantern-3",
+        "fest-lantern-4"
+       ],
+       "pitch": 46,
+       "xm": 0.08,
+       "top": 0.5,
+       "low": 0.9
+      },
+      "landscape": {
+       "targets": [
+        "grandpa",
+        "momotaro",
+        "grandma",
+        "fest-lantern-1",
+        "fest-lantern-2",
+        "fest-lantern-3",
+        "fest-lantern-4"
+       ],
+       "pitch": 26,
+       "xm": 0.06,
+       "low": 0.9
+      }
+     }
     }
    }
   },

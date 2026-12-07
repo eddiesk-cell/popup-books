@@ -2,7 +2,7 @@
  "released": true,
  "words": true,
  "chars": "urashima-",
- "title": "Urashima Tarō and the Sea Palace",
+ "title": "Urashima Tar\u014d and the Sea Palace",
  "story": "story.json",
  "translations": "translations.json",
  "timing": "voice/timing.json",
@@ -27,12 +27,974 @@
      "wood-3",
      "wood-4"
     ],
-    "start": "Help Tarō clear the beach! Tap each driftwood stick so the turtle can reach the sea.",
-    "praise": "The path is clear! Swim home, little friend!",
     "voice": {
      "start": "game.1.start",
      "praise": "game.1.praise"
     }
+   },
+   "acts": [
+    {
+     "who": "taro",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "sea-turtle-pop",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "boys",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "wood-1",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "wood-2",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "wood-3",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "wood-4",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "taro-walk",
+     "do": "walk",
+     "to": [
+      -0.38,
+      -0.24
+     ],
+     "rate": 1.15,
+     "word": "Long",
+     "line": "1.1"
+    },
+    {
+     "who": "taro-walk",
+     "do": "hide",
+     "fade": 0,
+     "word": "kind",
+     "line": "1.1"
+    },
+    {
+     "who": "taro",
+     "do": "show",
+     "fade": 0,
+     "word": "kind",
+     "line": "1.1"
+    },
+    {
+     "who": "taro",
+     "do": "clip",
+     "word": "gentle",
+     "line": "1.2",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "boys",
+     "do": "show",
+     "fade": 0.25,
+     "word": "evening",
+     "line": "1.3"
+    },
+    {
+     "who": "wood-1",
+     "do": "show",
+     "fade": 0.25,
+     "word": "evening",
+     "line": "1.3"
+    },
+    {
+     "who": "wood-2",
+     "do": "show",
+     "fade": 0.25,
+     "word": "evening",
+     "line": "1.3"
+    },
+    {
+     "who": "wood-3",
+     "do": "show",
+     "fade": 0.25,
+     "word": "evening",
+     "line": "1.3"
+    },
+    {
+     "who": "wood-4",
+     "do": "show",
+     "fade": 0.25,
+     "word": "evening",
+     "line": "1.3"
+    },
+    {
+     "who": "boys",
+     "do": "rise",
+     "word": "noisy",
+     "line": "1.3",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "1.3",
+     "who": "boys",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "wood-1",
+     "do": "rise",
+     "word": "piled",
+     "line": "1.3",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "1.3",
+     "who": "wood-1",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "wood-2",
+     "do": "rise",
+     "word": "piled",
+     "line": "1.3",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "1.3",
+     "who": "wood-2",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "wood-3",
+     "do": "rise",
+     "word": "piled",
+     "line": "1.3",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "1.3",
+     "who": "wood-3",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "wood-4",
+     "do": "rise",
+     "word": "piled",
+     "line": "1.3",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "1.3",
+     "who": "wood-4",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "sea-turtle-beach",
+     "do": "clip",
+     "word": "turtle",
+     "line": "1.3",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "taro",
+     "do": "clip",
+     "word": "Please",
+     "line": "1.4",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "boys",
+     "do": "clip",
+     "word": "nodded",
+     "line": "1.4",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "boys",
+     "do": "walk",
+     "to": [
+      -0.74,
+      -0.16
+     ],
+     "rate": 1.8,
+     "word": "ran",
+     "line": "1.4"
+    },
+    {
+     "who": "boys",
+     "do": "hide",
+     "after": "walk",
+     "line": "1.4"
+    },
+    {
+     "who": "wood-1",
+     "do": "hide",
+     "fade": 0.25,
+     "word": "guided",
+     "line": "1.5"
+    },
+    {
+     "who": "wood-2",
+     "do": "hide",
+     "fade": 0.25,
+     "word": "guided",
+     "line": "1.5"
+    },
+    {
+     "who": "wood-3",
+     "do": "hide",
+     "fade": 0.25,
+     "word": "guided",
+     "line": "1.5"
+    },
+    {
+     "who": "wood-4",
+     "do": "hide",
+     "fade": 0.25,
+     "word": "guided",
+     "line": "1.5"
+    },
+    {
+     "who": "taro",
+     "do": "walk",
+     "to": [
+      -0.16,
+      -0.26
+     ],
+     "rate": 1.6,
+     "word": "guided",
+     "line": "1.5"
+    },
+    {
+     "who": "sea-turtle-beach",
+     "do": "float",
+     "clip": "Idle",
+     "sway": 0,
+     "to": [
+      0.38,
+      -0.14,
+      0
+     ],
+     "secs": 2.2,
+     "word": "guided",
+     "line": "1.5"
+    },
+    {
+     "who": "sea-turtle-beach",
+     "do": "hide",
+     "fade": 0,
+     "word": "Splash",
+     "line": "1.5"
+    },
+    {
+     "who": "sea-turtle-pop",
+     "do": "show",
+     "fade": 0,
+     "word": "Splash",
+     "line": "1.5"
+    },
+    {
+     "who": "sea-turtle-pop",
+     "do": "float",
+     "clip": "Idle",
+     "sway": 0.005,
+     "to": [
+      0.42,
+      -0.12,
+      0
+     ],
+     "secs": 1.8,
+     "word": "swam",
+     "line": "1.5"
+    },
+    {
+     "who": "sea-turtle-pop",
+     "do": "rise",
+     "word": "looked",
+     "line": "1.5",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "1.5",
+     "who": "sea-turtle-pop",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "taro",
+     "do": "clip",
+     "word": "ever",
+     "line": "1.5",
+     "clip": "Tilt",
+     "then": "Idle"
+    }
+   ],
+   "light": {
+    "cues": [
+     {
+      "light": "sun",
+      "level": 1.0,
+      "tint": [
+       1.0,
+       0.97,
+       0.88
+      ],
+      "line": "1.1",
+      "seconds": 0.1
+     },
+     {
+      "light": "fill",
+      "level": 0.78,
+      "tint": [
+       1.0,
+       0.9,
+       0.76
+      ],
+      "line": "1.1",
+      "seconds": 0.1
+     },
+     {
+      "light": "sun",
+      "level": 0.86,
+      "tint": [
+       1.0,
+       0.88,
+       0.74
+      ],
+      "line": "1.3",
+      "seconds": 3.5,
+      "word": "evening"
+     },
+     {
+      "light": "fill",
+      "level": 0.8,
+      "tint": [
+       1.0,
+       0.9,
+       0.76
+      ],
+      "line": "1.3",
+      "seconds": 3.5,
+      "word": "evening"
+     },
+     {
+      "light": "sun",
+      "level": 0.86,
+      "tint": [
+       1.0,
+       0.88,
+       0.74
+      ],
+      "line": "1.5",
+      "seconds": 3.0,
+      "word": "sunset"
+     },
+     {
+      "light": "fill",
+      "level": 0.8,
+      "tint": [
+       1.0,
+       0.9,
+       0.76
+      ],
+      "line": "1.5",
+      "seconds": 3.0,
+      "word": "sunset"
+     }
+    ],
+    "flicker": []
+   },
+   "fx": [
+    {
+     "type": "sunrays",
+     "line": "1.1",
+     "word": "Long",
+     "at": [
+      -0.15,
+      -0.1,
+      0.25
+     ],
+     "level": 1
+    },
+    {
+     "type": "sunrays",
+     "line": "1.2",
+     "word": "cottage",
+     "at": [
+      -0.34,
+      -0.18,
+      0.22
+     ],
+     "level": 1
+    },
+    {
+     "type": "dust",
+     "line": "1.3",
+     "word": "piled",
+     "at": [
+      -0.14,
+      -0.26,
+      0.02
+     ],
+     "level": 2
+    },
+    {
+     "type": "dust",
+     "line": "1.4",
+     "word": "ran",
+     "at": [
+      -0.45,
+      -0.2,
+      0.02
+     ],
+     "level": 1
+    },
+    {
+     "type": "splash",
+     "line": "1.5",
+     "word": "Splash",
+     "at": [
+      0.38,
+      -0.08,
+      0.02
+     ],
+     "level": 2
+    },
+    {
+     "type": "rings",
+     "line": "1.5",
+     "word": "Splash",
+     "at": [
+      0.42,
+      -0.08,
+      0.01
+     ],
+     "level": 2,
+     "area": [
+      0.06,
+      0.04
+     ]
+    },
+    {
+     "type": "rings",
+     "line": "rest",
+     "at": [
+      0.44,
+      -0.02,
+      0.0
+     ],
+     "area": [
+      0.22,
+      0.1
+     ],
+     "every": 6,
+     "level": 1
+    }
+   ],
+   "sound": {
+    "bed": [
+     [
+      "shore-surf",
+      0.09
+     ],
+     [
+      "sea-breeze",
+      0.05
+     ]
+    ],
+    "foley": {
+     "turn": [
+      "page-turn",
+      0.6
+     ],
+     "rise": [
+      "paper-rustle",
+      0.4
+     ],
+     "line:1.3:piled": [
+      "wood-tap",
+      0.35
+     ],
+     "line:1.5:Splash": [
+      "splash-soft",
+      0.45
+     ],
+     "line:1.4:ran": [
+      "pitter-pat",
+      0.3
+     ],
+     "tap:boys": [
+      "children-giggle",
+      0.3
+     ],
+     "tap:wood-1": [
+      "wood-tap",
+      0.3
+     ],
+     "tap:wood-2": [
+      "wood-tap",
+      0.3
+     ],
+     "tap:wood-3": [
+      "wood-tap",
+      0.3
+     ],
+     "tap:wood-4": [
+      "wood-tap",
+      0.3
+     ],
+     "tap:cottage": [
+      "wood-tap",
+      0.3
+     ]
+    },
+    "hush": []
+   },
+   "targets": [
+    "wood-1",
+    "wood-2",
+    "wood-3",
+    "wood-4"
+   ],
+   "shots": {
+    "1.1": [
+     {
+      "target": [
+       "taro-walk",
+       "cottage",
+       "pine-great"
+      ],
+      "framing": "wide",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "taro-walk",
+        "taro"
+       ]
+      }
+     }
+    ],
+    "1.2": [
+     {
+      "target": [
+       "taro"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "taro"
+       ]
+      }
+     }
+    ],
+    "1.3": [
+     {
+      "target": [
+       "boys",
+       "sea-turtle-beach",
+       "wood-1",
+       "wood-3",
+       "wood-4"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "sea-turtle-beach",
+        "boys",
+        "wood-1",
+        "wood-3"
+       ]
+      }
+     }
+    ],
+    "1.4": [
+     {
+      "target": [
+       "taro",
+       "boys",
+       "sea-turtle-beach"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "pitch": 28,
+       "target": [
+        "taro",
+        "boys",
+        "sea-turtle-beach"
+       ]
+      }
+     }
+    ],
+    "1.5": [
+     {
+      "target": [
+       "taro",
+       "sea-turtle-beach"
+      ],
+      "framing": "medium",
+      "yaw": -4,
+      "move": "hold",
+      "seconds": 3.0,
+      "phone": {
+       "cut": true,
+       "framing": "medium",
+       "pitch": 16,
+       "size": 0.88,
+       "target": [
+        "taro",
+        "sea-turtle-beach"
+       ]
+      }
+     },
+     {
+      "word": "Splash",
+      "target": [
+       "taro",
+       "sea-turtle-pop"
+      ],
+      "framing": "medium",
+      "yaw": -4,
+      "move": "hold",
+      "seconds": 8.0,
+      "phone": {
+       "framing": "medium",
+       "pitch": 14,
+       "size": 0.9,
+       "target": [
+        "taro",
+        "sea-turtle-pop"
+       ]
+      }
+     }
+    ],
+    "game": {
+     "own": true,
+     "target": [
+      "taro",
+      "sea-turtle-beach",
+      "wood-1",
+      "wood-2",
+      "wood-3",
+      "wood-4"
+     ],
+     "framing": "medium",
+     "pitch": 18,
+     "phone": {
+      "own": true,
+      "target": [
+       "sea-turtle-beach",
+       "wood-1",
+       "wood-2",
+       "wood-3",
+       "wood-4"
+      ],
+      "framing": "medium",
+      "pitch": 18,
+      "size": 0.9
+     }
+    }
+   },
+   "selflit": [
+    "sky-shore"
+   ],
+   "ambient": {
+    "clouds": 2,
+    "birds": {
+     "count": 2,
+     "every": 16,
+     "kind": "egret"
+    },
+    "crawlers": [],
+    "motes": {
+     "over": "air",
+     "count": 6,
+     "color": [
+      1,
+      0.94,
+      0.82
+     ]
+    },
+    "mist": {
+     "over": "water",
+     "opacity": 0.08
+    },
+    "fog": 0.03,
+    "shadows": 0.12,
+    "shafts": 0,
+    "smoke": [],
+    "water": {
+     "ripple": 0.35,
+     "flow": 0.0
+    },
+    "retire": [],
+    "surprises": []
+   },
+   "wind": {
+    "base": 0.25,
+    "gust": 0.45,
+    "gust_every": [
+     10,
+     16
+    ],
+    "dir": 1,
+    "sway": [
+     [
+      "pine-great",
+      1.5
+     ],
+     [
+      "reeds-l",
+      4.5
+     ]
+    ],
+    "cues": []
+   },
+   "life": {
+    "biome": "sea",
+    "spots": {
+     "water": [
+      {
+       "at": [
+        0.46,
+        0.04,
+        0
+       ],
+       "w": 0.56,
+       "d": 0.44,
+       "flowX": 0.25,
+       "flowZ": 0.08,
+       "foam": 0.55
+      }
+     ],
+     "trees": [
+      {
+       "name": "pine-great",
+       "at": [
+        -0.04,
+        -0.01,
+        0.34
+       ],
+       "w": 0.3
+      },
+      {
+       "name": "pine-grove-back-l",
+       "at": [
+        -0.78,
+        0.2,
+        0.38
+       ],
+       "w": 0.3
+      },
+      {
+       "name": "cliff-pine-back-r",
+       "at": [
+        0.8,
+        0.22,
+        0.34
+       ],
+       "w": 0.26
+      }
+     ],
+     "roofs": [
+      {
+       "at": [
+        -0.6,
+        -0.06,
+        0.28
+       ]
+      },
+      {
+       "at": [
+        0.76,
+        -0.18,
+        0.24
+       ]
+      }
+     ],
+     "lanterns": [
+      {
+       "at": [
+        0.56,
+        -0.4,
+        0.09
+       ]
+      }
+     ],
+     "rocks": [
+      {
+       "at": [
+        0.45,
+        -0.42,
+        0
+       ],
+       "top": 0.06
+      },
+      {
+       "at": [
+        -0.46,
+        -0.43,
+        0
+       ],
+       "top": 0.05
+      },
+      {
+       "at": [
+        -0.42,
+        -0.52,
+        0
+       ],
+       "top": 0.08
+      }
+     ],
+     "walls": [
+      {
+       "at": [
+        0.7,
+        -0.16,
+        0
+       ],
+       "y0": 0.05,
+       "y1": 0.18
+      }
+     ]
+    },
+    "finds": [
+     {
+      "kind": "bird",
+      "sprite": "bird-flock",
+      "name": "pine-bird",
+      "at": [
+       -0.02,
+       0.0,
+       0.3
+      ],
+      "dx": -0.04,
+      "dy": 0.04,
+      "size": 0.066,
+      "dir": -1
+     },
+     {
+      "kind": "bird",
+      "sprite": "bird-flock",
+      "name": "cliff-bird",
+      "at": [
+       0.64,
+       0.14,
+       0.24
+      ],
+      "dx": -0.05,
+      "dy": 0.03,
+      "size": 0.066,
+      "dir": -1
+     },
+     {
+      "kind": "snail",
+      "sprite": "snail-out",
+      "name": "lantern-snail",
+      "at": [
+       0.54,
+       -0.34,
+       0
+      ],
+      "dx": 0.04,
+      "dy": 0.008,
+      "size": 0.064
+     },
+     {
+      "kind": "snail",
+      "sprite": "snail-out",
+      "name": "rock-snail",
+      "at": [
+       0.42,
+       -0.38,
+       0
+      ],
+      "dx": -0.04,
+      "dy": 0.008,
+      "size": 0.064,
+      "dir": -1
+     },
+     {
+      "kind": "fish",
+      "sprite": "fish",
+      "name": "bay-fish",
+      "at": [
+       0.5,
+       0.02,
+       0.05
+      ],
+      "dx": -0.05,
+      "dy": 0.02,
+      "size": 0.064,
+      "dir": -1
+     },
+     {
+      "kind": "fish",
+      "sprite": "fish",
+      "name": "surf-fish",
+      "at": [
+       0.36,
+       -0.08,
+       0.05
+      ],
+      "dx": 0.05,
+      "dy": 0.02,
+      "size": 0.064,
+      "dir": 1
+     }
+    ]
    }
   },
   {
@@ -55,12 +1017,817 @@
      "bubble-ring-2",
      "bubble-ring-3"
     ],
-    "start": "Something is bubbling around the boat! Tap the three bubble rings to see who is calling.",
-    "praise": "Hello again! It is the sea turtle!",
     "voice": {
      "start": "game.2.start",
      "praise": "game.2.praise"
     }
+   },
+   "acts": [
+    {
+     "who": "boat",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "taro-ride",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "sea-turtle-pop",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "bubble-ring-1",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "bubble-ring-2",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "bubble-ring-3",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "taro",
+     "do": "float",
+     "clip": "Idle",
+     "sway": 0,
+     "to": [
+      -0.125,
+      -0.22,
+      0
+     ],
+     "secs": 2.6,
+     "word": "Dip",
+     "line": "2.1"
+    },
+    {
+     "who": "taro",
+     "do": "clip",
+     "word": "rowed",
+     "line": "2.1",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "bubble-ring-1",
+     "do": "show",
+     "fade": 0.2,
+     "word": "silver",
+     "line": "2.2"
+    },
+    {
+     "who": "bubble-ring-2",
+     "do": "show",
+     "fade": 0.2,
+     "word": "bubbles",
+     "line": "2.2"
+    },
+    {
+     "who": "bubble-ring-3",
+     "do": "show",
+     "fade": 0.2,
+     "word": "bubbles",
+     "line": "2.2"
+    },
+    {
+     "who": "bubble-ring-1",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      -0.08,
+      -0.18,
+      0.09
+     ],
+     "secs": 1.8,
+     "word": "rose",
+     "line": "2.2"
+    },
+    {
+     "who": "bubble-ring-2",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.06,
+      -0.16,
+      0.11
+     ],
+     "secs": 1.9,
+     "word": "rose",
+     "line": "2.2"
+    },
+    {
+     "who": "bubble-ring-3",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.16,
+      -0.19,
+      0.09
+     ],
+     "secs": 1.8,
+     "word": "rose",
+     "line": "2.2"
+    },
+    {
+     "who": "bubble-ring-1",
+     "do": "hide",
+     "fade": 0.25,
+     "word": "Up",
+     "line": "2.3"
+    },
+    {
+     "who": "bubble-ring-2",
+     "do": "hide",
+     "fade": 0.25,
+     "word": "Up",
+     "line": "2.3"
+    },
+    {
+     "who": "bubble-ring-3",
+     "do": "hide",
+     "fade": 0.25,
+     "word": "Up",
+     "line": "2.3"
+    },
+    {
+     "who": "sea-turtle-pop",
+     "do": "show",
+     "fade": 0.15,
+     "word": "Up",
+     "line": "2.3"
+    },
+    {
+     "who": "sea-turtle-pop",
+     "do": "rise",
+     "word": "popped",
+     "line": "2.3",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "2.3",
+     "who": "sea-turtle-pop",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "sea-turtle-pop",
+     "do": "glow",
+     "by": 0.6,
+     "secs": 0.5,
+     "word": "coral",
+     "line": "2.3"
+    },
+    {
+     "who": "sea-turtle-pop",
+     "do": "glow",
+     "by": 0,
+     "secs": 0.6,
+     "word": "saved",
+     "line": "2.3"
+    },
+    {
+     "who": "sea-turtle-pop",
+     "do": "clip",
+     "word": "Palace",
+     "line": "2.4",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "sea-turtle-pop",
+     "do": "float",
+     "clip": "Idle",
+     "sway": 0.004,
+     "to": [
+      0.2,
+      -0.22,
+      0
+     ],
+     "secs": 1.5,
+     "word": "Climb",
+     "line": "2.4"
+    },
+    {
+     "who": "taro-ride",
+     "do": "float",
+     "clip": "Idle",
+     "sway": 0,
+     "to": [
+      0.2,
+      -0.175,
+      0
+     ],
+     "secs": 0.1,
+     "word": "Climb",
+     "line": "2.4"
+    },
+    {
+     "who": "taro",
+     "do": "hide",
+     "fade": 0,
+     "word": "stepped",
+     "line": "2.5"
+    },
+    {
+     "who": "boat",
+     "do": "show",
+     "fade": 0,
+     "word": "stepped",
+     "line": "2.5"
+    },
+    {
+     "who": "taro-ride",
+     "do": "show",
+     "fade": 0,
+     "word": "stepped",
+     "line": "2.5"
+    },
+    {
+     "who": "boat",
+     "do": "rise",
+     "word": "Hold",
+     "line": "2.5",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "2.5",
+     "who": "boat",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "taro-ride",
+     "do": "rise",
+     "word": "Wait",
+     "line": "2.5",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "2.5",
+     "who": "taro-ride",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    }
+   ],
+   "light": {
+    "cues": [
+     {
+      "light": "sun",
+      "level": 1.0,
+      "tint": [
+       1.0,
+       0.97,
+       0.88
+      ],
+      "line": "2.1",
+      "seconds": 0.1
+     },
+     {
+      "light": "fill",
+      "level": 0.78,
+      "tint": [
+       1.0,
+       0.9,
+       0.76
+      ],
+      "line": "2.1",
+      "seconds": 0.1
+     }
+    ],
+    "flicker": []
+   },
+   "fx": [
+    {
+     "type": "sunrays",
+     "line": "2.1",
+     "word": "warm",
+     "at": [
+      0.0,
+      -0.12,
+      0.25
+     ],
+     "level": 2
+    },
+    {
+     "type": "rings",
+     "line": "2.1",
+     "word": "Dip",
+     "at": [
+      -0.08,
+      -0.22,
+      0.01
+     ],
+     "level": 2
+    },
+    {
+     "type": "bubbles",
+     "line": "2.2",
+     "word": "bubbles",
+     "at": [
+      0.06,
+      -0.2,
+      0.02
+     ],
+     "area": [
+      0.28,
+      0.14
+     ],
+     "level": 3
+    },
+    {
+     "type": "rings",
+     "line": "2.2",
+     "word": "bubbles",
+     "at": [
+      0.06,
+      -0.21,
+      0.01
+     ],
+     "level": 2
+    },
+    {
+     "type": "splash",
+     "line": "2.3",
+     "word": "popped",
+     "at": [
+      0.2,
+      -0.22,
+      0.02
+     ],
+     "level": 2
+    },
+    {
+     "type": "bubbles",
+     "line": "2.3",
+     "word": "popped",
+     "at": [
+      0.2,
+      -0.22,
+      0.02
+     ],
+     "level": 2
+    },
+    {
+     "type": "sparkle",
+     "line": "2.3",
+     "word": "charm",
+     "who": "sea-turtle-pop",
+     "level": 2
+    },
+    {
+     "type": "sparkle",
+     "line": "2.4",
+     "word": "Palace",
+     "who": "sea-turtle-pop",
+     "level": 1
+    },
+    {
+     "type": "rings",
+     "line": "2.5",
+     "word": "stepped",
+     "at": [
+      0.2,
+      -0.22,
+      0.01
+     ],
+     "level": 1
+    },
+    {
+     "type": "rings",
+     "line": "rest",
+     "at": [
+      0.08,
+      -0.26,
+      0.0
+     ],
+     "area": [
+      0.55,
+      0.22
+     ],
+     "every": 6,
+     "level": 1
+    }
+   ],
+   "sound": {
+    "bed": [
+     [
+      "shore-surf",
+      0.09
+     ],
+     [
+      "birds-morning",
+      0.05
+     ]
+    ],
+    "foley": {
+     "turn": [
+      "page-turn",
+      0.6
+     ],
+     "rise": [
+      "paper-rustle",
+      0.4
+     ],
+     "line:2.1:Dip": [
+      "oar-dip",
+      0.35
+     ],
+     "line:2.2:bubbles": [
+      "bubble-pop",
+      0.4
+     ],
+     "line:2.3:popped": [
+      "splash-soft",
+      0.45
+     ],
+     "line:2.3:Up": [
+      "motif-turtle",
+      0.26
+     ],
+     "tap:taro": [
+      "oar-dip",
+      0.3
+     ],
+     "tap:boat": [
+      "oar-dip",
+      0.3
+     ],
+     "tap:bubble-ring-1": [
+      "bubble-pop",
+      0.3
+     ],
+     "tap:bubble-ring-2": [
+      "bubble-pop",
+      0.3
+     ],
+     "tap:bubble-ring-3": [
+      "bubble-pop",
+      0.3
+     ]
+    },
+    "hush": []
+   },
+   "targets": [
+    "bubble-ring-1",
+    "bubble-ring-2",
+    "bubble-ring-3"
+   ],
+   "shots": {
+    "2.1": [
+     {
+      "target": [
+       "taro"
+      ],
+      "framing": "medium",
+      "lead": "travel",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "pitch": 12,
+       "target": [
+        "taro"
+       ]
+      }
+     }
+    ],
+    "2.2": [
+     {
+      "target": [
+       "taro",
+       "bubble-ring-1",
+       "bubble-ring-2",
+       "bubble-ring-3"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "taro",
+        "bubble-ring-1",
+        "bubble-ring-2",
+        "bubble-ring-3"
+       ]
+      }
+     }
+    ],
+    "2.3": [
+     {
+      "word": "Up",
+      "target": [
+       "taro",
+       "sea-turtle-pop"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 2.5,
+      "phone": {
+       "framing": "medium",
+       "size": 0.8,
+       "target": [
+        "sea-turtle-pop",
+        "taro"
+       ]
+      }
+     },
+     {
+      "word": "red",
+      "target": [
+       "sea-turtle-pop"
+      ],
+      "framing": "close",
+      "move": "push",
+      "seconds": 4.5,
+      "phone": {
+       "framing": "close",
+       "size": 0.76,
+       "target": [
+        "sea-turtle-pop"
+       ]
+      }
+     }
+    ],
+    "2.4": [
+     {
+      "target": [
+       "taro",
+       "sea-turtle-pop"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "sea-turtle-pop",
+        "taro"
+       ]
+      }
+     }
+    ],
+    "2.5": [
+     {
+      "target": [
+       "boat",
+       "taro-ride",
+       "sea-turtle-pop"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "pitch": 16,
+       "target": [
+        "taro-ride",
+        "sea-turtle-pop"
+       ]
+      }
+     }
+    ],
+    "game": {
+     "own": true,
+     "target": [
+      "taro",
+      "bubble-ring-1",
+      "bubble-ring-2",
+      "bubble-ring-3"
+     ],
+     "framing": "medium",
+     "pitch": 18,
+     "phone": {
+      "own": true,
+      "target": [
+       "taro",
+       "bubble-ring-1",
+       "bubble-ring-2",
+       "bubble-ring-3"
+      ],
+      "framing": "medium",
+      "pitch": 18,
+      "size": 0.9
+     }
+    }
+   },
+   "floats": [
+    "bubble-ring-1",
+    "bubble-ring-2",
+    "bubble-ring-3"
+   ],
+   "selflit": [
+    "sky-shore"
+   ],
+   "cut": true,
+   "ambient": {
+    "clouds": 2,
+    "birds": {
+     "count": 0
+    },
+    "crawlers": [],
+    "motes": {
+     "over": "air",
+     "count": 4,
+     "color": [
+      1,
+      0.96,
+      0.88
+     ]
+    },
+    "mist": {
+     "over": "water",
+     "opacity": 0.08
+    },
+    "fog": 0.03,
+    "shadows": 0.12,
+    "shafts": 0,
+    "smoke": [],
+    "water": {
+     "ripple": 0.45,
+     "flow": 0.0
+    },
+    "retire": [],
+    "surprises": []
+   },
+   "wind": {
+    "base": 0.12,
+    "gust": 0.25,
+    "gust_every": [
+     10,
+     16
+    ],
+    "dir": 1,
+    "sway": [],
+    "cues": []
+   },
+   "life": {
+    "biome": "sea",
+    "spots": {
+     "water": [
+      {
+       "at": [
+        0.0,
+        -0.18,
+        0
+       ],
+       "w": 1.35,
+       "d": 0.72,
+       "flowX": 0.22,
+       "flowZ": 0.06,
+       "foam": 0.45,
+       "alpha": 0.55
+      }
+     ],
+     "rocks": [
+      {
+       "at": [
+        -0.78,
+        0.2,
+        0
+       ],
+       "top": 0.16
+      },
+      {
+       "at": [
+        0.8,
+        0.2,
+        0
+       ],
+       "top": 0.16
+      },
+      {
+       "at": [
+        -0.68,
+        -0.16,
+        0
+       ],
+       "top": 0.08
+      },
+      {
+       "at": [
+        0.7,
+        -0.16,
+        0
+       ],
+       "top": 0.08
+      }
+     ]
+    },
+    "finds": [
+     {
+      "kind": "bird",
+      "sprite": "bird-flock",
+      "name": "seabird-stack",
+      "at": [
+       -0.74,
+       0.18,
+       0.26
+      ],
+      "dx": 0.05,
+      "dy": 0.03,
+      "size": 0.036,
+      "dir": 1
+     },
+     {
+      "kind": "bird",
+      "sprite": "bird-flock",
+      "name": "seabird-headland",
+      "at": [
+       0.74,
+       0.18,
+       0.24
+      ],
+      "dx": -0.05,
+      "dy": 0.03,
+      "size": 0.036,
+      "dir": -1
+     },
+     {
+      "kind": "fish",
+      "sprite": "fish",
+      "name": "swell-fish-l",
+      "at": [
+       -0.56,
+       -0.24,
+       0.05
+      ],
+      "dx": 0.05,
+      "dy": 0.02,
+      "size": 0.034,
+      "dir": 1
+     },
+     {
+      "kind": "fish",
+      "sprite": "fish",
+      "name": "swell-fish-r",
+      "at": [
+       0.58,
+       -0.24,
+       0.05
+      ],
+      "dx": -0.05,
+      "dy": 0.02,
+      "size": 0.034,
+      "dir": -1
+     },
+     {
+      "kind": "fish",
+      "sprite": "fish",
+      "name": "wave-fish-l",
+      "at": [
+       -0.46,
+       -0.04,
+       0.05
+      ],
+      "dx": 0.05,
+      "dy": 0.02,
+      "size": 0.034,
+      "dir": 1
+     },
+     {
+      "kind": "fish",
+      "sprite": "fish",
+      "name": "wave-fish-r",
+      "at": [
+       0.48,
+       -0.04,
+       0.05
+      ],
+      "dx": -0.05,
+      "dy": 0.02,
+      "size": 0.034,
+      "dir": -1
+     }
+    ],
+    "noLeaves": true,
+    "petalColor": [
+     0.92,
+     0.97,
+     1.0
+    ]
    }
   },
   {
@@ -84,12 +1851,1052 @@
      "coral-reef-2",
      "coral-reef-3"
     ],
-    "start": "Ride the turtle down the Sea Road! Tap the glowing spot to steer past the coral reefs.",
-    "praise": "Way to steer! Look at the golden glow ahead!",
     "voice": {
      "start": "game.3.start",
      "praise": "game.3.praise"
     }
+   },
+   "acts": [
+    {
+     "who": "taro-happy",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "puffer-poof",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "silver-fish-1",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "silver-fish-2",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "silver-fish-3",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "silver-fish-4",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "silver-fish-5",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "silver-fish-6",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "sea-turtle-swim",
+     "do": "float",
+     "clip": "Idle",
+     "sway": 0.004,
+     "to": [
+      -0.26,
+      -0.23,
+      0
+     ],
+     "secs": 2.2,
+     "word": "dived",
+     "line": "3.1"
+    },
+    {
+     "who": "sea-turtle-swim",
+     "do": "float",
+     "clip": "Idle",
+     "sway": 0.004,
+     "to": [
+      -0.1,
+      -0.23,
+      0
+     ],
+     "secs": 2.4,
+     "word": "Down",
+     "line": "3.2"
+    },
+    {
+     "who": "silver-fish-1",
+     "do": "show",
+     "fade": 0.25,
+     "word": "Schools",
+     "line": "3.3"
+    },
+    {
+     "who": "silver-fish-2",
+     "do": "show",
+     "fade": 0.25,
+     "word": "Schools",
+     "line": "3.3"
+    },
+    {
+     "who": "silver-fish-3",
+     "do": "show",
+     "fade": 0.25,
+     "word": "Schools",
+     "line": "3.3"
+    },
+    {
+     "who": "silver-fish-4",
+     "do": "show",
+     "fade": 0.25,
+     "word": "Schools",
+     "line": "3.3"
+    },
+    {
+     "who": "silver-fish-5",
+     "do": "show",
+     "fade": 0.25,
+     "word": "Schools",
+     "line": "3.3"
+    },
+    {
+     "who": "silver-fish-6",
+     "do": "show",
+     "fade": 0.25,
+     "word": "Schools",
+     "line": "3.3"
+    },
+    {
+     "who": "silver-fish-1",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.06,
+      -0.17,
+      0.15
+     ],
+     "secs": 4.0,
+     "word": "Schools",
+     "line": "3.3"
+    },
+    {
+     "who": "silver-fish-2",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.13,
+      -0.17,
+      0.17
+     ],
+     "secs": 4.0,
+     "word": "Schools",
+     "line": "3.3"
+    },
+    {
+     "who": "silver-fish-3",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.2,
+      -0.17,
+      0.1
+     ],
+     "secs": 4.0,
+     "word": "Schools",
+     "line": "3.3"
+    },
+    {
+     "who": "silver-fish-4",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.27,
+      -0.17,
+      0.12
+     ],
+     "secs": 4.0,
+     "word": "Schools",
+     "line": "3.3"
+    },
+    {
+     "who": "silver-fish-5",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.34,
+      -0.17,
+      0.13
+     ],
+     "secs": 4.0,
+     "word": "Schools",
+     "line": "3.3"
+    },
+    {
+     "who": "silver-fish-6",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.41,
+      -0.17,
+      0.14
+     ],
+     "secs": 4.0,
+     "word": "Schools",
+     "line": "3.3"
+    },
+    {
+     "who": "sea-turtle-swim",
+     "do": "float",
+     "clip": "Idle",
+     "sway": 0.004,
+     "to": [
+      0.02,
+      -0.23,
+      0
+     ],
+     "secs": 3.2,
+     "word": "swam",
+     "line": "3.3"
+    },
+    {
+     "who": "coral-reef-1",
+     "do": "glow",
+     "by": 0.85,
+     "secs": 0.8,
+     "word": "glowed",
+     "line": "3.3"
+    },
+    {
+     "who": "coral-reef-2",
+     "do": "glow",
+     "by": 0.85,
+     "secs": 0.8,
+     "word": "glowed",
+     "line": "3.3"
+    },
+    {
+     "who": "coral-reef-3",
+     "do": "glow",
+     "by": 0.85,
+     "secs": 0.8,
+     "word": "glowed",
+     "line": "3.3"
+    },
+    {
+     "who": "silver-fish-1",
+     "do": "hide",
+     "fade": 0.4,
+     "word": "little",
+     "line": "3.4"
+    },
+    {
+     "who": "silver-fish-2",
+     "do": "hide",
+     "fade": 0.4,
+     "word": "little",
+     "line": "3.4"
+    },
+    {
+     "who": "silver-fish-3",
+     "do": "hide",
+     "fade": 0.4,
+     "word": "little",
+     "line": "3.4"
+    },
+    {
+     "who": "silver-fish-4",
+     "do": "hide",
+     "fade": 0.4,
+     "word": "little",
+     "line": "3.4"
+    },
+    {
+     "who": "silver-fish-5",
+     "do": "hide",
+     "fade": 0.4,
+     "word": "little",
+     "line": "3.4"
+    },
+    {
+     "who": "silver-fish-6",
+     "do": "hide",
+     "fade": 0.4,
+     "word": "little",
+     "line": "3.4"
+    },
+    {
+     "who": "puffer",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.16,
+      -0.29,
+      0.07
+     ],
+     "secs": 1.3,
+     "word": "swam",
+     "line": "3.4"
+    },
+    {
+     "who": "puffer",
+     "do": "hide",
+     "fade": 0,
+     "word": "puffed",
+     "line": "3.4"
+    },
+    {
+     "who": "puffer-poof",
+     "do": "show",
+     "fade": 0,
+     "word": "puffed",
+     "line": "3.4"
+    },
+    {
+     "who": "sea-turtle-swim",
+     "do": "rise",
+     "word": "bounced",
+     "line": "3.4",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "3.4",
+     "who": "sea-turtle-swim",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "puffer-poof",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.16,
+      -0.34,
+      0.14
+     ],
+     "secs": 0.45,
+     "word": "bounced",
+     "line": "3.4"
+    },
+    {
+     "who": "puffer-poof",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.22,
+      -0.34,
+      0.07
+     ],
+     "secs": 0.55,
+     "after": "float",
+     "line": "3.4"
+    },
+    {
+     "who": "taro",
+     "do": "hide",
+     "fade": 0,
+     "word": "laughed",
+     "line": "3.4"
+    },
+    {
+     "who": "taro-happy",
+     "do": "show",
+     "fade": 0,
+     "word": "laughed",
+     "line": "3.4"
+    },
+    {
+     "who": "taro-happy",
+     "do": "clip",
+     "word": "laughed",
+     "line": "3.4",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "sea-turtle-swim",
+     "do": "float",
+     "clip": "Idle",
+     "sway": 0.004,
+     "to": [
+      0.12,
+      -0.23,
+      0
+     ],
+     "secs": 2.0,
+     "word": "golden",
+     "line": "3.5"
+    },
+    {
+     "who": "puffer-poof",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.48,
+      -0.34,
+      0.09
+     ],
+     "secs": 0.7,
+     "word": "Then",
+     "line": "3.5"
+    },
+    {
+     "who": "puffer-poof",
+     "do": "hide",
+     "fade": 0.4,
+     "word": "Then",
+     "line": "3.5"
+    }
+   ],
+   "light": {
+    "cues": [
+     {
+      "light": "sun",
+      "level": 0.98,
+      "tint": [
+       0.98,
+       1.0,
+       0.96
+      ],
+      "line": "3.1",
+      "seconds": 0.1
+     },
+     {
+      "light": "fill",
+      "level": 0.7,
+      "line": "3.1",
+      "seconds": 0.1
+     },
+     {
+      "light": "sun",
+      "level": 1.05,
+      "tint": [
+       1.0,
+       0.94,
+       0.8
+      ],
+      "line": "3.5",
+      "seconds": 4.0,
+      "word": "golden"
+     },
+     {
+      "light": "fill",
+      "level": 0.55,
+      "line": "3.5",
+      "seconds": 4.0,
+      "word": "golden"
+     }
+    ],
+    "flicker": []
+   },
+   "fx": [
+    {
+     "type": "splash",
+     "line": "3.1",
+     "word": "Whoosh",
+     "at": [
+      -0.36,
+      -0.24,
+      0.08
+     ],
+     "level": 2
+    },
+    {
+     "type": "bubbles",
+     "line": "3.1",
+     "word": "dived",
+     "at": [
+      -0.32,
+      -0.22,
+      0.04
+     ],
+     "area": [
+      0.3,
+      0.15
+     ],
+     "level": 3
+    },
+    {
+     "type": "bubbles",
+     "line": "3.1",
+     "word": "breathe",
+     "who": "taro",
+     "level": 2
+    },
+    {
+     "type": "bubbles",
+     "line": "3.2",
+     "word": "glided",
+     "who": "sea-turtle-swim",
+     "level": 2
+    },
+    {
+     "type": "sparkle",
+     "line": "3.2",
+     "word": "Sea",
+     "at": [
+      -0.1,
+      -0.24,
+      0.12
+     ],
+     "level": 1
+    },
+    {
+     "type": "bubbles",
+     "line": "3.3",
+     "word": "swam",
+     "at": [
+      0.0,
+      -0.22,
+      0.06
+     ],
+     "area": [
+      0.42,
+      0.16
+     ],
+     "level": 2
+    },
+    {
+     "type": "card-glow",
+     "line": "3.3",
+     "word": "pink",
+     "what": "coral-arch",
+     "radius": 0.18,
+     "tint": [
+      1.3,
+      0.72,
+      0.88
+     ],
+     "secs": 3.5,
+     "level": 3
+    },
+    {
+     "type": "halo",
+     "line": "3.3",
+     "word": "glowed",
+     "at": [
+      0.48,
+      -0.1,
+      0.16
+     ],
+     "level": 2
+    },
+    {
+     "type": "puff",
+     "line": "3.4",
+     "word": "poof",
+     "at": [
+      0.1,
+      -0.24,
+      0.08
+     ],
+     "level": 2
+    },
+    {
+     "type": "halo",
+     "line": "3.5",
+     "word": "golden",
+     "at": [
+      0.0,
+      0.25,
+      0.18
+     ],
+     "level": 3
+    },
+    {
+     "type": "card-glow",
+     "line": "3.5",
+     "word": "shine",
+     "what": "far-reefs",
+     "radius": 0.22,
+     "secs": 4.0,
+     "level": 3
+    },
+    {
+     "type": "sunrays",
+     "line": "rest",
+     "at": [
+      0.0,
+      0.1,
+      0.3
+     ],
+     "level": 1
+    }
+   ],
+   "sound": {
+    "bed": [
+     [
+      "deep-sea",
+      0.1
+     ]
+    ],
+    "foley": {
+     "turn": [
+      "page-turn",
+      0.6
+     ],
+     "rise": [
+      "paper-rustle",
+      0.4
+     ],
+     "line:3.1:Whoosh": [
+      "mist-whoosh",
+      0.35
+     ],
+     "line:3.2:kelp": [
+      "bubble-pop",
+      0.3
+     ],
+     "line:3.3:Schools": [
+      "bubble-pop",
+      0.35
+     ],
+     "line:3.4:poof": [
+      "puffer-poof",
+      0.45
+     ],
+     "tap:puffer": [
+      "puffer-poof",
+      0.3
+     ],
+     "tap:puffer-poof": [
+      "puffer-poof",
+      0.3
+     ],
+     "tap:silver-fish-1": [
+      "bubble-pop",
+      0.3
+     ],
+     "tap:silver-fish-2": [
+      "bubble-pop",
+      0.3
+     ],
+     "tap:silver-fish-3": [
+      "bubble-pop",
+      0.3
+     ],
+     "tap:silver-fish-4": [
+      "bubble-pop",
+      0.3
+     ],
+     "tap:silver-fish-5": [
+      "bubble-pop",
+      0.3
+     ],
+     "tap:silver-fish-6": [
+      "bubble-pop",
+      0.3
+     ],
+     "tap:kelp-forest": [
+      "bubble-pop",
+      0.3
+     ],
+     "tap:coral-arch": [
+      "bubble-pop",
+      0.3
+     ]
+    },
+    "hush": []
+   },
+   "targets": [
+    "coral-reef-1",
+    "coral-reef-2",
+    "coral-reef-3"
+   ],
+   "shots": {
+    "3.1": [
+     {
+      "target": [
+       "sea-turtle-swim",
+       "kelp-forest"
+      ],
+      "framing": "wide",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "taro",
+        "sea-turtle-swim"
+       ]
+      }
+     }
+    ],
+    "3.2": [
+     {
+      "target": [
+       "kelp-short-l",
+       "sea-turtle-swim",
+       "taro",
+       "coral-reef-2"
+      ],
+      "framing": "wide",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "wide",
+       "target": [
+        "taro",
+        "sea-turtle-swim",
+        "coral-reef-1"
+       ]
+      }
+     }
+    ],
+    "3.3": [
+     {
+      "target": [
+       "taro",
+       "sea-turtle-swim"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "taro",
+        "sea-turtle-swim"
+       ],
+       "pitch": 14
+      }
+     }
+    ],
+    "3.4": [
+     {
+      "target": [
+       "taro-happy",
+       "sea-turtle-swim",
+       "puffer",
+       "puffer-poof"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 3.5,
+      "phone": {
+       "framing": "medium",
+       "pitch": 16,
+       "target": [
+        "sea-turtle-swim",
+        "taro",
+        "puffer"
+       ],
+       "cut": true
+      }
+     },
+     {
+      "word": "up",
+      "target": [
+       "taro-happy",
+       "sea-turtle-swim",
+       "puffer-poof"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 4.2,
+      "phone": {
+       "framing": "medium",
+       "pitch": 20,
+       "target": [
+        "sea-turtle-swim",
+        "puffer-poof"
+       ]
+      }
+     },
+     {
+      "word": "shell",
+      "target": [
+       "taro-happy",
+       "sea-turtle-swim",
+       "puffer-poof"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 3.0,
+      "phone": {
+       "framing": "medium",
+       "pitch": 14,
+       "target": [
+        "taro",
+        "taro-happy",
+        "sea-turtle-swim"
+       ]
+      }
+     }
+    ],
+    "3.5": [
+     {
+      "target": [
+       "taro-happy",
+       "sea-turtle-swim"
+      ],
+      "framing": "medium",
+      "move": "push",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "taro-happy",
+        "sea-turtle-swim"
+       ],
+       "pitch": 14
+      }
+     }
+    ],
+    "game": {
+     "own": true,
+     "target": [
+      "sea-turtle-swim",
+      "coral-reef-1",
+      "coral-reef-2",
+      "coral-reef-3"
+     ],
+     "framing": "medium",
+     "pitch": 18,
+     "size": 0.88,
+     "phone": {
+      "own": true,
+      "target": [
+       "sea-turtle-swim",
+       "coral-reef-1",
+       "coral-reef-2",
+       "coral-reef-3"
+      ],
+      "framing": "medium",
+      "pitch": 22,
+      "size": 0.78
+     }
+    }
+   },
+   "floats": [
+    "puffer",
+    "puffer-poof",
+    "silver-fish-1",
+    "silver-fish-2",
+    "silver-fish-3",
+    "silver-fish-4",
+    "silver-fish-5",
+    "silver-fish-6"
+   ],
+   "selflit": [
+    "sky-sea"
+   ],
+   "cut": true,
+   "ambient": {
+    "clouds": 0,
+    "birds": {
+     "count": 0
+    },
+    "crawlers": [],
+    "motes": {
+     "over": "air",
+     "count": 10,
+     "color": [
+      0.85,
+      0.98,
+      1.0
+     ]
+    },
+    "mist": {
+     "over": "water",
+     "opacity": 0.12
+    },
+    "fog": 0.05,
+    "shadows": 0.1,
+    "shafts": 0,
+    "smoke": [],
+    "water": {
+     "ripple": 0.25,
+     "flow": 0.0
+    },
+    "retire": [],
+    "surprises": []
+   },
+   "wind": {
+    "base": 0.35,
+    "gust": 0.7,
+    "gust_every": [
+     9,
+     14
+    ],
+    "dir": 1,
+    "sway": [
+     [
+      "kelp-short-l",
+      5.5
+     ],
+     [
+      "sea-fan-r",
+      4.0
+     ]
+    ],
+    "cues": [
+     [
+      "3.2",
+      "kelp",
+      0.85
+     ],
+     [
+      "3.2",
+      "swayed",
+      0.95
+     ]
+    ]
+   },
+   "life": {
+    "biome": "sea",
+    "spots": {
+     "water": [
+      {
+       "at": [
+        0.0,
+        -0.1,
+        0
+       ],
+       "w": 1.35,
+       "d": 0.72,
+       "flowX": 0.18,
+       "flowZ": 0.04,
+       "foam": 0.12,
+       "alpha": 0.42
+      }
+     ],
+     "magic": [
+      {
+       "at": [
+        0.0,
+        0.3,
+        0.22
+       ]
+      },
+      {
+       "at": [
+        0.52,
+        -0.1,
+        0.18
+       ]
+      }
+     ],
+     "rocks": [
+      {
+       "at": [
+        -0.72,
+        -0.26,
+        0
+       ],
+       "top": 0.1
+      },
+      {
+       "at": [
+        0.72,
+        -0.26,
+        0
+       ],
+       "top": 0.1
+      },
+      {
+       "at": [
+        0.42,
+        -0.48,
+        0
+       ],
+       "top": 0.06
+      }
+     ]
+    },
+    "finds": [
+     {
+      "kind": "fish",
+      "name": "kelp-fish",
+      "at": [
+       -0.5,
+       -0.08,
+       0.12
+      ],
+      "dx": 0.06,
+      "dy": 0.02,
+      "size": 0.068,
+      "dir": 1
+     },
+     {
+      "kind": "fish",
+      "name": "arch-fish",
+      "at": [
+       0.48,
+       -0.12,
+       0.11
+      ],
+      "dx": -0.06,
+      "dy": 0.02,
+      "size": 0.068,
+      "dir": -1
+     },
+     {
+      "kind": "fish",
+      "name": "spire-fish",
+      "at": [
+       0.72,
+       0.16,
+       0.16
+      ],
+      "dx": -0.05,
+      "dy": 0.03,
+      "size": 0.068,
+      "dir": -1
+     },
+     {
+      "kind": "snail",
+      "sprite": "snail-out",
+      "name": "boulder-snail",
+      "at": [
+       -0.66,
+       -0.28,
+       0
+      ],
+      "dx": 0.05,
+      "dy": 0.008,
+      "size": 0.066
+     },
+     {
+      "kind": "snail",
+      "sprite": "snail-out",
+      "name": "seabed-snail",
+      "at": [
+       0.42,
+       -0.46,
+       0
+      ],
+      "dx": -0.05,
+      "dy": 0.008,
+      "size": 0.066,
+      "dir": -1
+     },
+     {
+      "kind": "snail",
+      "sprite": "snail-out",
+      "name": "reef-snail",
+      "at": [
+       -0.14,
+       0.14,
+       0
+      ],
+      "dx": 0.05,
+      "dy": 0.008,
+      "size": 0.066
+     }
+    ],
+    "underwater": true
    }
   },
   {
@@ -113,12 +2920,1167 @@
      "pearl-lantern-3",
      "pearl-lantern-4"
     ],
-    "start": "Welcome Tarō to the Sea Palace! Tap each pearl lantern by the gate to make it shine.",
-    "praise": "Every pearl lantern is glowing! Welcome to the palace!",
     "voice": {
      "start": "game.4.start",
      "praise": "game.4.praise"
     }
+   },
+   "acts": [
+    {
+     "who": "taro",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "otohime",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "jelly-1",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "jelly-2",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "jelly-3",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "jelly-4",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "taro-stand",
+     "do": "clip",
+     "word": "pearl",
+     "line": "4.1",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "sea-turtle-pop",
+     "do": "rise",
+     "word": "gold",
+     "line": "4.1",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "4.1",
+     "who": "sea-turtle-pop",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "otohime",
+     "do": "show",
+     "fade": 0.25,
+     "word": "Out",
+     "line": "4.2"
+    },
+    {
+     "who": "otohime",
+     "do": "walk",
+     "to": [
+      -0.02,
+      -0.2
+     ],
+     "rate": 1.35,
+     "word": "stepped",
+     "line": "4.2"
+    },
+    {
+     "who": "otohime",
+     "do": "clip",
+     "word": "Welcome",
+     "line": "4.3",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "sea-turtle-pop",
+     "do": "rise",
+     "word": "turtle",
+     "line": "4.3",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "4.3",
+     "who": "sea-turtle-pop",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "taro-stand",
+     "do": "clip",
+     "word": "welcomes",
+     "line": "4.3",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "bream",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.14,
+      -0.28,
+      0.12
+     ],
+     "secs": 1.1,
+     "word": "Swish",
+     "line": "4.4"
+    },
+    {
+     "who": "bream",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.22,
+      -0.34,
+      0.08
+     ],
+     "secs": 1.1,
+     "after": "float",
+     "line": "4.4"
+    },
+    {
+     "who": "bream",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.14,
+      -0.4,
+      0.05
+     ],
+     "secs": 1.1,
+     "after": "float",
+     "line": "4.4"
+    },
+    {
+     "who": "bream",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.06,
+      -0.34,
+      0.08
+     ],
+     "secs": 1.1,
+     "after": "float",
+     "line": "4.4"
+    },
+    {
+     "who": "flounder",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.22,
+      -0.34,
+      0.08
+     ],
+     "secs": 1.1,
+     "word": "Swish",
+     "line": "4.4"
+    },
+    {
+     "who": "flounder",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.14,
+      -0.4,
+      0.05
+     ],
+     "secs": 1.1,
+     "after": "float",
+     "line": "4.4"
+    },
+    {
+     "who": "flounder",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.06,
+      -0.34,
+      0.08
+     ],
+     "secs": 1.1,
+     "after": "float",
+     "line": "4.4"
+    },
+    {
+     "who": "flounder",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.14,
+      -0.28,
+      0.12
+     ],
+     "secs": 1.1,
+     "after": "float",
+     "line": "4.4"
+    },
+    {
+     "who": "bream-2",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.14,
+      -0.4,
+      0.05
+     ],
+     "secs": 1.1,
+     "word": "Swish",
+     "line": "4.4"
+    },
+    {
+     "who": "bream-2",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.06,
+      -0.34,
+      0.08
+     ],
+     "secs": 1.1,
+     "after": "float",
+     "line": "4.4"
+    },
+    {
+     "who": "bream-2",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.14,
+      -0.28,
+      0.12
+     ],
+     "secs": 1.1,
+     "after": "float",
+     "line": "4.4"
+    },
+    {
+     "who": "bream-2",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.22,
+      -0.34,
+      0.08
+     ],
+     "secs": 1.1,
+     "after": "float",
+     "line": "4.4"
+    },
+    {
+     "who": "flounder-2",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.06,
+      -0.34,
+      0.08
+     ],
+     "secs": 1.1,
+     "word": "Swish",
+     "line": "4.4"
+    },
+    {
+     "who": "flounder-2",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.14,
+      -0.28,
+      0.12
+     ],
+     "secs": 1.1,
+     "after": "float",
+     "line": "4.4"
+    },
+    {
+     "who": "flounder-2",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.22,
+      -0.34,
+      0.08
+     ],
+     "secs": 1.1,
+     "after": "float",
+     "line": "4.4"
+    },
+    {
+     "who": "flounder-2",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.14,
+      -0.4,
+      0.05
+     ],
+     "secs": 1.1,
+     "after": "float",
+     "line": "4.4"
+    },
+    {
+     "who": "jelly-1",
+     "do": "show",
+     "fade": 0.25,
+     "word": "ring",
+     "line": "4.4"
+    },
+    {
+     "who": "jelly-2",
+     "do": "show",
+     "fade": 0.25,
+     "word": "ring",
+     "line": "4.4"
+    },
+    {
+     "who": "jelly-3",
+     "do": "show",
+     "fade": 0.25,
+     "word": "ring",
+     "line": "4.4"
+    },
+    {
+     "who": "jelly-4",
+     "do": "show",
+     "fade": 0.25,
+     "word": "ring",
+     "line": "4.4"
+    },
+    {
+     "who": "jelly-1",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      -0.26,
+      -0.125,
+      0.145
+     ],
+     "secs": 0.85,
+     "word": "jellyfish",
+     "line": "4.4"
+    },
+    {
+     "who": "jelly-2",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      -0.1,
+      -0.125,
+      0.145
+     ],
+     "secs": 0.85,
+     "word": "jellyfish",
+     "line": "4.4"
+    },
+    {
+     "who": "jelly-3",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.1,
+      -0.125,
+      0.145
+     ],
+     "secs": 0.85,
+     "word": "jellyfish",
+     "line": "4.4"
+    },
+    {
+     "who": "jelly-4",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.26,
+      -0.125,
+      0.145
+     ],
+     "secs": 0.85,
+     "word": "jellyfish",
+     "line": "4.4"
+    },
+    {
+     "who": "jelly-1",
+     "do": "glow",
+     "by": 0.9,
+     "secs": 0.6,
+     "word": "jellyfish",
+     "line": "4.4"
+    },
+    {
+     "who": "jelly-2",
+     "do": "glow",
+     "by": 0.9,
+     "secs": 0.6,
+     "word": "jellyfish",
+     "line": "4.4"
+    },
+    {
+     "who": "jelly-3",
+     "do": "glow",
+     "by": 0.9,
+     "secs": 0.6,
+     "word": "jellyfish",
+     "line": "4.4"
+    },
+    {
+     "who": "jelly-4",
+     "do": "glow",
+     "by": 0.9,
+     "secs": 0.6,
+     "word": "jellyfish",
+     "line": "4.4"
+    },
+    {
+     "who": "pearl-lantern-1",
+     "do": "glow",
+     "by": 1.0,
+     "secs": 0.6,
+     "word": "lit",
+     "line": "4.4"
+    },
+    {
+     "who": "pearl-lantern-2",
+     "do": "glow",
+     "by": 1.0,
+     "secs": 0.6,
+     "word": "lit",
+     "line": "4.4"
+    },
+    {
+     "who": "pearl-lantern-3",
+     "do": "glow",
+     "by": 1.0,
+     "secs": 0.6,
+     "word": "lit",
+     "line": "4.4"
+    },
+    {
+     "who": "pearl-lantern-4",
+     "do": "glow",
+     "by": 1.0,
+     "secs": 0.6,
+     "word": "lit",
+     "line": "4.4"
+    },
+    {
+     "who": "taro-stand",
+     "do": "walk",
+     "to": [
+      -0.21,
+      -0.2
+     ],
+     "rate": 1.4,
+     "word": "taking",
+     "line": "4.5"
+    },
+    {
+     "who": "otohime",
+     "do": "walk",
+     "to": [
+      0.28,
+      -0.18
+     ],
+     "rate": 1.3,
+     "word": "show",
+     "line": "4.5"
+    },
+    {
+     "who": "taro-stand",
+     "do": "walk",
+     "to": [
+      0.18,
+      -0.19
+     ],
+     "rate": 1.3,
+     "word": "show",
+     "line": "4.5"
+    }
+   ],
+   "light": {
+    "cues": [
+     {
+      "light": "sun",
+      "level": 1.06,
+      "tint": [
+       1.0,
+       0.99,
+       0.94
+      ],
+      "line": "4.1",
+      "seconds": 0.1
+     },
+     {
+      "light": "fill",
+      "level": 0.6,
+      "line": "4.1",
+      "seconds": 0.1
+     }
+    ],
+    "flicker": []
+   },
+   "fx": [
+    {
+     "type": "sunrays",
+     "line": "4.1",
+     "word": "Palace",
+     "at": [
+      0.0,
+      0.1,
+      0.28
+     ],
+     "level": 2
+    },
+    {
+     "type": "card-glow",
+     "line": "4.1",
+     "word": "coral",
+     "what": "far-coral-towers",
+     "radius": 0.2,
+     "tint": [
+      1.3,
+      0.72,
+      0.88
+     ],
+     "secs": 3.5,
+     "level": 2
+    },
+    {
+     "type": "card-glow",
+     "line": "4.1",
+     "word": "pearl",
+     "what": "pearl-gate",
+     "radius": 0.18,
+     "tint": [
+      1.25,
+      1.25,
+      1.35
+     ],
+     "secs": 3.5,
+     "level": 2
+    },
+    {
+     "type": "card-glow",
+     "line": "4.1",
+     "word": "gold",
+     "what": "palace-hall",
+     "radius": 0.2,
+     "secs": 3.5,
+     "level": 3
+    },
+    {
+     "type": "sparkle",
+     "line": "4.2",
+     "word": "Otohime",
+     "who": "otohime",
+     "level": 2
+    },
+    {
+     "type": "bubbles",
+     "line": "4.4",
+     "word": "Swish",
+     "at": [
+      0.14,
+      -0.34,
+      0.05
+     ],
+     "area": [
+      0.3,
+      0.14
+     ],
+     "level": 2
+    },
+    {
+     "type": "rings",
+     "line": "4.4",
+     "word": "ring",
+     "at": [
+      0.14,
+      -0.34,
+      0.03
+     ],
+     "level": 2
+    },
+    {
+     "type": "sparkle",
+     "line": "4.4",
+     "word": "lit",
+     "at": [
+      -0.28,
+      -0.08,
+      0.15
+     ],
+     "level": 2
+    },
+    {
+     "type": "sparkle",
+     "line": "4.4",
+     "word": "lanterns",
+     "at": [
+      0.24,
+      -0.08,
+      0.15
+     ],
+     "level": 2
+    },
+    {
+     "type": "shimmer",
+     "line": "4.3",
+     "word": "Welcome",
+     "who": "otohime",
+     "level": 1
+    },
+    {
+     "type": "sparkle",
+     "line": "4.5",
+     "word": "garden",
+     "who": "otohime",
+     "level": 2
+    },
+    {
+     "type": "bubbles",
+     "line": "rest",
+     "at": [
+      0.0,
+      -0.18,
+      0.04
+     ],
+     "area": [
+      0.8,
+      0.3
+     ],
+     "every": 7,
+     "level": 1
+    }
+   ],
+   "sound": {
+    "bed": [
+     [
+      "palace-calm",
+      0.08
+     ],
+     [
+      "deep-sea",
+      0.05
+     ]
+    ],
+    "foley": {
+     "turn": [
+      "page-turn",
+      0.6
+     ],
+     "rise": [
+      "paper-rustle",
+      0.4
+     ],
+     "line:4.4:Swish": [
+      "bubble-pop",
+      0.35
+     ],
+     "line:4.2:Otohime": [
+      "motif-otohime",
+      0.26
+     ],
+     "tap:bream": [
+      "bubble-pop",
+      0.3
+     ],
+     "tap:bream-2": [
+      "bubble-pop",
+      0.3
+     ],
+     "tap:flounder": [
+      "bubble-pop",
+      0.3
+     ],
+     "tap:flounder-2": [
+      "bubble-pop",
+      0.3
+     ],
+     "tap:jelly-1": [
+      "bubble-pop",
+      0.3
+     ],
+     "tap:jelly-2": [
+      "bubble-pop",
+      0.3
+     ],
+     "tap:jelly-3": [
+      "bubble-pop",
+      0.3
+     ],
+     "tap:jelly-4": [
+      "bubble-pop",
+      0.3
+     ]
+    },
+    "hush": []
+   },
+   "targets": [
+    "pearl-lantern-1",
+    "pearl-lantern-2",
+    "pearl-lantern-3",
+    "pearl-lantern-4"
+   ],
+   "shots": {
+    "4.1": [
+     {
+      "target": [
+       "pearl-gate",
+       "palace-hall",
+       "taro-stand"
+      ],
+      "framing": "wide",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "pearl-gate",
+        "taro-stand",
+        "palace-hall"
+       ]
+      }
+     }
+    ],
+    "4.2": [
+     {
+      "target": [
+       "pearl-gate",
+       "otohime",
+       "taro-stand"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "otohime",
+        "taro-stand"
+       ]
+      }
+     }
+    ],
+    "4.3": [
+     {
+      "word": "Welcome",
+      "target": [
+       "taro-stand",
+       "otohime",
+       "sea-turtle-pop"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 3.5,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "taro-stand",
+        "otohime"
+       ],
+       "pitch": 14
+      }
+     },
+     {
+      "word": "smile",
+      "target": [
+       "taro-stand",
+       "otohime",
+       "sea-turtle-pop"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 3.5,
+      "phone": {
+       "framing": "medium",
+       "pitch": 28,
+       "target": [
+        "otohime",
+        "taro-stand",
+        "sea-turtle-pop"
+       ]
+      }
+     }
+    ],
+    "4.4": [
+     {
+      "target": [
+       "bream",
+       "bream-2",
+       "flounder",
+       "flounder-2"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 3.5,
+      "phone": {
+       "framing": "medium",
+       "pitch": 26,
+       "target": [
+        "bream",
+        "bream-2",
+        "flounder",
+        "flounder-2"
+       ]
+      }
+     },
+     {
+      "word": "ring",
+      "target": [
+       "jelly-1",
+       "jelly-2",
+       "jelly-3",
+       "jelly-4",
+       "pearl-lantern-1",
+       "pearl-lantern-4"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 4.5,
+      "phone": {
+       "framing": "medium",
+       "pitch": 22,
+       "target": [
+        "pearl-lantern-1",
+        "pearl-lantern-2",
+        "pearl-lantern-3",
+        "pearl-lantern-4"
+       ]
+      }
+     }
+    ],
+    "4.5": [
+     {
+      "target": [
+       "otohime",
+       "taro-stand",
+       "palace-hall"
+      ],
+      "framing": "wide",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "otohime",
+        "taro-stand"
+       ],
+       "cut": true,
+       "pitch": 16
+      }
+     }
+    ],
+    "game": {
+     "own": true,
+     "target": [
+      "taro-stand",
+      "sea-turtle-pop",
+      "otohime",
+      "pearl-lantern-1",
+      "pearl-lantern-2",
+      "pearl-lantern-3",
+      "pearl-lantern-4"
+     ],
+     "framing": "medium",
+     "pitch": 18,
+     "phone": {
+      "own": true,
+      "target": [
+       "pearl-lantern-1",
+       "pearl-lantern-2",
+       "pearl-lantern-3",
+       "pearl-lantern-4",
+       "otohime"
+      ],
+      "framing": "medium",
+      "pitch": 18,
+      "size": 0.9
+     }
+    }
+   },
+   "floats": [
+    "bream",
+    "bream-2",
+    "flounder",
+    "flounder-2",
+    "jelly-1",
+    "jelly-2",
+    "jelly-3",
+    "jelly-4",
+    "jelly-bg"
+   ],
+   "selflit": [
+    "jelly-1",
+    "jelly-2",
+    "jelly-3",
+    "jelly-4"
+   ],
+   "cut": true,
+   "ambient": {
+    "clouds": 0,
+    "birds": {
+     "count": 0
+    },
+    "crawlers": [],
+    "motes": {
+     "over": "air",
+     "count": 10,
+     "color": [
+      1.0,
+      0.96,
+      0.85
+     ]
+    },
+    "mist": {
+     "over": "water",
+     "opacity": 0.08
+    },
+    "fog": 0.04,
+    "shadows": 0.1,
+    "shafts": 0,
+    "smoke": [],
+    "water": {
+     "ripple": 0.2,
+     "flow": 0.0
+    },
+    "retire": [],
+    "surprises": []
+   },
+   "wind": {
+    "base": 0.1,
+    "gust": 0.15,
+    "gust_every": [
+     10,
+     16
+    ],
+    "dir": 1,
+    "sway": [
+     [
+      "anemone-fg-l",
+      2
+     ]
+    ],
+    "cues": []
+   },
+   "life": {
+    "biome": "sea",
+    "spots": {
+     "water": [
+      {
+       "at": [
+        0.0,
+        0.24,
+        0
+       ],
+       "w": 1.1,
+       "d": 0.22,
+       "flowX": 0.1,
+       "flowZ": 0.03,
+       "foam": 0.04,
+       "alpha": 0.18
+      }
+     ],
+     "lanterns": [
+      {
+       "at": [
+        -0.54,
+        -0.08,
+        0.18
+       ]
+      },
+      {
+       "at": [
+        -0.28,
+        -0.08,
+        0.18
+       ]
+      },
+      {
+       "at": [
+        0.24,
+        -0.08,
+        0.18
+       ]
+      },
+      {
+       "at": [
+        0.5,
+        -0.08,
+        0.18
+       ]
+      }
+     ],
+     "magic": [
+      {
+       "at": [
+        0.0,
+        -0.1,
+        0.2
+       ]
+      },
+      {
+       "at": [
+        -0.4,
+        0.08,
+        0.22
+       ]
+      },
+      {
+       "at": [
+        0.42,
+        0.08,
+        0.22
+       ]
+      }
+     ],
+     "rocks": [
+      {
+       "at": [
+        -0.36,
+        -0.42,
+        0
+       ],
+       "top": 0.06
+      },
+      {
+       "at": [
+        0.36,
+        -0.42,
+        0
+       ],
+       "top": 0.06
+      },
+      {
+       "at": [
+        0.02,
+        0.04,
+        0
+       ],
+       "top": 0.05
+      }
+     ]
+    },
+    "indoor": false,
+    "sunShafts": false,
+    "finds": [
+     {
+      "id": "find-fish-gate",
+      "kind": "fish",
+      "name": "gate-fish",
+      "sprite": "fish",
+      "by": "pearl-gate",
+      "at": [
+       -0.36,
+       -0.06,
+       0.12
+      ],
+      "react": "splash",
+      "size": 0.064,
+      "note": "Golden reef fish darting beside the pearl gate"
+     },
+     {
+      "id": "find-fish-hall",
+      "kind": "fish",
+      "name": "hall-fish",
+      "sprite": "fish",
+      "by": "palace-hall",
+      "at": [
+       0.38,
+       -0.06,
+       0.12
+      ],
+      "react": "splash",
+      "size": 0.064,
+      "note": "Courtyard fish gliding beside the palace hall eaves"
+     },
+     {
+      "id": "find-fish-garden",
+      "kind": "fish",
+      "name": "garden-fish",
+      "sprite": "fish",
+      "by": "palace-garden-back-r",
+      "at": [
+       0.56,
+       0.06,
+       0.12
+      ],
+      "react": "splash",
+      "size": 0.064,
+      "note": "Shy coral fish peeking from the back-right garden pagoda"
+     },
+     {
+      "id": "find-shell-wall",
+      "kind": "snail",
+      "name": "wall-snail",
+      "sprite": "snail-out",
+      "by": "coral-wall-mid",
+      "at": [
+       0.02,
+       0.04,
+       0
+      ],
+      "react": "tuck",
+      "size": 0.064,
+      "note": "Pearl sea snail resting before the palace balustrade"
+     },
+     {
+      "id": "find-shell-anemone-l",
+      "kind": "snail",
+      "name": "coral-snail",
+      "sprite": "snail-out",
+      "by": "coral-anemone-leg-l",
+      "at": [
+       -0.46,
+       -0.24,
+       0
+      ],
+      "react": "tuck",
+      "size": 0.064,
+      "note": "Conch snail nestled by the left coral garden"
+     },
+     {
+      "id": "find-shell-urn-r",
+      "kind": "snail",
+      "name": "urn-snail",
+      "sprite": "snail-out",
+      "by": "pearl-urn-r",
+      "at": [
+       0.46,
+       -0.24,
+       0
+      ],
+      "react": "tuck",
+      "size": 0.064,
+      "note": "Luminous sea snail tucked beside the pearl urn"
+     }
+    ],
+    "underwater": true
    }
   },
   {
@@ -155,12 +4117,987 @@
       "sea-drum-small"
      ]
     ],
-    "start": "The sea band is playing! Listen to the drums and shell chime, then tap the song back.",
-    "praise": "Pon, pon, chime! What a wonderful sea song!",
     "voice": {
      "start": "game.5.start",
      "praise": "game.5.praise"
     }
+   },
+   "acts": [
+    {
+     "who": "taro-sad",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "octopus-knot",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "season-spring",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "season-summer",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "season-autumn",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "season-winter",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "season-spring",
+     "do": "show",
+     "fade": 0.25,
+     "word": "four",
+     "line": "5.1"
+    },
+    {
+     "who": "season-summer",
+     "do": "show",
+     "fade": 0.25,
+     "word": "four",
+     "line": "5.1"
+    },
+    {
+     "who": "season-autumn",
+     "do": "show",
+     "fade": 0.25,
+     "word": "seasons",
+     "line": "5.1"
+    },
+    {
+     "who": "season-winter",
+     "do": "show",
+     "fade": 0.25,
+     "word": "seasons",
+     "line": "5.1"
+    },
+    {
+     "who": "season-spring",
+     "do": "rise",
+     "word": "cherry",
+     "line": "5.2",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "5.2",
+     "who": "season-spring",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "season-spring",
+     "do": "glow",
+     "by": 0.7,
+     "secs": 0.6,
+     "word": "cherry",
+     "line": "5.2"
+    },
+    {
+     "who": "season-summer",
+     "do": "rise",
+     "word": "lotus",
+     "line": "5.2",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "5.2",
+     "who": "season-summer",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "season-summer",
+     "do": "glow",
+     "by": 0.7,
+     "secs": 0.6,
+     "word": "lotus",
+     "line": "5.2"
+    },
+    {
+     "who": "season-autumn",
+     "do": "rise",
+     "word": "maple",
+     "line": "5.3",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "5.3",
+     "who": "season-autumn",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "season-autumn",
+     "do": "glow",
+     "by": 0.85,
+     "secs": 0.6,
+     "word": "glowed",
+     "line": "5.3"
+    },
+    {
+     "who": "season-winter",
+     "do": "rise",
+     "word": "snow",
+     "line": "5.3",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "5.3",
+     "who": "season-winter",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "season-winter",
+     "do": "glow",
+     "by": 0.75,
+     "secs": 0.6,
+     "word": "snow",
+     "line": "5.3"
+    },
+    {
+     "who": "octopus",
+     "do": "rise",
+     "word": "Pon",
+     "line": "5.4",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "5.4",
+     "who": "octopus",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "sea-drum-big",
+     "do": "rise",
+     "word": "Pon",
+     "line": "5.4",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "5.4",
+     "who": "sea-drum-big",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "sea-drum-3",
+     "do": "rise",
+     "word": "Pon",
+     "line": "5.4",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "5.4",
+     "who": "sea-drum-3",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "sea-drum-small",
+     "do": "rise",
+     "word": "Pon",
+     "line": "5.4",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "5.4",
+     "who": "sea-drum-small",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "sea-drum-4",
+     "do": "rise",
+     "word": "Pon",
+     "line": "5.4",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "5.4",
+     "who": "sea-drum-4",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "sea-drum-big",
+     "do": "rise",
+     "word": "beat",
+     "line": "5.4",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "5.4",
+     "who": "sea-drum-big",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "sea-drum-3",
+     "do": "rise",
+     "word": "beat",
+     "line": "5.4",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "5.4",
+     "who": "sea-drum-3",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "sea-drum-small",
+     "do": "rise",
+     "word": "beat",
+     "line": "5.4",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "5.4",
+     "who": "sea-drum-small",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "sea-drum-4",
+     "do": "rise",
+     "word": "beat",
+     "line": "5.4",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "5.4",
+     "who": "sea-drum-4",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "octopus",
+     "do": "hide",
+     "fade": 0,
+     "word": "tangled",
+     "line": "5.4"
+    },
+    {
+     "who": "octopus-knot",
+     "do": "show",
+     "fade": 0,
+     "word": "tangled",
+     "line": "5.4"
+    },
+    {
+     "who": "octopus-knot",
+     "do": "clip",
+     "word": "bowed",
+     "line": "5.4",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "taro",
+     "do": "rise",
+     "word": "laughed",
+     "line": "5.5",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "5.5",
+     "who": "taro",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "taro",
+     "do": "hide",
+     "fade": 0,
+     "word": "still",
+     "line": "5.5"
+    },
+    {
+     "who": "taro-sad",
+     "do": "show",
+     "fade": 0,
+     "word": "still",
+     "line": "5.5"
+    }
+   ],
+   "light": {
+    "cues": [
+     {
+      "light": "sun",
+      "level": 1.08,
+      "tint": [
+       1.0,
+       0.97,
+       0.9
+      ],
+      "line": "5.1",
+      "seconds": 0.1
+     },
+     {
+      "light": "fill",
+      "level": 0.6,
+      "line": "5.1",
+      "seconds": 0.1
+     }
+    ],
+    "flicker": []
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "line": "5.1",
+     "word": "seasons",
+     "at": [
+      0.0,
+      0.0,
+      0.14
+     ],
+     "level": 2
+    },
+    {
+     "type": "petal",
+     "line": "5.2",
+     "word": "cherry",
+     "at": [
+      -0.46,
+      -0.04,
+      0.04
+     ],
+     "level": 3
+    },
+    {
+     "type": "rings",
+     "line": "5.2",
+     "word": "lotus",
+     "at": [
+      -0.28,
+      -0.06,
+      0.04
+     ],
+     "level": 2
+    },
+    {
+     "type": "petal",
+     "line": "5.3",
+     "word": "maple",
+     "at": [
+      0.32,
+      -0.04,
+      0.04
+     ],
+     "tint": [
+      1.15,
+      0.28,
+      0.16
+     ],
+     "level": 3
+    },
+    {
+     "type": "petal",
+     "line": "5.3",
+     "word": "snow",
+     "at": [
+      0.5,
+      -0.04,
+      0.04
+     ],
+     "tint": [
+      1.3,
+      1.35,
+      1.5
+     ],
+     "level": 3
+    },
+    {
+     "type": "sparkle",
+     "line": "5.3",
+     "word": "sparkled",
+     "at": [
+      0.5,
+      -0.02,
+      0.15
+     ],
+     "level": 2
+    },
+    {
+     "type": "puff",
+     "line": "5.4",
+     "word": "bonk",
+     "at": [
+      0.04,
+      -0.22,
+      0.05
+     ],
+     "level": 2
+    },
+    {
+     "type": "haze",
+     "line": "5.5",
+     "word": "still",
+     "at": [
+      -0.2,
+      -0.2,
+      0.08
+     ],
+     "tint": [
+      1.0,
+      0.98,
+      0.94
+     ],
+     "level": 1
+    },
+    {
+     "type": "bubbles",
+     "line": "rest",
+     "at": [
+      0.0,
+      -0.18,
+      0.04
+     ],
+     "area": [
+      0.8,
+      0.3
+     ],
+     "every": 7,
+     "level": 1
+    }
+   ],
+   "sound": {
+    "bed": [
+     [
+      "palace-calm",
+      0.08
+     ],
+     [
+      "deep-sea",
+      0.05
+     ]
+    ],
+    "foley": {
+     "turn": [
+      "page-turn",
+      0.6
+     ],
+     "rise": [
+      "paper-rustle",
+      0.4
+     ],
+     "line:5.4:Pon": [
+      "taiko-big",
+      0.4
+     ],
+     "line:5.4:bonk": [
+      "taiko-small",
+      0.35
+     ],
+     "tap:octopus": [
+      "taiko-big",
+      0.3
+     ],
+     "tap:octopus-knot": [
+      "taiko-small",
+      0.3
+     ],
+     "tap:sea-drum-big": [
+      "taiko-big",
+      0.3
+     ],
+     "tap:sea-drum-3": [
+      "taiko-small",
+      0.3
+     ],
+     "tap:sea-drum-small": [
+      "taiko-small",
+      0.3
+     ],
+     "tap:sea-drum-4": [
+      "taiko-big",
+      0.3
+     ]
+    },
+    "hush": []
+   },
+   "targets": [
+    "sea-drum-big",
+    "sea-drum-small",
+    "shell-chime"
+   ],
+   "shots": {
+    "5.1": [
+     {
+      "target": [
+       "season-spring",
+       "season-winter",
+       "taro",
+       "otohime"
+      ],
+      "framing": "wide",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "wide",
+       "target": [
+        "season-spring",
+        "taro",
+        "season-winter"
+       ]
+      }
+     }
+    ],
+    "5.2": [
+     {
+      "target": [
+       "season-spring",
+       "season-summer",
+       "taro"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 3.5,
+      "phone": {
+       "framing": "medium",
+       "pitch": 34,
+       "target": [
+        "season-spring",
+        "season-summer"
+       ]
+      }
+     },
+     {
+      "word": "and",
+      "target": [
+       "season-spring",
+       "season-summer",
+       "taro"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 3.5,
+      "phone": {
+       "framing": "medium",
+       "pitch": 16,
+       "target": [
+        "taro"
+       ]
+      }
+     }
+    ],
+    "5.3": [
+     {
+      "target": [
+       "season-autumn",
+       "season-winter",
+       "otohime"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "season-autumn",
+        "season-winter",
+        "otohime"
+       ]
+      }
+     }
+    ],
+    "5.4": [
+     {
+      "target": [
+       "octopus",
+       "sea-drum-big",
+       "sea-drum-3",
+       "sea-drum-small",
+       "sea-drum-4",
+       "shell-chime"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 8,
+      "phone": {
+       "framing": "medium",
+       "size": 0.8,
+       "target": [
+        "octopus",
+        "sea-drum-big",
+        "sea-drum-3",
+        "sea-drum-small",
+        "sea-drum-4"
+       ],
+       "cut": true,
+       "pitch": 16
+      }
+     }
+    ],
+    "5.5": [
+     {
+      "target": [
+       "taro",
+       "otohime"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 4,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "taro"
+       ]
+      }
+     },
+     {
+      "word": "still",
+      "target": [
+       "taro-sad"
+      ],
+      "framing": "close",
+      "move": "push",
+      "seconds": 4,
+      "phone": {
+       "framing": "close",
+       "target": [
+        "taro-sad"
+       ]
+      }
+     }
+    ],
+    "game": {
+     "own": true,
+     "target": [
+      "taro",
+      "sea-drum-big",
+      "sea-drum-3",
+      "sea-drum-small",
+      "sea-drum-4",
+      "shell-chime",
+      "octopus",
+      "otohime"
+     ],
+     "framing": "medium",
+     "pitch": 18,
+     "phone": {
+      "own": true,
+      "target": [
+       "taro",
+       "sea-drum-big",
+       "sea-drum-3",
+       "sea-drum-small",
+       "sea-drum-4",
+       "shell-chime",
+       "octopus",
+       "otohime"
+      ],
+      "framing": "medium",
+      "pitch": 14,
+      "size": 0.8
+     }
+    }
+   },
+   "floats": [],
+   "selflit": [
+    "sky-palace"
+   ],
+   "cut": true,
+   "ambient": {
+    "clouds": 0,
+    "birds": {
+     "count": 0
+    },
+    "crawlers": [],
+    "motes": {
+     "over": "air",
+     "count": 10,
+     "color": [
+      1.0,
+      0.96,
+      0.85
+     ]
+    },
+    "mist": {
+     "over": "water",
+     "opacity": 0.08
+    },
+    "fog": 0.04,
+    "shadows": 0.1,
+    "shafts": 0,
+    "smoke": [],
+    "water": {
+     "ripple": 0.2,
+     "flow": 0.0
+    },
+    "retire": [],
+    "surprises": []
+   },
+   "wind": {
+    "base": 0.1,
+    "gust": 0.15,
+    "gust_every": [
+     10,
+     16
+    ],
+    "dir": 1,
+    "sway": [
+     [
+      "anemone-fg-l",
+      2
+     ]
+    ],
+    "cues": []
+   },
+   "life": {
+    "biome": "sea",
+    "spots": {
+     "water": [
+      {
+       "at": [
+        0.0,
+        0.24,
+        0
+       ],
+       "w": 1.1,
+       "d": 0.22,
+       "flowX": 0.1,
+       "flowZ": 0.03,
+       "foam": 0.04,
+       "alpha": 0.18
+      }
+     ],
+     "lanterns": [
+      {
+       "at": [
+        -0.54,
+        -0.08,
+        0.18
+       ]
+      },
+      {
+       "at": [
+        -0.28,
+        -0.08,
+        0.18
+       ]
+      },
+      {
+       "at": [
+        0.24,
+        -0.08,
+        0.18
+       ]
+      },
+      {
+       "at": [
+        0.5,
+        -0.08,
+        0.18
+       ]
+      }
+     ],
+     "magic": [
+      {
+       "at": [
+        0.0,
+        -0.1,
+        0.2
+       ]
+      },
+      {
+       "at": [
+        -0.4,
+        0.08,
+        0.22
+       ]
+      },
+      {
+       "at": [
+        0.42,
+        0.08,
+        0.22
+       ]
+      }
+     ],
+     "rocks": [
+      {
+       "at": [
+        -0.36,
+        -0.42,
+        0
+       ],
+       "top": 0.06
+      },
+      {
+       "at": [
+        0.36,
+        -0.42,
+        0
+       ],
+       "top": 0.06
+      },
+      {
+       "at": [
+        0.02,
+        0.04,
+        0
+       ],
+       "top": 0.05
+      }
+     ]
+    },
+    "indoor": false,
+    "sunShafts": false,
+    "finds": [
+     {
+      "id": "find-fish-gate",
+      "kind": "fish",
+      "name": "gate-fish",
+      "sprite": "fish",
+      "by": "pearl-gate",
+      "at": [
+       -0.36,
+       -0.06,
+       0.12
+      ],
+      "react": "splash",
+      "size": 0.064,
+      "note": "Golden reef fish darting beside the pearl gate"
+     },
+     {
+      "id": "find-fish-hall",
+      "kind": "fish",
+      "name": "hall-fish",
+      "sprite": "fish",
+      "by": "palace-hall",
+      "at": [
+       0.38,
+       -0.06,
+       0.12
+      ],
+      "react": "splash",
+      "size": 0.064,
+      "note": "Courtyard fish gliding beside the palace hall eaves"
+     },
+     {
+      "id": "find-fish-garden",
+      "kind": "fish",
+      "name": "garden-fish",
+      "sprite": "fish",
+      "by": "palace-garden-back-r",
+      "at": [
+       0.56,
+       0.06,
+       0.12
+      ],
+      "react": "splash",
+      "size": 0.064,
+      "note": "Shy coral fish peeking from the back-right garden pagoda"
+     },
+     {
+      "id": "find-shell-wall",
+      "kind": "snail",
+      "name": "wall-snail",
+      "sprite": "snail-out",
+      "by": "coral-wall-mid",
+      "at": [
+       0.02,
+       0.04,
+       0
+      ],
+      "react": "tuck",
+      "size": 0.064,
+      "note": "Pearl sea snail resting before the palace balustrade"
+     },
+     {
+      "id": "find-shell-anemone-l",
+      "kind": "snail",
+      "name": "coral-snail",
+      "sprite": "snail-out",
+      "by": "coral-anemone-leg-l",
+      "at": [
+       -0.46,
+       -0.24,
+       0
+      ],
+      "react": "tuck",
+      "size": 0.064,
+      "note": "Conch snail nestled by the left coral garden"
+     },
+     {
+      "id": "find-shell-urn-r",
+      "kind": "snail",
+      "name": "urn-snail",
+      "sprite": "snail-out",
+      "by": "pearl-urn-r",
+      "at": [
+       0.46,
+       -0.24,
+       0
+      ],
+      "react": "tuck",
+      "size": 0.064,
+      "note": "Luminous sea snail tucked beside the pearl urn"
+     }
+    ],
+    "underwater": true
    }
   },
   {
@@ -187,12 +5124,745 @@
     "step": {
      "steps": 3
     },
-    "start": "Help Princess Otohime tie the red silk cord! Tap when the ring turns green to tie each knot tight.",
-    "praise": "Three tight knots! Remember the promise: never open the box.",
     "voice": {
      "start": "game.6.start",
      "praise": "game.6.praise"
     }
+   },
+   "acts": [
+    {
+     "who": "taro-box",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "otohime-sad-box",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "box",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "knot-1",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "knot-2",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "knot-3",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "taro",
+     "do": "clip",
+     "word": "ached",
+     "line": "6.1",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "taro",
+     "do": "clip",
+     "word": "home",
+     "line": "6.2",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "otohime",
+     "do": "hide",
+     "fade": 0,
+     "word": "looked",
+     "line": "6.3"
+    },
+    {
+     "who": "otohime-sad-box",
+     "do": "show",
+     "fade": 0,
+     "word": "looked",
+     "line": "6.3"
+    },
+    {
+     "who": "otohime-sad-box",
+     "do": "clip",
+     "word": "looked",
+     "line": "6.3",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "otohime-sad-box",
+     "do": "glow",
+     "by": 0.35,
+     "secs": 0.5,
+     "word": "cord",
+     "line": "6.3"
+    },
+    {
+     "who": "otohime-sad-box",
+     "do": "glow",
+     "by": 0,
+     "secs": 0.6,
+     "after": "glow",
+     "line": "6.3"
+    },
+    {
+     "who": "otohime-sad-box",
+     "do": "hide",
+     "fade": 0,
+     "word": "Take",
+     "line": "6.4"
+    },
+    {
+     "who": "otohime",
+     "do": "show",
+     "fade": 0,
+     "word": "Take",
+     "line": "6.4"
+    },
+    {
+     "who": "box",
+     "do": "show",
+     "fade": 0.15,
+     "word": "Take",
+     "line": "6.4"
+    },
+    {
+     "who": "knot-1",
+     "do": "show",
+     "fade": 0.15,
+     "word": "Take",
+     "line": "6.4"
+    },
+    {
+     "who": "knot-2",
+     "do": "show",
+     "fade": 0.15,
+     "word": "Take",
+     "line": "6.4"
+    },
+    {
+     "who": "knot-3",
+     "do": "show",
+     "fade": 0.15,
+     "word": "Take",
+     "line": "6.4"
+    },
+    {
+     "who": "otohime",
+     "do": "clip",
+     "word": "never",
+     "line": "6.4",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "box",
+     "do": "rise",
+     "word": "never",
+     "line": "6.4",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "6.4",
+     "who": "box",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "taro",
+     "do": "hide",
+     "fade": 0,
+     "word": "promise",
+     "line": "6.5"
+    },
+    {
+     "who": "box",
+     "do": "hide",
+     "fade": 0,
+     "word": "promise",
+     "line": "6.5"
+    },
+    {
+     "who": "knot-1",
+     "do": "hide",
+     "fade": 0,
+     "word": "promise",
+     "line": "6.5"
+    },
+    {
+     "who": "knot-2",
+     "do": "hide",
+     "fade": 0,
+     "word": "promise",
+     "line": "6.5"
+    },
+    {
+     "who": "knot-3",
+     "do": "hide",
+     "fade": 0,
+     "word": "promise",
+     "line": "6.5"
+    },
+    {
+     "who": "taro-box",
+     "do": "show",
+     "fade": 0,
+     "word": "promise",
+     "line": "6.5"
+    }
+   ],
+   "light": {
+    "cues": [
+     {
+      "light": "sun",
+      "level": 1.12,
+      "tint": [
+       1.0,
+       0.96,
+       0.9
+      ],
+      "line": "6.1",
+      "seconds": 3.0
+     },
+     {
+      "light": "fill",
+      "level": 0.5,
+      "line": "6.1",
+      "seconds": 3.0
+     }
+    ],
+    "flicker": []
+   },
+   "fx": [
+    {
+     "type": "haze",
+     "line": "6.1",
+     "word": "ached",
+     "at": [
+      -0.25,
+      -0.22,
+      0.08
+     ],
+     "tint": [
+      1.0,
+      0.98,
+      0.94
+     ],
+     "level": 1
+    },
+    {
+     "type": "bubbles",
+     "line": "6.2",
+     "word": "softly",
+     "at": [
+      0.0,
+      -0.22,
+      0.04
+     ],
+     "area": [
+      0.4,
+      0.16
+     ],
+     "level": 1
+    },
+    {
+     "type": "tear",
+     "line": "6.3",
+     "word": "sadly",
+     "who": "otohime-sad-box",
+     "level": 1
+    },
+    {
+     "type": "sparkle",
+     "line": "6.3",
+     "word": "jewelled",
+     "who": "otohime-sad-box",
+     "level": 1
+    },
+    {
+     "type": "sparkle",
+     "line": "6.4",
+     "word": "never",
+     "who": "box",
+     "level": 1
+    },
+    {
+     "type": "sparkle",
+     "line": "6.5",
+     "word": "box",
+     "who": "taro-box",
+     "level": 1
+    },
+    {
+     "type": "bubbles",
+     "line": "rest",
+     "at": [
+      0.0,
+      -0.18,
+      0.04
+     ],
+     "area": [
+      0.8,
+      0.3
+     ],
+     "every": 7,
+     "level": 1
+    }
+   ],
+   "sound": {
+    "bed": [
+     [
+      "palace-calm",
+      0.08
+     ],
+     [
+      "deep-sea",
+      0.05
+     ]
+    ],
+    "foley": {
+     "turn": [
+      "page-turn",
+      0.6
+     ],
+     "rise": [
+      "paper-rustle",
+      0.4
+     ],
+     "line:6.3:jewelled": [
+      "koto-swell",
+      0.25
+     ],
+     "line:6.4:keepsake": [
+      "shell-song",
+      0.28
+     ],
+     "tap:box": [
+      "shell-song",
+      0.28
+     ]
+    },
+    "hush": []
+   },
+   "targets": [
+    "box"
+   ],
+   "shots": {
+    "6.1": [
+     {
+      "target": [
+       "taro",
+       "otohime"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "taro",
+        "otohime"
+       ]
+      }
+     }
+    ],
+    "6.2": [
+     {
+      "target": [
+       "taro",
+       "otohime"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "taro",
+        "otohime"
+       ]
+      }
+     }
+    ],
+    "6.3": [
+     {
+      "target": [
+       "taro",
+       "otohime-sad-box"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 3,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "taro",
+        "otohime-sad-box"
+       ]
+      }
+     },
+     {
+      "word": "sadly",
+      "target": [
+       "otohime-sad-box"
+      ],
+      "framing": "close",
+      "move": "push",
+      "seconds": 3.2,
+      "phone": {
+       "framing": "medium",
+       "pitch": 16,
+       "size": 0.86,
+       "target": [
+        "taro",
+        "otohime-sad-box"
+       ]
+      }
+     }
+    ],
+    "6.4": [
+     {
+      "target": [
+       "taro",
+       "box",
+       "otohime"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "pitch": 16,
+       "size": 0.86,
+       "target": [
+        "taro",
+        "box",
+        "otohime"
+       ]
+      }
+     }
+    ],
+    "6.5": [
+     {
+      "target": [
+       "taro-box",
+       "otohime"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 3,
+      "phone": {
+       "framing": "medium",
+       "pitch": 16,
+       "size": 0.84,
+       "target": [
+        "taro",
+        "taro-box",
+        "otohime"
+       ]
+      }
+     },
+     {
+      "word": "Never",
+      "target": [
+       "taro-box"
+      ],
+      "framing": "close",
+      "move": "push",
+      "seconds": 4,
+      "phone": {
+       "framing": "close",
+       "target": [
+        "taro-box"
+       ],
+       "pitch": 12
+      }
+     }
+    ],
+    "game": {
+     "own": true,
+     "target": [
+      "taro",
+      "box",
+      "otohime"
+     ],
+     "framing": "medium",
+     "pitch": 18,
+     "size": 0.88,
+     "phone": {
+      "own": true,
+      "target": [
+       "taro",
+       "box",
+       "otohime"
+      ],
+      "framing": "medium",
+      "pitch": 22,
+      "size": 0.78
+     }
+    }
+   },
+   "selflit": [
+    "sky-palace"
+   ],
+   "cut": true,
+   "ambient": {
+    "clouds": 0,
+    "birds": {
+     "count": 0
+    },
+    "crawlers": [],
+    "motes": {
+     "over": "air",
+     "count": 10,
+     "color": [
+      1.0,
+      0.96,
+      0.85
+     ]
+    },
+    "mist": {
+     "over": "water",
+     "opacity": 0.08
+    },
+    "fog": 0.04,
+    "shadows": 0.1,
+    "shafts": 0,
+    "smoke": [],
+    "water": {
+     "ripple": 0.2,
+     "flow": 0.0
+    },
+    "retire": [],
+    "surprises": []
+   },
+   "wind": {
+    "base": 0.1,
+    "gust": 0.15,
+    "gust_every": [
+     10,
+     16
+    ],
+    "dir": 1,
+    "sway": [
+     [
+      "anemone-fg-l",
+      2
+     ]
+    ],
+    "cues": []
+   },
+   "life": {
+    "biome": "sea",
+    "spots": {
+     "water": [
+      {
+       "at": [
+        0.0,
+        0.24,
+        0
+       ],
+       "w": 1.1,
+       "d": 0.22,
+       "flowX": 0.1,
+       "flowZ": 0.03,
+       "foam": 0.04,
+       "alpha": 0.18
+      }
+     ],
+     "lanterns": [
+      {
+       "at": [
+        -0.54,
+        -0.08,
+        0.18
+       ]
+      },
+      {
+       "at": [
+        -0.28,
+        -0.08,
+        0.18
+       ]
+      },
+      {
+       "at": [
+        0.24,
+        -0.08,
+        0.18
+       ]
+      },
+      {
+       "at": [
+        0.5,
+        -0.08,
+        0.18
+       ]
+      }
+     ],
+     "magic": [
+      {
+       "at": [
+        0.0,
+        -0.1,
+        0.2
+       ]
+      },
+      {
+       "at": [
+        -0.4,
+        0.08,
+        0.22
+       ]
+      },
+      {
+       "at": [
+        0.42,
+        0.08,
+        0.22
+       ]
+      }
+     ],
+     "rocks": [
+      {
+       "at": [
+        -0.36,
+        -0.42,
+        0
+       ],
+       "top": 0.06
+      },
+      {
+       "at": [
+        0.36,
+        -0.42,
+        0
+       ],
+       "top": 0.06
+      },
+      {
+       "at": [
+        0.02,
+        0.04,
+        0
+       ],
+       "top": 0.05
+      }
+     ]
+    },
+    "indoor": false,
+    "sunShafts": false,
+    "finds": [
+     {
+      "id": "find-fish-gate",
+      "kind": "fish",
+      "name": "gate-fish",
+      "sprite": "fish",
+      "by": "pearl-gate",
+      "at": [
+       -0.36,
+       -0.06,
+       0.12
+      ],
+      "react": "splash",
+      "size": 0.064,
+      "note": "Golden reef fish darting beside the pearl gate"
+     },
+     {
+      "id": "find-fish-hall",
+      "kind": "fish",
+      "name": "hall-fish",
+      "sprite": "fish",
+      "by": "palace-hall",
+      "at": [
+       0.38,
+       -0.06,
+       0.12
+      ],
+      "react": "splash",
+      "size": 0.064,
+      "note": "Courtyard fish gliding beside the palace hall eaves"
+     },
+     {
+      "id": "find-fish-garden",
+      "kind": "fish",
+      "name": "garden-fish",
+      "sprite": "fish",
+      "by": "palace-garden-back-r",
+      "at": [
+       0.56,
+       0.06,
+       0.12
+      ],
+      "react": "splash",
+      "size": 0.064,
+      "note": "Shy coral fish peeking from the back-right garden pagoda"
+     },
+     {
+      "id": "find-shell-wall",
+      "kind": "snail",
+      "name": "wall-snail",
+      "sprite": "snail-out",
+      "by": "coral-wall-mid",
+      "at": [
+       0.02,
+       0.04,
+       0
+      ],
+      "react": "tuck",
+      "size": 0.064,
+      "note": "Pearl sea snail resting before the palace balustrade"
+     },
+     {
+      "id": "find-shell-anemone-l",
+      "kind": "snail",
+      "name": "coral-snail",
+      "sprite": "snail-out",
+      "by": "coral-anemone-leg-l",
+      "at": [
+       -0.46,
+       -0.24,
+       0
+      ],
+      "react": "tuck",
+      "size": 0.064,
+      "note": "Conch snail nestled by the left coral garden"
+     },
+     {
+      "id": "find-shell-urn-r",
+      "kind": "snail",
+      "name": "urn-snail",
+      "sprite": "snail-out",
+      "by": "pearl-urn-r",
+      "at": [
+       0.46,
+       -0.24,
+       0
+      ],
+      "react": "tuck",
+      "size": 0.064,
+      "note": "Luminous sea snail tucked beside the pearl urn"
+     }
+    ],
+    "underwater": true
    }
   },
   {
@@ -217,13 +5887,1087 @@
      "jelly-4",
      "jelly-5"
     ],
-    "start": "The deep water is dim! Tap the five lantern-jellyfish to light the road back up to the sun.",
-    "praise": "So bright! Up into the sunshine we go!",
     "voice": {
      "start": "game.7.start",
      "praise": "game.7.praise"
     },
-    "phone": {"fan":62}
+    "phone": {
+     "fan": 62
+    }
+   },
+   "acts": [
+    {
+     "who": "taro",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "sea-turtle-pop",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "jelly-1",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "jelly-2",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "jelly-3",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "jelly-4",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "jelly-5",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "what": "shore-return-beach",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "what": "shore-return-wing-1",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "what": "shore-return-wing1",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "what": "shore-return-sky-1",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "what": "shore-return-sky1",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "what": "shore-reeds-l",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "what": "shore-baskets-l",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "what": "shore-rocks-r",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "what": "shore-shells-r",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "what": "shore-pine-l",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "what": "shore-cliff-r",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "otohime",
+     "do": "rise",
+     "word": "waved",
+     "line": "7.1",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "7.1",
+     "who": "otohime",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "taro-ride",
+     "do": "clip",
+     "word": "climbed",
+     "line": "7.1",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "otohime",
+     "do": "hide",
+     "fade": 0.4,
+     "word": "Up",
+     "line": "7.2"
+    },
+    {
+     "who": "sea-turtle-swim",
+     "do": "float",
+     "clip": "Idle",
+     "sway": 0.005,
+     "to": [
+      0.0,
+      -0.24,
+      0
+     ],
+     "secs": 2.4,
+     "word": "swam",
+     "line": "7.2"
+    },
+    {
+     "who": "jelly-1",
+     "do": "show",
+     "fade": 0,
+     "word": "Little",
+     "line": "7.3"
+    },
+    {
+     "who": "jelly-2",
+     "do": "show",
+     "fade": 0,
+     "word": "Little",
+     "line": "7.3"
+    },
+    {
+     "who": "jelly-3",
+     "do": "show",
+     "fade": 0,
+     "word": "Little",
+     "line": "7.3"
+    },
+    {
+     "who": "jelly-4",
+     "do": "show",
+     "fade": 0,
+     "word": "Little",
+     "line": "7.3"
+    },
+    {
+     "who": "jelly-5",
+     "do": "show",
+     "fade": 0,
+     "word": "Little",
+     "line": "7.3"
+    },
+    {
+     "who": "jelly-1",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      -0.24,
+      -0.22,
+      0.11
+     ],
+     "secs": 2.2,
+     "word": "Little",
+     "line": "7.3"
+    },
+    {
+     "who": "jelly-2",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      -0.12,
+      -0.18,
+      0.15
+     ],
+     "secs": 2.2,
+     "word": "Little",
+     "line": "7.3"
+    },
+    {
+     "who": "jelly-3",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.12,
+      -0.3,
+      0.15
+     ],
+     "secs": 2.2,
+     "word": "Little",
+     "line": "7.3"
+    },
+    {
+     "who": "jelly-4",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.24,
+      -0.25,
+      0.14
+     ],
+     "secs": 2.2,
+     "word": "Little",
+     "line": "7.3"
+    },
+    {
+     "who": "jelly-5",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.02,
+      -0.08,
+      0.18
+     ],
+     "secs": 2.2,
+     "word": "Little",
+     "line": "7.3"
+    },
+    {
+     "who": "jelly-1",
+     "do": "glow",
+     "by": 0.22,
+     "secs": 0.8,
+     "word": "lighting",
+     "line": "7.3"
+    },
+    {
+     "who": "jelly-2",
+     "do": "glow",
+     "by": 0.22,
+     "secs": 0.8,
+     "word": "lighting",
+     "line": "7.3"
+    },
+    {
+     "who": "jelly-3",
+     "do": "glow",
+     "by": 0.22,
+     "secs": 0.8,
+     "word": "lighting",
+     "line": "7.3"
+    },
+    {
+     "who": "jelly-4",
+     "do": "glow",
+     "by": 0.22,
+     "secs": 0.8,
+     "word": "lighting",
+     "line": "7.3"
+    },
+    {
+     "who": "jelly-5",
+     "do": "glow",
+     "by": 0.22,
+     "secs": 0.8,
+     "word": "lighting",
+     "line": "7.3"
+    },
+    {
+     "who": "otohime",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "who": "jelly-1",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "who": "jelly-2",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "who": "jelly-3",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "who": "jelly-4",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "who": "jelly-5",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "who": "sea-turtle-swim",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "who": "taro-ride",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "coral-arch-1",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "coral-arch1",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "far-reefs-1",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "far-reefs1",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "kelp-forest-1",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "kelp-forest1",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "kelp-spire-back-l",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "coral-spire-back-r",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "reef-ridge-mid",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "kelp-boulder-mid-l",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "coral-fan-mid-r",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "kelp-short-l",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "sea-fan-r",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "seabed-rocks-r",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "anemone-fg-r",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "sky-sea-1",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "sky-sea1",
+     "do": "hide",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "shore-return-beach",
+     "do": "show",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "shore-return-wing-1",
+     "do": "show",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "shore-return-wing1",
+     "do": "show",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "shore-return-sky-1",
+     "do": "show",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "shore-return-sky1",
+     "do": "show",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "shore-reeds-l",
+     "do": "show",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "shore-baskets-l",
+     "do": "show",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "shore-rocks-r",
+     "do": "show",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "shore-shells-r",
+     "do": "show",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "shore-pine-l",
+     "do": "show",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "what": "shore-cliff-r",
+     "do": "show",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "who": "taro",
+     "do": "show",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "who": "sea-turtle-pop",
+     "do": "show",
+     "fade": 0.45,
+     "word": "back",
+     "line": "7.4"
+    },
+    {
+     "who": "sea-turtle-pop",
+     "do": "hide",
+     "fade": 0.35,
+     "word": "beneath",
+     "line": "7.4"
+    },
+    {
+     "who": "taro",
+     "do": "clip",
+     "word": "Wait",
+     "line": "7.5",
+     "clip": "Tilt",
+     "then": "Idle"
+    }
+   ],
+   "light": {
+    "cues": [
+     {
+      "light": "sun",
+      "level": 1.06,
+      "tint": [
+       0.98,
+       0.99,
+       0.95
+      ],
+      "line": "7.1",
+      "seconds": 0.1
+     },
+     {
+      "light": "fill",
+      "level": 0.52,
+      "line": "7.1",
+      "seconds": 0.1
+     },
+     {
+      "light": "sun",
+      "level": 1.02,
+      "tint": [
+       1.0,
+       0.96,
+       0.84
+      ],
+      "line": "7.3",
+      "seconds": 4.0,
+      "word": "golden"
+     },
+     {
+      "light": "fill",
+      "level": 0.72,
+      "line": "7.3",
+      "seconds": 4.0,
+      "word": "golden"
+     }
+    ],
+    "flicker": []
+   },
+   "fx": [
+    {
+     "type": "bubbles",
+     "line": "7.1",
+     "word": "climbed",
+     "at": [
+      0.18,
+      -0.24,
+      0.05
+     ],
+     "area": [
+      0.3,
+      0.12
+     ],
+     "level": 1
+    },
+    {
+     "type": "splash",
+     "line": "7.2",
+     "word": "Swoosh",
+     "at": [
+      -0.12,
+      -0.22,
+      0.06
+     ],
+     "level": 2
+    },
+    {
+     "type": "bubbles",
+     "line": "7.2",
+     "word": "Swoosh",
+     "at": [
+      -0.06,
+      -0.2,
+      0.04
+     ],
+     "area": [
+      0.36,
+      0.16
+     ],
+     "level": 3
+    },
+    {
+     "type": "bubbles",
+     "line": "7.2",
+     "word": "bubbles",
+     "at": [
+      0.06,
+      -0.18,
+      0.05
+     ],
+     "area": [
+      0.42,
+      0.16
+     ],
+     "level": 3
+    },
+    {
+     "type": "sparkle",
+     "line": "7.2",
+     "word": "bubbles",
+     "at": [
+      0.06,
+      -0.18,
+      0.12
+     ],
+     "level": 2
+    },
+    {
+     "type": "halo",
+     "line": "7.3",
+     "word": "lighting",
+     "at": [
+      0.06,
+      -0.18,
+      0.11
+     ],
+     "level": 2
+    },
+    {
+     "type": "sunrays",
+     "line": "7.3",
+     "word": "golden",
+     "at": [
+      0.08,
+      0.08,
+      0.26
+     ],
+     "level": 3
+    },
+    {
+     "type": "splash",
+     "line": "7.4",
+     "word": "waves",
+     "at": [
+      0.3,
+      -0.22,
+      0.03
+     ],
+     "level": 2
+    },
+    {
+     "type": "rings",
+     "line": "7.4",
+     "word": "beneath",
+     "at": [
+      0.3,
+      -0.22,
+      0.01
+     ],
+     "level": 2
+    },
+    {
+     "type": "gust",
+     "line": "7.5",
+     "word": "Wait",
+     "at": [
+      0.16,
+      -0.18,
+      0.08
+     ],
+     "level": 1
+    },
+    {
+     "type": "bubbles",
+     "line": "rest",
+     "at": [
+      0.0,
+      -0.18,
+      0.04
+     ],
+     "area": [
+      0.8,
+      0.3
+     ],
+     "every": 7,
+     "level": 1
+    }
+   ],
+   "sound": {
+    "bed": [
+     [
+      "deep-sea",
+      0.09
+     ]
+    ],
+    "foley": {
+     "turn": [
+      "page-turn",
+      0.6
+     ],
+     "rise": [
+      "paper-rustle",
+      0.4
+     ],
+     "line:7.2:Swoosh": [
+      "bubble-pop",
+      0.4
+     ],
+     "line:7.5:Wait": [
+      "wind-breeze",
+      0.35
+     ],
+     "line:7.4:waves": [
+      "splash-soft",
+      0.36
+     ],
+     "line:7.4:shore": [
+      "wind-breeze",
+      0.32
+     ],
+     "tap:jelly-1": [
+      "bubble-pop",
+      0.3
+     ],
+     "tap:jelly-2": [
+      "bubble-pop",
+      0.3
+     ],
+     "tap:jelly-3": [
+      "bubble-pop",
+      0.3
+     ],
+     "tap:jelly-4": [
+      "bubble-pop",
+      0.3
+     ],
+     "tap:jelly-5": [
+      "bubble-pop",
+      0.3
+     ]
+    },
+    "hush": []
+   },
+   "targets": [
+    "jelly-1",
+    "jelly-2",
+    "jelly-3",
+    "jelly-4",
+    "jelly-5"
+   ],
+   "shots": {
+    "7.1": [
+     {
+      "target": [
+       "taro-ride",
+       "sea-turtle-swim",
+       "otohime"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "pitch": 24,
+       "size": 0.84,
+       "target": [
+        "taro-ride",
+        "sea-turtle-swim",
+        "otohime"
+       ]
+      },
+      "size": 0.84
+     }
+    ],
+    "7.2": [
+     {
+      "target": [
+       "taro-ride",
+       "sea-turtle-swim",
+       "jelly-2",
+       "jelly-4"
+      ],
+      "framing": "wide",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "taro-ride",
+        "sea-turtle-swim",
+        "jelly-2",
+        "jelly-4"
+       ]
+      }
+     }
+    ],
+    "7.3": [
+     {
+      "target": [
+       "taro-ride",
+       "sea-turtle-swim",
+       "jelly-1",
+       "jelly-2",
+       "jelly-3",
+       "jelly-4",
+       "jelly-5"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "pitch": 24,
+       "target": [
+        "taro-ride",
+        "sea-turtle-swim",
+        "jelly-5"
+       ]
+      }
+     }
+    ],
+    "7.4": [
+     {
+      "target": [
+       "taro-ride",
+       "sea-turtle-swim"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 3,
+      "phone": {
+       "cut": true,
+       "framing": "medium",
+       "pitch": 16,
+       "size": 0.9,
+       "target": [
+        "taro-ride",
+        "sea-turtle-swim"
+       ]
+      }
+     },
+     {
+      "word": "back",
+      "target": [
+       "taro",
+       "sea-turtle-pop"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 4.5,
+      "phone": {
+       "cut": true,
+       "framing": "medium",
+       "pitch": 15,
+       "size": 0.86,
+       "target": [
+        "taro",
+        "sea-turtle-pop"
+       ]
+      }
+     }
+    ],
+    "7.5": [
+     {
+      "target": [
+       "taro"
+      ],
+      "framing": "close",
+      "move": "push",
+      "seconds": 6,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "taro"
+       ],
+       "pitch": 12
+      }
+     }
+    ]
+   },
+   "floats": [
+    "jelly-1",
+    "jelly-2",
+    "jelly-3",
+    "jelly-4",
+    "jelly-5"
+   ],
+   "selflit": [
+    "sky-sea",
+    "shore-return-sky",
+    "jelly-1",
+    "jelly-2",
+    "jelly-3",
+    "jelly-4",
+    "jelly-5"
+   ],
+   "cut": true,
+   "ambient": {
+    "clouds": 0,
+    "birds": {
+     "count": 0
+    },
+    "crawlers": [],
+    "motes": {
+     "over": "air",
+     "count": 10,
+     "color": [
+      0.85,
+      0.98,
+      1.0
+     ]
+    },
+    "mist": {
+     "over": "water",
+     "opacity": 0.12
+    },
+    "fog": 0.05,
+    "shadows": 0.1,
+    "shafts": 0,
+    "smoke": [],
+    "water": {
+     "ripple": 0.25,
+     "flow": 0.0
+    },
+    "retire": [],
+    "surprises": []
+   },
+   "wind": {
+    "base": 0.3,
+    "gust": 0.55,
+    "gust_every": [
+     9,
+     14
+    ],
+    "dir": 1,
+    "sway": [
+     [
+      "kelp-short-l",
+      5.0
+     ]
+    ],
+    "cues": []
+   },
+   "life": {
+    "biome": "sea",
+    "spots": {
+     "water": [
+      {
+       "at": [
+        0.0,
+        0.24,
+        0
+       ],
+       "w": 1.4,
+       "d": 0.24,
+       "flowX": 0.14,
+       "flowZ": 0.04,
+       "foam": 0.0,
+       "alpha": 0.12
+      }
+     ]
+    },
+    "finds": [
+     {
+      "kind": "fish",
+      "name": "kelp-fish",
+      "at": [
+       -0.74,
+       0.18,
+       0.18
+      ],
+      "dx": 0.05,
+      "dy": 0.02,
+      "size": 0.054,
+      "dir": 1
+     },
+     {
+      "kind": "fish",
+      "name": "arch-fish",
+      "at": [
+       0.74,
+       0.16,
+       0.18
+      ],
+      "dx": -0.05,
+      "dy": 0.02,
+      "size": 0.054,
+      "dir": -1
+     },
+     {
+      "kind": "fish",
+      "name": "spire-fish",
+      "at": [
+       0.76,
+       0.22,
+       0.24
+      ],
+      "dx": -0.05,
+      "dy": 0.03,
+      "size": 0.054,
+      "dir": -1
+     }
+    ],
+    "underwater": true,
+    "noCrawlers": true
    }
   },
   {
@@ -241,15 +6985,699 @@
     "before": "8.4",
     "targets": [
      "pine-sign",
-     "cottage-spot",
+     "new-cottage",
      "villager"
     ],
-    "start": "Everything looks different! Tap the tall pine tree, the new cottage, and the old fisherman to look for Tarō's home.",
-    "praise": "Three hundred years have passed while Tarō was under the sea!",
     "voice": {
      "start": "game.8.start",
      "praise": "game.8.praise"
     }
+   },
+   "acts": [
+    {
+     "who": "taro",
+     "do": "walk",
+     "to": [
+      -0.14,
+      -0.24
+     ],
+     "rate": 1.3,
+     "word": "pine",
+     "line": "8.1"
+    },
+    {
+     "who": "cottage-spot",
+     "do": "rise",
+     "word": "swayed",
+     "line": "8.1",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "8.1",
+     "who": "cottage-spot",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "villager",
+     "do": "rise",
+     "word": "mending",
+     "line": "8.2",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "8.2",
+     "who": "villager",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "villager-2",
+     "do": "clip",
+     "word": "nets",
+     "line": "8.2",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "taro",
+     "do": "walk",
+     "to": [
+      0.04,
+      -0.24
+     ],
+     "rate": 1.3,
+     "word": "called",
+     "line": "8.3"
+    },
+    {
+     "who": "taro",
+     "do": "clip",
+     "word": "Excuse",
+     "line": "8.3",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "villager",
+     "do": "rise",
+     "word": "wide",
+     "line": "8.4",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "8.4",
+     "who": "villager",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "villager-2",
+     "do": "clip",
+     "word": "hundred",
+     "line": "8.4",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "taro",
+     "do": "walk",
+     "to": [
+      -0.24,
+      -0.24
+     ],
+     "rate": 1.6,
+     "word": "Alone",
+     "line": "8.5"
+    },
+    {
+     "who": "taro",
+     "do": "clip",
+     "word": "cord",
+     "line": "8.5",
+     "clip": "Tilt",
+     "then": "Idle"
+    }
+   ],
+   "light": {
+    "cues": [
+     {
+      "light": "sun",
+      "level": 0.95,
+      "tint": [
+       1.0,
+       0.98,
+       0.92
+      ],
+      "line": "8.1",
+      "seconds": 0.1
+     },
+     {
+      "light": "fill",
+      "level": 0.7,
+      "tint": [
+       1.0,
+       0.9,
+       0.76
+      ],
+      "line": "8.1",
+      "seconds": 0.1
+     },
+     {
+      "light": "sun",
+      "level": 0.95,
+      "tint": [
+       0.98,
+       0.96,
+       0.92
+      ],
+      "line": "8.5",
+      "seconds": 3.0,
+      "word": "Alone"
+     },
+     {
+      "light": "fill",
+      "level": 0.64,
+      "tint": [
+       1.0,
+       0.9,
+       0.76
+      ],
+      "line": "8.5",
+      "seconds": 3.0,
+      "word": "Alone"
+     }
+    ],
+    "flicker": []
+   },
+   "fx": [
+    {
+     "type": "gust",
+     "line": "8.1",
+     "word": "breeze",
+     "at": [
+      -0.3,
+      -0.18,
+      0.08
+     ],
+     "level": 2
+    },
+    {
+     "type": "tear",
+     "line": "8.5",
+     "word": "cord",
+     "who": "taro",
+     "level": 1
+    },
+    {
+     "type": "gust",
+     "line": "8.2",
+     "word": "shore",
+     "at": [
+      0.16,
+      -0.22,
+      0.08
+     ],
+     "level": 1
+    },
+    {
+     "type": "dust",
+     "line": "8.3",
+     "word": "called",
+     "at": [
+      0.04,
+      -0.24,
+      0.02
+     ],
+     "level": 1
+    },
+    {
+     "type": "gust",
+     "line": "8.4",
+     "word": "hundred",
+     "at": [
+      0.16,
+      -0.22,
+      0.08
+     ],
+     "level": 1
+    },
+    {
+     "type": "rings",
+     "line": "rest",
+     "at": [
+      0.44,
+      -0.02,
+      0.0
+     ],
+     "area": [
+      0.22,
+      0.1
+     ],
+     "every": 6,
+     "level": 1
+    }
+   ],
+   "sound": {
+    "bed": [
+     [
+      "shore-surf",
+      0.09
+     ],
+     [
+      "sea-breeze",
+      0.07
+     ]
+    ],
+    "foley": {
+     "turn": [
+      "page-turn",
+      0.6
+     ],
+     "rise": [
+      "paper-rustle",
+      0.4
+     ],
+     "line:8.1:breeze": [
+      "wind-breeze",
+      0.35
+     ],
+     "line:8.5:Alone": [
+      "wind-breeze",
+      0.3
+     ],
+     "tap:cottage-spot": [
+      "wood-tap",
+      0.3
+     ],
+     "tap:new-cottage": [
+      "wood-tap",
+      0.3
+     ]
+    },
+    "hush": []
+   },
+   "targets": [
+    "pine-sign",
+    "new-cottage",
+    "villager"
+   ],
+   "shots": {
+    "8.1": [
+     {
+      "target": [
+       "cottage-spot",
+       "pine-sign",
+       "taro"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "taro",
+        "cottage-spot"
+       ],
+       "pitch": 26
+      }
+     }
+    ],
+    "8.2": [
+     {
+      "target": [
+       "cottage",
+       "villager",
+       "villager-2",
+       "taro"
+      ],
+      "framing": "wide",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "size": 0.8,
+       "target": [
+        "villager",
+        "villager-2",
+        "taro"
+       ]
+      }
+     }
+    ],
+    "8.3": [
+     {
+      "target": [
+       "taro",
+       "villager"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "size": 0.78,
+       "target": [
+        "taro",
+        "villager"
+       ]
+      }
+     }
+    ],
+    "8.4": [
+     {
+      "target": [
+       "taro",
+       "villager"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 3.0,
+      "phone": {
+       "cut": true,
+       "framing": "medium",
+       "pitch": 15,
+       "size": 0.86,
+       "target": [
+        "taro",
+        "villager"
+       ]
+      }
+     },
+     {
+      "word": "old",
+      "target": [
+       "taro",
+       "villager"
+      ],
+      "framing": "close",
+      "move": "push",
+      "seconds": 4.5,
+      "phone": {
+       "framing": "close",
+       "pitch": 14,
+       "size": 0.82,
+       "target": [
+        "taro",
+        "villager"
+       ]
+      }
+     }
+    ],
+    "8.5": [
+     {
+      "target": [
+       "taro"
+      ],
+      "framing": "close",
+      "move": "push",
+      "seconds": 6,
+      "phone": {
+       "framing": "close",
+       "target": [
+        "taro"
+       ]
+      }
+     }
+    ],
+    "game": {
+     "own": true,
+     "target": [
+      "new-cottage",
+      "pine-sign",
+      "taro",
+      "villager"
+     ],
+     "framing": "medium",
+     "pitch": 16,
+     "phone": {
+      "own": true,
+      "target": [
+       "new-cottage",
+       "pine-sign",
+       "taro",
+       "villager"
+      ],
+      "framing": "medium",
+      "pitch": 13,
+      "size": 0.82
+     }
+    }
+   },
+   "selflit": [
+    "sky-shore"
+   ],
+   "cut": true,
+   "ambient": {
+    "clouds": 2,
+    "birds": {
+     "count": 2,
+     "every": 16,
+     "kind": "egret"
+    },
+    "crawlers": [],
+    "motes": {
+     "over": "air",
+     "count": 6,
+     "color": [
+      1,
+      0.94,
+      0.82
+     ]
+    },
+    "mist": {
+     "over": "water",
+     "opacity": 0.08
+    },
+    "fog": 0.03,
+    "shadows": 0.12,
+    "shafts": 0,
+    "smoke": [],
+    "water": {
+     "ripple": 0.35,
+     "flow": 0.0
+    },
+    "retire": [],
+    "surprises": []
+   },
+   "wind": {
+    "base": 0.38,
+    "gust": 0.75,
+    "gust_every": [
+     10,
+     16
+    ],
+    "dir": 1,
+    "sway": [
+     [
+      "pine-great",
+      2.2
+     ],
+     [
+      "reeds-l",
+      5.5
+     ],
+     [
+      "shrub-k1",
+      4.0
+     ]
+    ],
+    "cues": [
+     [
+      "8.1",
+      "swayed",
+      0.95
+     ],
+     [
+      "8.1",
+      "breeze",
+      0.9
+     ]
+    ]
+   },
+   "life": {
+    "biome": "sea",
+    "spots": {
+     "water": [
+      {
+       "at": [
+        0.46,
+        0.04,
+        0
+       ],
+       "w": 0.56,
+       "d": 0.44,
+       "flowX": 0.25,
+       "flowZ": 0.08,
+       "foam": 0.55
+      }
+     ],
+     "trees": [
+      {
+       "name": "pine-great",
+       "at": [
+        -0.04,
+        -0.01,
+        0.34
+       ],
+       "w": 0.3
+      },
+      {
+       "name": "pine-grove-back-l",
+       "at": [
+        -0.78,
+        0.2,
+        0.38
+       ],
+       "w": 0.3
+      },
+      {
+       "name": "cliff-pine-back-r",
+       "at": [
+        0.8,
+        0.22,
+        0.34
+       ],
+       "w": 0.26
+      }
+     ],
+     "roofs": [
+      {
+       "at": [
+        -0.6,
+        -0.06,
+        0.28
+       ]
+      },
+      {
+       "at": [
+        0.76,
+        -0.18,
+        0.24
+       ]
+      }
+     ],
+     "lanterns": [
+      {
+       "at": [
+        0.56,
+        -0.4,
+        0.09
+       ]
+      }
+     ],
+     "rocks": [
+      {
+       "at": [
+        0.45,
+        -0.42,
+        0
+       ],
+       "top": 0.06
+      },
+      {
+       "at": [
+        -0.46,
+        -0.43,
+        0
+       ],
+       "top": 0.05
+      },
+      {
+       "at": [
+        -0.42,
+        -0.52,
+        0
+       ],
+       "top": 0.08
+      }
+     ],
+     "walls": [
+      {
+       "at": [
+        0.7,
+        -0.16,
+        0
+       ],
+       "y0": 0.05,
+       "y1": 0.18
+      }
+     ]
+    },
+    "finds": [
+     {
+      "kind": "bird",
+      "sprite": "bird-flock",
+      "name": "pine-bird",
+      "at": [
+       -0.02,
+       0.0,
+       0.3
+      ],
+      "dx": -0.04,
+      "dy": 0.04,
+      "size": 0.066,
+      "dir": -1
+     },
+     {
+      "kind": "bird",
+      "sprite": "bird-flock",
+      "name": "cliff-bird",
+      "at": [
+       0.64,
+       0.14,
+       0.24
+      ],
+      "dx": -0.05,
+      "dy": 0.03,
+      "size": 0.066,
+      "dir": -1
+     },
+     {
+      "kind": "snail",
+      "sprite": "snail-out",
+      "name": "lantern-snail",
+      "at": [
+       0.54,
+       -0.34,
+       0
+      ],
+      "dx": 0.04,
+      "dy": 0.008,
+      "size": 0.064
+     },
+     {
+      "kind": "snail",
+      "sprite": "snail-out",
+      "name": "rock-snail",
+      "at": [
+       0.42,
+       -0.38,
+       0
+      ],
+      "dx": -0.04,
+      "dy": 0.008,
+      "size": 0.064,
+      "dir": -1
+     },
+     {
+      "kind": "fish",
+      "sprite": "fish",
+      "name": "bay-fish",
+      "at": [
+       0.5,
+       0.02,
+       0.05
+      ],
+      "dx": -0.05,
+      "dy": 0.02,
+      "size": 0.064,
+      "dir": -1
+     },
+     {
+      "kind": "fish",
+      "sprite": "fish",
+      "name": "surf-fish",
+      "at": [
+       0.36,
+       -0.08,
+       0.05
+      ],
+      "dx": 0.05,
+      "dy": 0.02,
+      "size": 0.064,
+      "dir": 1
+     }
+    ]
    }
   },
   {
@@ -270,12 +7698,928 @@
      "mist-puff-2",
      "mist-puff-3"
     ],
-    "start": "White mist fills the shore! Tap the three soft cloud puffs to gently clear the air.",
-    "praise": "The mist has cleared! Look at Grandfather Tarō's snowy white beard!",
     "voice": {
      "start": "game.9.start",
      "praise": "game.9.praise"
     }
+   },
+   "acts": [
+    {
+     "who": "taro-open-box",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "oldtaro",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "box",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "mist-puff-1",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "mist-puff-2",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "mist-puff-3",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "taro",
+     "do": "rise",
+     "word": "trembled",
+     "line": "9.1",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "9.1",
+     "who": "taro",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "taro",
+     "do": "hide",
+     "fade": 0,
+     "word": "Snap",
+     "line": "9.2"
+    },
+    {
+     "who": "taro-open-box",
+     "do": "show",
+     "fade": 0,
+     "word": "Snap",
+     "line": "9.2"
+    },
+    {
+     "who": "mist-puff-1",
+     "do": "show",
+     "fade": 0.25,
+     "word": "Whoosh",
+     "line": "9.3"
+    },
+    {
+     "who": "mist-puff-2",
+     "do": "show",
+     "fade": 0.25,
+     "word": "Whoosh",
+     "line": "9.3"
+    },
+    {
+     "who": "mist-puff-3",
+     "do": "show",
+     "fade": 0.25,
+     "word": "Whoosh",
+     "line": "9.3"
+    },
+    {
+     "who": "mist-puff-1",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      -0.36,
+      -0.18,
+      0.12
+     ],
+     "secs": 1.5,
+     "word": "Out",
+     "line": "9.3"
+    },
+    {
+     "who": "mist-puff-2",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      -0.22,
+      -0.16,
+      0.17
+     ],
+     "secs": 1.5,
+     "word": "curled",
+     "line": "9.3"
+    },
+    {
+     "who": "mist-puff-3",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      -0.08,
+      -0.18,
+      0.12
+     ],
+     "secs": 1.5,
+     "word": "cloud",
+     "line": "9.3"
+    },
+    {
+     "who": "mist-puff-1",
+     "do": "rise",
+     "word": "swirling",
+     "line": "9.3",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "9.3",
+     "who": "mist-puff-1",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "mist-puff-2",
+     "do": "rise",
+     "word": "swirling",
+     "line": "9.3",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "9.3",
+     "who": "mist-puff-2",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "mist-puff-3",
+     "do": "rise",
+     "word": "swirling",
+     "line": "9.3",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "9.3",
+     "who": "mist-puff-3",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "mist-puff-1",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.12,
+      -0.17,
+      0.12
+     ],
+     "secs": 1.8,
+     "word": "floating",
+     "line": "9.3"
+    },
+    {
+     "who": "mist-puff-2",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.26,
+      -0.15,
+      0.16
+     ],
+     "secs": 1.8,
+     "word": "floating",
+     "line": "9.3"
+    },
+    {
+     "who": "mist-puff-3",
+     "do": "float",
+     "clip": "Idle",
+     "to": [
+      0.4,
+      -0.17,
+      0.12
+     ],
+     "secs": 1.8,
+     "word": "floating",
+     "line": "9.3"
+    },
+    {
+     "who": "taro-open-box",
+     "do": "hide",
+     "fade": 0,
+     "word": "snowy",
+     "line": "9.4"
+    },
+    {
+     "who": "oldtaro",
+     "do": "show",
+     "fade": 0,
+     "word": "snowy",
+     "line": "9.4"
+    },
+    {
+     "who": "box",
+     "do": "show",
+     "fade": 0,
+     "word": "snowy",
+     "line": "9.4"
+    },
+    {
+     "who": "oldtaro",
+     "do": "rise",
+     "word": "wobbly",
+     "line": "9.4",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "9.4",
+     "who": "oldtaro",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "mist-puff-1",
+     "do": "hide",
+     "fade": 0.25,
+     "word": "gentle",
+     "line": "9.5"
+    },
+    {
+     "who": "mist-puff-2",
+     "do": "hide",
+     "fade": 0.25,
+     "word": "gentle",
+     "line": "9.5"
+    },
+    {
+     "who": "mist-puff-3",
+     "do": "hide",
+     "fade": 0.25,
+     "word": "gentle",
+     "line": "9.5"
+    },
+    {
+     "who": "oldtaro",
+     "do": "clip",
+     "word": "gentle",
+     "line": "9.5",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "box",
+     "do": "rise",
+     "word": "sea-shell",
+     "line": "9.5",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "9.5",
+     "who": "box",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "box",
+     "do": "glow",
+     "by": 0.75,
+     "secs": 0.7,
+     "word": "singing",
+     "line": "9.5"
+    }
+   ],
+   "light": {
+    "cues": [
+     {
+      "light": "sun",
+      "level": 0.97,
+      "tint": [
+       1.0,
+       0.98,
+       0.92
+      ],
+      "line": "9.1",
+      "seconds": 0.1
+     },
+     {
+      "light": "fill",
+      "level": 0.64,
+      "tint": [
+       1.0,
+       0.9,
+       0.76
+      ],
+      "line": "9.1",
+      "seconds": 0.1
+     },
+     {
+      "light": "sun",
+      "level": 0.96,
+      "tint": [
+       1.0,
+       0.94,
+       0.84
+      ],
+      "line": "9.5",
+      "seconds": 4.0,
+      "word": "sea-shell"
+     },
+     {
+      "light": "fill",
+      "level": 0.68,
+      "tint": [
+       1.0,
+       0.9,
+       0.76
+      ],
+      "line": "9.5",
+      "seconds": 4.0,
+      "word": "sea-shell"
+     }
+    ],
+    "flicker": []
+   },
+   "fx": [
+    {
+     "type": "haze",
+     "line": "9.1",
+     "word": "trembled",
+     "at": [
+      -0.16,
+      -0.22,
+      0.08
+     ],
+     "tint": [
+      1.0,
+      0.98,
+      0.94
+     ],
+     "level": 1
+    },
+    {
+     "type": "sparkle",
+     "line": "9.2",
+     "word": "lifted",
+     "who": "taro-open-box",
+     "level": 2
+    },
+    {
+     "type": "puff",
+     "line": "9.3",
+     "word": "Whoosh",
+     "at": [
+      -0.22,
+      -0.24,
+      0.09
+     ],
+     "level": 3
+    },
+    {
+     "type": "haze",
+     "line": "9.3",
+     "word": "mist",
+     "at": [
+      -0.08,
+      -0.22,
+      0.04
+     ],
+     "area": [
+      0.45,
+      0.2
+     ],
+     "tint": [
+      1.0,
+      0.99,
+      0.95
+     ],
+     "secs": 4.5,
+     "level": 2
+    },
+    {
+     "type": "sparkle",
+     "line": "9.4",
+     "word": "snowy",
+     "who": "oldtaro",
+     "level": 2
+    },
+    {
+     "type": "halo",
+     "line": "9.5",
+     "word": "sea-shell",
+     "who": "box",
+     "level": 2
+    },
+    {
+     "type": "notes",
+     "line": "9.5",
+     "word": "singing",
+     "who": "box",
+     "secs": 4.0,
+     "level": 2
+    },
+    {
+     "type": "rings",
+     "line": "9.5",
+     "word": "waves",
+     "at": [
+      0.46,
+      -0.08,
+      0.01
+     ],
+     "level": 2,
+     "area": [
+      0.08,
+      0.06
+     ]
+    },
+    {
+     "type": "rings",
+     "line": "rest",
+     "at": [
+      0.44,
+      -0.02,
+      0.0
+     ],
+     "area": [
+      0.22,
+      0.1
+     ],
+     "every": 6,
+     "level": 1
+    }
+   ],
+   "sound": {
+    "bed": [
+     [
+      "shore-surf",
+      0.09
+     ],
+     [
+      "sea-breeze",
+      0.07
+     ]
+    ],
+    "foley": {
+     "turn": [
+      "page-turn",
+      0.6
+     ],
+     "rise": [
+      "paper-rustle",
+      0.4
+     ],
+     "line:9.2:Snap": [
+      "cord-snap",
+      0.45
+     ],
+     "line:9.3:Whoosh": [
+      "mist-whoosh",
+      0.45
+     ],
+     "line:9.5:singing": [
+      "shell-song",
+      0.4
+     ],
+     "tap:box": [
+      "shell-song",
+      0.3
+     ]
+    },
+    "hush": [
+     [
+      "9.1",
+      "9.2"
+     ]
+    ]
+   },
+   "targets": [
+    "mist-puff-1",
+    "mist-puff-2",
+    "mist-puff-3"
+   ],
+   "shots": {
+    "9.1": [
+     {
+      "target": [
+       "taro"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "taro"
+       ]
+      }
+     }
+    ],
+    "9.2": [
+     {
+      "target": [
+       "taro"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 3,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "taro"
+       ]
+      }
+     },
+     {
+      "word": "Snap",
+      "target": [
+       "taro-open-box"
+      ],
+      "framing": "close",
+      "move": "push",
+      "seconds": 4,
+      "phone": {
+       "framing": "close",
+       "target": [
+        "taro-open-box"
+       ]
+      }
+     }
+    ],
+    "9.3": [
+     {
+      "target": [
+       "taro-open-box",
+       "mist-puff-1",
+       "mist-puff-2",
+       "mist-puff-3"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "pitch": 18,
+       "target": [
+        "taro-open-box"
+       ]
+      }
+     }
+    ],
+    "9.4": [
+     {
+      "target": [
+       "taro-open-box"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 3,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "taro-open-box"
+       ],
+       "pitch": 14
+      }
+     },
+     {
+      "word": "snowy",
+      "target": [
+       "oldtaro"
+      ],
+      "framing": "close",
+      "move": "push",
+      "seconds": 4.5,
+      "phone": {
+       "framing": "close",
+       "target": [
+        "oldtaro"
+       ],
+       "pitch": 10
+      }
+     }
+    ],
+    "9.5": [
+     {
+      "target": [
+       "oldtaro",
+       "box"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "oldtaro",
+        "box"
+       ],
+       "cut": true,
+       "pitch": 15
+      }
+     }
+    ],
+    "game": {
+     "own": true,
+     "target": [
+      "taro-open-box",
+      "mist-puff-1",
+      "mist-puff-2",
+      "mist-puff-3"
+     ],
+     "framing": "medium",
+     "pitch": 16,
+     "phone": {
+      "own": true,
+      "target": [
+       "mist-puff-1",
+       "mist-puff-2",
+       "mist-puff-3"
+      ],
+      "framing": "medium",
+      "pitch": 16,
+      "size": 0.9
+     }
+    }
+   },
+   "floats": [
+    "mist-puff-1",
+    "mist-puff-2",
+    "mist-puff-3"
+   ],
+   "selflit": [
+    "sky-shore"
+   ],
+   "cut": true,
+   "ambient": {
+    "clouds": 2,
+    "birds": {
+     "count": 2,
+     "every": 16,
+     "kind": "egret"
+    },
+    "crawlers": [],
+    "motes": {
+     "over": "air",
+     "count": 6,
+     "color": [
+      1,
+      0.94,
+      0.82
+     ]
+    },
+    "mist": {
+     "over": "water",
+     "opacity": 0.08
+    },
+    "fog": 0.03,
+    "shadows": 0.12,
+    "shafts": 0,
+    "smoke": [],
+    "water": {
+     "ripple": 0.35,
+     "flow": 0.0
+    },
+    "retire": [],
+    "surprises": []
+   },
+   "wind": {
+    "base": 0.12,
+    "gust": 0.25,
+    "gust_every": [
+     10,
+     16
+    ],
+    "dir": 1,
+    "sway": [
+     [
+      "pine-great",
+      1.2
+     ],
+     [
+      "reeds-l",
+      3
+     ],
+     [
+      "shrub-k1",
+      2
+     ]
+    ],
+    "cues": []
+   },
+   "life": {
+    "biome": "sea",
+    "spots": {
+     "water": [
+      {
+       "at": [
+        0.46,
+        0.04,
+        0
+       ],
+       "w": 0.56,
+       "d": 0.44,
+       "flowX": 0.25,
+       "flowZ": 0.08,
+       "foam": 0.55
+      }
+     ],
+     "trees": [
+      {
+       "name": "pine-great",
+       "at": [
+        -0.04,
+        -0.01,
+        0.34
+       ],
+       "w": 0.3
+      },
+      {
+       "name": "pine-grove-back-l",
+       "at": [
+        -0.78,
+        0.2,
+        0.38
+       ],
+       "w": 0.3
+      },
+      {
+       "name": "cliff-pine-back-r",
+       "at": [
+        0.8,
+        0.22,
+        0.34
+       ],
+       "w": 0.26
+      }
+     ],
+     "roofs": [
+      {
+       "at": [
+        -0.6,
+        -0.06,
+        0.28
+       ]
+      },
+      {
+       "at": [
+        0.76,
+        -0.18,
+        0.24
+       ]
+      }
+     ],
+     "lanterns": [
+      {
+       "at": [
+        0.56,
+        -0.4,
+        0.09
+       ]
+      }
+     ],
+     "rocks": [
+      {
+       "at": [
+        0.45,
+        -0.42,
+        0
+       ],
+       "top": 0.06
+      },
+      {
+       "at": [
+        -0.46,
+        -0.43,
+        0
+       ],
+       "top": 0.05
+      },
+      {
+       "at": [
+        -0.42,
+        -0.52,
+        0
+       ],
+       "top": 0.08
+      }
+     ],
+     "walls": [
+      {
+       "at": [
+        0.7,
+        -0.16,
+        0
+       ],
+       "y0": 0.05,
+       "y1": 0.18
+      }
+     ]
+    },
+    "finds": [
+     {
+      "kind": "bird",
+      "sprite": "bird-flock",
+      "name": "pine-bird",
+      "at": [
+       -0.02,
+       0.0,
+       0.3
+      ],
+      "dx": -0.04,
+      "dy": 0.04,
+      "size": 0.066,
+      "dir": -1
+     },
+     {
+      "kind": "bird",
+      "sprite": "bird-flock",
+      "name": "cliff-bird",
+      "at": [
+       0.64,
+       0.14,
+       0.24
+      ],
+      "dx": -0.05,
+      "dy": 0.03,
+      "size": 0.066,
+      "dir": -1
+     },
+     {
+      "kind": "snail",
+      "sprite": "snail-out",
+      "name": "lantern-snail",
+      "at": [
+       0.54,
+       -0.34,
+       0
+      ],
+      "dx": 0.04,
+      "dy": 0.008,
+      "size": 0.064
+     },
+     {
+      "kind": "snail",
+      "sprite": "snail-out",
+      "name": "rock-snail",
+      "at": [
+       0.42,
+       -0.38,
+       0
+      ],
+      "dx": -0.04,
+      "dy": 0.008,
+      "size": 0.064,
+      "dir": -1
+     },
+     {
+      "kind": "fish",
+      "sprite": "fish",
+      "name": "bay-fish",
+      "at": [
+       0.5,
+       0.02,
+       0.05
+      ],
+      "dx": -0.05,
+      "dy": 0.02,
+      "size": 0.064,
+      "dir": -1
+     },
+     {
+      "kind": "fish",
+      "sprite": "fish",
+      "name": "surf-fish",
+      "at": [
+       0.36,
+       -0.08,
+       0.05
+      ],
+      "dx": 0.05,
+      "dy": 0.02,
+      "size": 0.064,
+      "dir": 1
+     }
+    ]
    }
   },
   {
@@ -305,12 +8649,966 @@
       "village-girl"
      ]
     ],
-    "start": "Share warm rice cakes under the pine tree! Tap each rice cake, then tap who it is for.",
-    "praise": "Warm cakes and kind friends! Everyone is smiling by the sea.",
     "voice": {
      "start": "game.10.start",
      "praise": "game.10.praise"
     }
+   },
+   "acts": [
+    {
+     "who": "oldtaro",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "sea-turtle-pop",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "rice-cake-1",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "rice-cake-2",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "rice-cake-3",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "crumb",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "crab",
+     "do": "hide",
+     "fade": 0,
+     "line": "open"
+    },
+    {
+     "who": "village-boy",
+     "do": "walk",
+     "to": [
+      -0.22,
+      -0.18
+     ],
+     "rate": 2.0,
+     "word": "pitter-pat",
+     "line": "10.1"
+    },
+    {
+     "who": "village-girl",
+     "do": "walk",
+     "to": [
+      0.06,
+      -0.2
+     ],
+     "rate": 2.4,
+     "word": "pitter-pat",
+     "line": "10.1"
+    },
+    {
+     "who": "village-boy",
+     "do": "clip",
+     "word": "stick",
+     "line": "10.2",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "oldtaro-start",
+     "do": "hide",
+     "fade": 0,
+     "word": "stick",
+     "line": "10.2"
+    },
+    {
+     "who": "oldtaro",
+     "do": "show",
+     "fade": 0,
+     "word": "stick",
+     "line": "10.2"
+    },
+    {
+     "who": "village-girl",
+     "do": "clip",
+     "word": "basket",
+     "line": "10.2",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "rice-cake-1",
+     "do": "show",
+     "fade": 0.2,
+     "word": "warm",
+     "line": "10.2"
+    },
+    {
+     "who": "rice-cake-2",
+     "do": "show",
+     "fade": 0.2,
+     "word": "warm",
+     "line": "10.2"
+    },
+    {
+     "who": "rice-cake-3",
+     "do": "show",
+     "fade": 0.2,
+     "word": "warm",
+     "line": "10.2"
+    },
+    {
+     "who": "crab",
+     "do": "show",
+     "fade": 0.3,
+     "word": "cheeky",
+     "line": "10.3"
+    },
+    {
+     "who": "rice-cake-1",
+     "do": "hide",
+     "fade": 0.25,
+     "word": "cheeky",
+     "line": "10.3"
+    },
+    {
+     "who": "rice-cake-2",
+     "do": "hide",
+     "fade": 0.25,
+     "word": "cheeky",
+     "line": "10.3"
+    },
+    {
+     "who": "rice-cake-3",
+     "do": "hide",
+     "fade": 0.25,
+     "word": "cheeky",
+     "line": "10.3"
+    },
+    {
+     "who": "crab",
+     "do": "float",
+     "clip": "Idle",
+     "sway": 0,
+     "to": [
+      0.16,
+      -0.36,
+      0
+     ],
+     "secs": 1.6,
+     "word": "cheeky",
+     "line": "10.3"
+    },
+    {
+     "who": "crumb",
+     "do": "show",
+     "fade": 0.15,
+     "word": "lifted",
+     "line": "10.3"
+    },
+    {
+     "who": "crab",
+     "do": "clip",
+     "word": "prize",
+     "line": "10.3",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "crab",
+     "do": "float",
+     "clip": "Idle",
+     "sway": 0,
+     "to": [
+      0.34,
+      -0.36,
+      0
+     ],
+     "secs": 1.25,
+     "word": "scuttled",
+     "line": "10.3"
+    },
+    {
+     "who": "crab",
+     "do": "hide",
+     "fade": 0.2,
+     "word": "shell",
+     "line": "10.3"
+    },
+    {
+     "who": "crumb",
+     "do": "hide",
+     "fade": 0.2,
+     "word": "shell",
+     "line": "10.3"
+    },
+    {
+     "who": "oldtaro",
+     "do": "rise",
+     "word": "giggled",
+     "line": "10.3",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "10.3",
+     "who": "oldtaro",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "village-boy",
+     "do": "rise",
+     "word": "giggled",
+     "line": "10.3",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "10.3",
+     "who": "village-boy",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "village-girl",
+     "do": "rise",
+     "word": "giggled",
+     "line": "10.3",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "10.3",
+     "who": "village-girl",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "sea-turtle-pop",
+     "do": "show",
+     "fade": 0.15,
+     "word": "splash",
+     "line": "10.4"
+    },
+    {
+     "who": "sea-turtle-pop",
+     "do": "rise",
+     "word": "popped",
+     "line": "10.4",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "10.4",
+     "who": "sea-turtle-pop",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "oldtaro",
+     "do": "clip",
+     "word": "waved",
+     "line": "10.4",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "oldtaro",
+     "do": "clip",
+     "word": "kind",
+     "line": "10.5",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "village-boy",
+     "do": "clip",
+     "word": "promise",
+     "line": "10.5",
+     "clip": "Tilt",
+     "then": "Idle"
+    }
+   ],
+   "light": {
+    "cues": [
+     {
+      "light": "sun",
+      "level": 1.05,
+      "tint": [
+       1.0,
+       0.96,
+       0.86
+      ],
+      "line": "10.1",
+      "seconds": 0.1
+     },
+     {
+      "light": "fill",
+      "level": 0.82,
+      "tint": [
+       1.0,
+       0.9,
+       0.76
+      ],
+      "line": "10.1",
+      "seconds": 0.1
+     }
+    ],
+    "flicker": []
+   },
+   "fx": [
+    {
+     "type": "sunrays",
+     "line": "10.1",
+     "word": "Warm",
+     "at": [
+      -0.2,
+      0.0,
+      0.25
+     ],
+     "level": 2
+    },
+    {
+     "type": "dust",
+     "line": "10.1",
+     "word": "running",
+     "at": [
+      -0.3,
+      -0.22,
+      0.02
+     ],
+     "level": 1
+    },
+    {
+     "type": "sparkle",
+     "line": "10.2",
+     "word": "warm",
+     "at": [
+      -0.08,
+      -0.36,
+      0.04
+     ],
+     "level": 1
+    },
+    {
+     "type": "sparkle",
+     "line": "10.3",
+     "word": "prize",
+     "who": "crab",
+     "level": 2
+    },
+    {
+     "type": "dust",
+     "line": "10.3",
+     "word": "scuttled",
+     "at": [
+      0.26,
+      -0.36,
+      0.01
+     ],
+     "level": 1
+    },
+    {
+     "type": "splash",
+     "line": "10.4",
+     "word": "splash",
+     "at": [
+      0.44,
+      -0.12,
+      0.02
+     ],
+     "level": 2
+    },
+    {
+     "type": "rings",
+     "line": "10.4",
+     "word": "splash",
+     "at": [
+      0.44,
+      -0.1,
+      0.01
+     ],
+     "level": 2,
+     "area": [
+      0.06,
+      0.04
+     ]
+    },
+    {
+     "type": "sunrays",
+     "line": "10.5",
+     "word": "pine",
+     "at": [
+      -0.12,
+      -0.05,
+      0.26
+     ],
+     "level": 2
+    },
+    {
+     "type": "rings",
+     "line": "rest",
+     "at": [
+      0.44,
+      -0.02,
+      0.0
+     ],
+     "area": [
+      0.22,
+      0.1
+     ],
+     "every": 6,
+     "level": 1
+    }
+   ],
+   "sound": {
+    "bed": [
+     [
+      "shore-surf",
+      0.09
+     ],
+     [
+      "birds-morning",
+      0.06
+     ]
+    ],
+    "foley": {
+     "turn": [
+      "page-turn",
+      0.6
+     ],
+     "rise": [
+      "paper-rustle",
+      0.4
+     ],
+     "line:10.1:pitter-pat": [
+      "pitter-pat",
+      0.35
+     ],
+     "line:10.2:Good": [
+      "children-giggle",
+      0.35
+     ],
+     "line:10.3:scuttled": [
+      "crab-click",
+      0.4
+     ],
+     "line:10.4:splash": [
+      "splash-soft",
+      0.45
+     ],
+     "tap:village-boy": [
+      "children-giggle",
+      0.3
+     ],
+     "tap:village-girl": [
+      "children-giggle",
+      0.3
+     ],
+     "tap:crab": [
+      "crab-click",
+      0.3
+     ],
+     "tap:rice-cake-1": [
+      "wood-tap",
+      0.3
+     ],
+     "tap:rice-cake-2": [
+      "wood-tap",
+      0.3
+     ],
+     "tap:rice-cake-3": [
+      "wood-tap",
+      0.3
+     ]
+    },
+    "hush": []
+   },
+   "targets": [
+    "rice-cake-1",
+    "rice-cake-2",
+    "rice-cake-3",
+    "oldtaro",
+    "village-boy",
+    "village-girl"
+   ],
+   "shots": {
+    "10.1": [
+     {
+      "target": [
+       "oldtaro-start",
+       "village-boy",
+       "village-girl"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "size": 0.78,
+       "target": [
+        "oldtaro-start",
+        "village-boy",
+        "village-girl"
+       ]
+      }
+     }
+    ],
+    "10.2": [
+     {
+      "target": [
+       "oldtaro",
+       "village-boy",
+       "village-girl",
+       "rice-cake-1",
+       "rice-cake-3"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 7,
+      "phone": {
+       "framing": "medium",
+       "target": [
+        "oldtaro",
+        "village-boy",
+        "village-girl"
+       ],
+       "pitch": 26
+      }
+     }
+    ],
+    "10.3": [
+     {
+      "target": [
+       "crab",
+       "crumb"
+      ],
+      "framing": "close",
+      "move": "hold",
+      "seconds": 2.5,
+      "phone": {
+       "cut": true,
+       "framing": "close",
+       "pitch": 15,
+       "size": 0.86,
+       "target": [
+        "crab",
+        "crumb"
+       ]
+      }
+     },
+     {
+      "word": "lifted",
+      "target": [
+       "crab",
+       "crumb"
+      ],
+      "framing": "close",
+      "move": "hold",
+      "seconds": 4.5,
+      "phone": {
+       "framing": "close",
+       "pitch": 15,
+       "size": 0.86,
+       "target": [
+        "crab",
+        "crumb"
+       ]
+      }
+     }
+    ],
+    "10.4": [
+     {
+      "target": [
+       "sea-turtle-pop"
+      ],
+      "at": [
+       [
+        0.22,
+        -0.16,
+        0.0
+       ],
+       [
+        0.34,
+        -0.12,
+        0.09
+       ]
+      ],
+      "framing": "medium",
+      "yaw": -4,
+      "move": "hold",
+      "seconds": 5,
+      "phone": {
+       "framing": "medium",
+       "pitch": 14,
+       "target": [
+        "sea-turtle-pop"
+       ],
+       "at": [
+        [
+         0.22,
+         -0.16,
+         0.0
+        ],
+        [
+         0.34,
+         -0.12,
+         0.09
+        ]
+       ]
+      }
+     },
+     {
+      "word": "old",
+      "target": [
+       "oldtaro",
+       "sea-turtle-pop"
+      ],
+      "framing": "medium",
+      "yaw": -3,
+      "move": "hold",
+      "seconds": 5,
+      "phone": {
+       "framing": "medium",
+       "pitch": 18,
+       "size": 0.86,
+       "target": [
+        "oldtaro",
+        "sea-turtle-pop"
+       ]
+      }
+     }
+    ],
+    "10.5": [
+     {
+      "target": [
+       "oldtaro",
+       "village-boy",
+       "village-girl",
+       "sea-turtle-pop"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 8,
+      "phone": {
+       "framing": "medium",
+       "pitch": 14,
+       "size": 0.84,
+       "target": [
+        "village-boy",
+        "oldtaro",
+        "village-girl"
+       ]
+      }
+     }
+    ],
+    "game": {
+     "own": true,
+     "target": [
+      "oldtaro",
+      "rice-cake-1",
+      "rice-cake-2",
+      "rice-cake-3",
+      "village-boy",
+      "village-girl"
+     ],
+     "framing": "medium",
+     "pitch": 16,
+     "phone": {
+      "own": true,
+      "target": [
+       "oldtaro",
+       "rice-cake-1",
+       "rice-cake-2",
+       "rice-cake-3",
+       "village-boy",
+       "village-girl"
+      ],
+      "framing": "medium",
+      "pitch": 22,
+      "size": 0.76
+     }
+    }
+   },
+   "floats": [
+    "crumb"
+   ],
+   "selflit": [
+    "sky-shore"
+   ],
+   "cut": true,
+   "ambient": {
+    "clouds": 2,
+    "birds": {
+     "count": 2,
+     "every": 16,
+     "kind": "egret"
+    },
+    "crawlers": [],
+    "motes": {
+     "over": "air",
+     "count": 6,
+     "color": [
+      1,
+      0.94,
+      0.82
+     ]
+    },
+    "mist": {
+     "over": "water",
+     "opacity": 0.08
+    },
+    "fog": 0.03,
+    "shadows": 0.12,
+    "shafts": 0,
+    "smoke": [],
+    "water": {
+     "ripple": 0.35,
+     "flow": 0.0
+    },
+    "retire": [],
+    "surprises": []
+   },
+   "wind": {
+    "base": 0.12,
+    "gust": 0.25,
+    "gust_every": [
+     10,
+     16
+    ],
+    "dir": 1,
+    "sway": [
+     [
+      "pine-great",
+      1.2
+     ],
+     [
+      "reeds-l",
+      3
+     ],
+     [
+      "shrub-k1",
+      2
+     ]
+    ],
+    "cues": []
+   },
+   "life": {
+    "biome": "sea",
+    "spots": {
+     "water": [
+      {
+       "at": [
+        0.46,
+        0.04,
+        0
+       ],
+       "w": 0.56,
+       "d": 0.44,
+       "flowX": 0.25,
+       "flowZ": 0.08,
+       "foam": 0.55
+      }
+     ],
+     "trees": [
+      {
+       "name": "pine-great",
+       "at": [
+        -0.04,
+        -0.01,
+        0.34
+       ],
+       "w": 0.3
+      },
+      {
+       "name": "pine-grove-back-l",
+       "at": [
+        -0.78,
+        0.2,
+        0.38
+       ],
+       "w": 0.3
+      },
+      {
+       "name": "cliff-pine-back-r",
+       "at": [
+        0.8,
+        0.22,
+        0.34
+       ],
+       "w": 0.26
+      }
+     ],
+     "roofs": [
+      {
+       "at": [
+        -0.6,
+        -0.06,
+        0.28
+       ]
+      },
+      {
+       "at": [
+        0.76,
+        -0.18,
+        0.24
+       ]
+      }
+     ],
+     "lanterns": [
+      {
+       "at": [
+        0.56,
+        -0.4,
+        0.09
+       ]
+      }
+     ],
+     "rocks": [
+      {
+       "at": [
+        0.45,
+        -0.42,
+        0
+       ],
+       "top": 0.06
+      },
+      {
+       "at": [
+        -0.46,
+        -0.43,
+        0
+       ],
+       "top": 0.05
+      },
+      {
+       "at": [
+        -0.42,
+        -0.52,
+        0
+       ],
+       "top": 0.08
+      }
+     ],
+     "walls": [
+      {
+       "at": [
+        0.7,
+        -0.16,
+        0
+       ],
+       "y0": 0.05,
+       "y1": 0.18
+      }
+     ]
+    },
+    "finds": [
+     {
+      "kind": "bird",
+      "sprite": "bird-flock",
+      "name": "pine-bird",
+      "at": [
+       -0.02,
+       0.0,
+       0.3
+      ],
+      "dx": -0.04,
+      "dy": 0.04,
+      "size": 0.066,
+      "dir": -1
+     },
+     {
+      "kind": "bird",
+      "sprite": "bird-flock",
+      "name": "cliff-bird",
+      "at": [
+       0.64,
+       0.14,
+       0.24
+      ],
+      "dx": -0.05,
+      "dy": 0.03,
+      "size": 0.066,
+      "dir": -1
+     },
+     {
+      "kind": "snail",
+      "sprite": "snail-out",
+      "name": "lantern-snail",
+      "at": [
+       0.54,
+       -0.34,
+       0
+      ],
+      "dx": 0.04,
+      "dy": 0.008,
+      "size": 0.064
+     },
+     {
+      "kind": "snail",
+      "sprite": "snail-out",
+      "name": "rock-snail",
+      "at": [
+       0.42,
+       -0.38,
+       0
+      ],
+      "dx": -0.04,
+      "dy": 0.008,
+      "size": 0.064,
+      "dir": -1
+     },
+     {
+      "kind": "fish",
+      "sprite": "fish",
+      "name": "bay-fish",
+      "at": [
+       0.5,
+       0.02,
+       0.05
+      ],
+      "dx": -0.05,
+      "dy": 0.02,
+      "size": 0.064,
+      "dir": -1
+     },
+     {
+      "kind": "fish",
+      "sprite": "fish",
+      "name": "surf-fish",
+      "at": [
+       0.36,
+       -0.08,
+       0.05
+      ],
+      "dx": 0.05,
+      "dy": 0.02,
+      "size": 0.064,
+      "dir": 1
+     }
+    ]
    }
   },
   {
@@ -322,7 +9620,678 @@
     "moral.3",
     "moral.4",
     "moral.5"
-   ]
+   ],
+   "acts": [
+    {
+     "who": "oldtaro",
+     "do": "clip",
+     "word": "learn",
+     "line": "moral.1",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "village-boy",
+     "do": "rise",
+     "word": "What",
+     "line": "moral.1",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "moral.1",
+     "who": "village-boy",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "sea-turtle-pop",
+     "do": "rise",
+     "word": "turtle",
+     "line": "moral.2",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "moral.2",
+     "who": "sea-turtle-pop",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "otohime",
+     "do": "clip",
+     "word": "Otohime",
+     "line": "moral.3",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "box",
+     "do": "rise",
+     "word": "box",
+     "line": "moral.3",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "moral.3",
+     "who": "box",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "oldtaro",
+     "do": "clip",
+     "word": "promise",
+     "line": "moral.4",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "village-girl",
+     "do": "clip",
+     "word": "word",
+     "line": "moral.4",
+     "clip": "Tilt",
+     "then": "Idle"
+    },
+    {
+     "who": "oldtaro",
+     "do": "rise",
+     "word": "together",
+     "line": "moral.5",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "moral.5",
+     "who": "oldtaro",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "otohime",
+     "do": "rise",
+     "word": "together",
+     "line": "moral.5",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "moral.5",
+     "who": "otohime",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    },
+    {
+     "who": "sea-turtle-pop",
+     "do": "rise",
+     "word": "together",
+     "line": "moral.5",
+     "by": 0.01,
+     "secs": 0.3
+    },
+    {
+     "line": "moral.5",
+     "who": "sea-turtle-pop",
+     "do": "rise",
+     "by": -0.01,
+     "secs": 0.3,
+     "after": "rise"
+    }
+   ],
+   "light": {
+    "cues": [
+     {
+      "light": "sun",
+      "level": 1.05,
+      "tint": [
+       1.0,
+       0.96,
+       0.86
+      ],
+      "line": "moral.1",
+      "seconds": 0.1
+     },
+     {
+      "light": "fill",
+      "level": 0.82,
+      "tint": [
+       1.0,
+       0.9,
+       0.76
+      ],
+      "line": "moral.1",
+      "seconds": 0.1
+     }
+    ],
+    "flicker": []
+   },
+   "fx": [
+    {
+     "type": "sunrays",
+     "line": "moral.1",
+     "word": "learn",
+     "at": [
+      0.0,
+      0.05,
+      0.25
+     ],
+     "level": 1
+    },
+    {
+     "type": "rings",
+     "line": "moral.2",
+     "word": "sea",
+     "at": [
+      0.44,
+      -0.08,
+      0.01
+     ],
+     "level": 2,
+     "area": [
+      0.08,
+      0.06
+     ]
+    },
+    {
+     "type": "shimmer",
+     "line": "moral.2",
+     "word": "shining",
+     "at": [
+      0.28,
+      -0.22,
+      0.08
+     ],
+     "level": 2
+    },
+    {
+     "type": "haze",
+     "line": "moral.3",
+     "word": "mist",
+     "at": [
+      -0.04,
+      -0.3,
+      0.05
+     ],
+     "area": [
+      0.26,
+      0.14
+     ],
+     "tint": [
+      1.0,
+      0.99,
+      0.95
+     ],
+     "secs": 3.0,
+     "level": 1
+    },
+    {
+     "type": "sparkle",
+     "line": "moral.3",
+     "word": "mist",
+     "who": "box",
+     "level": 1
+    },
+    {
+     "type": "sparkle",
+     "line": "moral.5",
+     "word": "together",
+     "at": [
+      0.0,
+      -0.22,
+      0.1
+     ],
+     "level": 2
+    },
+    {
+     "type": "shimmer",
+     "line": "moral.4",
+     "word": "promise",
+     "who": "otohime",
+     "level": 1
+    },
+    {
+     "type": "rings",
+     "line": "rest",
+     "at": [
+      0.44,
+      -0.02,
+      0.0
+     ],
+     "area": [
+      0.22,
+      0.1
+     ],
+     "every": 6,
+     "level": 1
+    }
+   ],
+   "sound": {
+    "bed": [
+     [
+      "shore-surf",
+      0.08
+     ],
+     [
+      "sea-breeze",
+      0.05
+     ]
+    ],
+    "foley": {
+     "turn": [
+      "page-turn",
+      0.6
+     ],
+     "rise": [
+      "paper-rustle",
+      0.4
+     ],
+     "line:moral.5:together": [
+      "motif-taro",
+      0.26
+     ],
+     "tap:village-boy": [
+      "children-giggle",
+      0.3
+     ],
+     "tap:village-girl": [
+      "children-giggle",
+      0.3
+     ],
+     "tap:box": [
+      "shell-song",
+      0.3
+     ]
+    },
+    "hush": []
+   },
+   "targets": [],
+   "shots": {
+    "moral.1": [
+     {
+      "target": [
+       "village-boy",
+       "oldtaro",
+       "village-girl",
+       "otohime",
+       "sea-turtle-pop"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 8,
+      "phone": {
+       "framing": "medium",
+       "pitch": 15,
+       "size": 0.8,
+       "target": [
+        "village-boy",
+        "oldtaro",
+        "village-girl",
+        "otohime"
+       ]
+      }
+     }
+    ],
+    "moral.2": [
+     {
+      "target": [
+       "oldtaro",
+       "sea-turtle-pop"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 8,
+      "phone": {
+       "framing": "medium",
+       "pitch": 15,
+       "size": 0.8,
+       "target": [
+        "sea-turtle-pop",
+        "oldtaro"
+       ]
+      }
+     }
+    ],
+    "moral.3": [
+     {
+      "target": [
+       "otohime",
+       "box",
+       "oldtaro"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 8,
+      "phone": {
+       "framing": "medium",
+       "pitch": 15,
+       "size": 0.8,
+       "target": [
+        "oldtaro",
+        "box",
+        "otohime"
+       ]
+      }
+     }
+    ],
+    "moral.4": [
+     {
+      "target": [
+       "oldtaro",
+       "village-boy",
+       "village-girl",
+       "otohime"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 8,
+      "phone": {
+       "framing": "medium",
+       "pitch": 15,
+       "size": 0.8,
+       "target": [
+        "village-boy",
+        "oldtaro",
+        "village-girl",
+        "otohime"
+       ]
+      }
+     }
+    ],
+    "moral.5": [
+     {
+      "target": [
+       "village-boy",
+       "oldtaro",
+       "village-girl",
+       "otohime",
+       "sea-turtle-pop"
+      ],
+      "framing": "medium",
+      "move": "hold",
+      "seconds": 8,
+      "phone": {
+       "framing": "medium",
+       "pitch": 15,
+       "size": 0.8,
+       "target": [
+        "village-boy",
+        "oldtaro",
+        "village-girl",
+        "otohime",
+        "sea-turtle-pop"
+       ]
+      }
+     }
+    ]
+   },
+   "selflit": [
+    "sky-shore"
+   ],
+   "cut": true,
+   "ambient": {
+    "clouds": 2,
+    "birds": {
+     "count": 2,
+     "every": 16,
+     "kind": "egret"
+    },
+    "crawlers": [],
+    "motes": {
+     "over": "air",
+     "count": 6,
+     "color": [
+      1,
+      0.94,
+      0.82
+     ]
+    },
+    "mist": {
+     "over": "water",
+     "opacity": 0.08
+    },
+    "fog": 0.03,
+    "shadows": 0.12,
+    "shafts": 0,
+    "smoke": [],
+    "water": {
+     "ripple": 0.35,
+     "flow": 0.0
+    },
+    "retire": [],
+    "surprises": []
+   },
+   "wind": {
+    "base": 0.12,
+    "gust": 0.25,
+    "gust_every": [
+     10,
+     16
+    ],
+    "dir": 1,
+    "sway": [
+     [
+      "pine-great",
+      1.2
+     ],
+     [
+      "reeds-l",
+      3
+     ],
+     [
+      "shrub-k1",
+      2
+     ]
+    ],
+    "cues": []
+   },
+   "life": {
+    "biome": "sea",
+    "spots": {
+     "water": [
+      {
+       "at": [
+        0.46,
+        0.04,
+        0
+       ],
+       "w": 0.56,
+       "d": 0.44,
+       "flowX": 0.25,
+       "flowZ": 0.08,
+       "foam": 0.55
+      }
+     ],
+     "trees": [
+      {
+       "name": "pine-great",
+       "at": [
+        -0.04,
+        -0.01,
+        0.34
+       ],
+       "w": 0.3
+      },
+      {
+       "name": "pine-grove-back-l",
+       "at": [
+        -0.78,
+        0.2,
+        0.38
+       ],
+       "w": 0.3
+      },
+      {
+       "name": "cliff-pine-back-r",
+       "at": [
+        0.8,
+        0.22,
+        0.34
+       ],
+       "w": 0.26
+      }
+     ],
+     "roofs": [
+      {
+       "at": [
+        -0.6,
+        -0.06,
+        0.28
+       ]
+      },
+      {
+       "at": [
+        0.76,
+        -0.18,
+        0.24
+       ]
+      }
+     ],
+     "lanterns": [
+      {
+       "at": [
+        0.56,
+        -0.4,
+        0.09
+       ]
+      }
+     ],
+     "rocks": [
+      {
+       "at": [
+        0.45,
+        -0.42,
+        0
+       ],
+       "top": 0.06
+      },
+      {
+       "at": [
+        -0.46,
+        -0.43,
+        0
+       ],
+       "top": 0.05
+      },
+      {
+       "at": [
+        -0.42,
+        -0.52,
+        0
+       ],
+       "top": 0.08
+      }
+     ],
+     "walls": [
+      {
+       "at": [
+        0.7,
+        -0.16,
+        0
+       ],
+       "y0": 0.05,
+       "y1": 0.18
+      }
+     ]
+    },
+    "finds": [
+     {
+      "kind": "bird",
+      "sprite": "bird-flock",
+      "name": "pine-bird",
+      "at": [
+       -0.02,
+       0.0,
+       0.3
+      ],
+      "dx": -0.04,
+      "dy": 0.04,
+      "size": 0.066,
+      "dir": -1
+     },
+     {
+      "kind": "bird",
+      "sprite": "bird-flock",
+      "name": "cliff-bird",
+      "at": [
+       0.64,
+       0.14,
+       0.24
+      ],
+      "dx": -0.05,
+      "dy": 0.03,
+      "size": 0.066,
+      "dir": -1
+     },
+     {
+      "kind": "snail",
+      "sprite": "snail-out",
+      "name": "lantern-snail",
+      "at": [
+       0.54,
+       -0.34,
+       0
+      ],
+      "dx": 0.04,
+      "dy": 0.008,
+      "size": 0.064
+     },
+     {
+      "kind": "snail",
+      "sprite": "snail-out",
+      "name": "rock-snail",
+      "at": [
+       0.42,
+       -0.38,
+       0
+      ],
+      "dx": -0.04,
+      "dy": 0.008,
+      "size": 0.064,
+      "dir": -1
+     },
+     {
+      "kind": "fish",
+      "sprite": "fish",
+      "name": "bay-fish",
+      "at": [
+       0.5,
+       0.02,
+       0.05
+      ],
+      "dx": -0.05,
+      "dy": 0.02,
+      "size": 0.064,
+      "dir": -1
+     },
+     {
+      "kind": "fish",
+      "sprite": "fish",
+      "name": "surf-fish",
+      "at": [
+       0.36,
+       -0.08,
+       0.05
+      ],
+      "dx": 0.05,
+      "dy": 0.02,
+      "size": 0.064,
+      "dir": 1
+     }
+    ]
+   }
   }
  ],
  "moral": {

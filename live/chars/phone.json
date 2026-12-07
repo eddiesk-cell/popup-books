@@ -14,6 +14,7 @@
   "toad-boy.glb",
   "toad-girl-v2.glb",
   "toad-girl.glb",
+  "toad-kankak-s07.glb",
   "toad-kankak.glb",
   "toad-man-v2.glb",
   "toad-man.glb",
@@ -122,9 +123,16 @@
   {
    "file": "toad-girl.glb",
    "phone": "toad-girl.phone.glb",
-   "fullKB": 1205,
+   "fullKB": 1173,
    "phoneKB": 193,
    "ssim": 0.9987
+  },
+  {
+   "file": "toad-kankak-s07.glb",
+   "phone": "toad-kankak-s07.phone.glb",
+   "fullKB": 1191,
+   "phoneKB": 671,
+   "ssim": 0.984
   },
   {
    "file": "toad-kankak.glb",
@@ -164,9 +172,9 @@
   {
    "file": "toad-skyking-lo.glb",
    "phone": "toad-skyking-lo.phone.glb",
-   "fullKB": 2204,
-   "phoneKB": 641,
-   "ssim": 0.9896
+   "fullKB": 2285,
+   "phoneKB": 630,
+   "ssim": 0.9894
   },
   {
    "file": "toad-skyking.glb",
