@@ -41,7 +41,16 @@
      "praise": "game.1.praise"
     },
     "start": "Help get ready! Match the brass lantern to Vasilissa, bread crust to Kukolka, and warm shawl to Papa Ivan.",
-    "praise": "All ready for winter! Brass lantern, rye bread crust, and warm woollen shawl sit ready for each friend!"
+    "praise": "All ready for winter! Brass lantern, rye bread crust, and warm woollen shawl sit ready for each friend!",
+    "phone": {
+     "view": {
+      "landscape": {
+       "pitch": 34,
+       "low": 0.87,
+       "zoom": 0.84
+      }
+     }
+    }
    }
   },
   {
@@ -97,7 +106,32 @@
      "praise": "game.3.praise"
     },
     "start": "Cross the icy woodland brook with Vasilissa! Tap the three mossy stones in order from left to right.",
-    "praise": "Hop, hop, hop! Vasilissa leaps safely across all three mossy brook-stones!"
+    "praise": "Hop, hop, hop! Vasilissa leaps safely across all three mossy brook-stones!",
+    "phone": {
+     "view": {
+      "portrait": {
+       "targets": [
+        "vasilissa",
+        "brook-stone-1",
+        "brook-stone-2",
+        "brook-stone-3"
+       ],
+       "pitch": 36,
+       "zoom": 0.88
+      },
+      "landscape": {
+       "targets": [
+        "vasilissa",
+        "brook-stone-1",
+        "brook-stone-2",
+        "brook-stone-3"
+       ],
+       "pitch": 34,
+       "low": 0.88,
+       "zoom": 0.82
+      }
+     }
+    }
    }
   },
   {
@@ -126,7 +160,20 @@
      "praise": "game.4.praise"
     },
     "start": "Wake Kukolka's golden turning magic! Tap tiny Kukolka three times when the ring turns green.",
-    "praise": "Three bright golden sparks! Tiny Kukolka shines with warm golden magic upon the mossy stump!"
+    "praise": "Three bright golden sparks! Tiny Kukolka shines with warm golden magic upon the mossy stump!",
+    "phone": {
+     "view": {
+      "portrait": {
+       "pitch": 36,
+       "zoom": 0.68
+      },
+      "landscape": {
+       "pitch": 34,
+       "low": 0.84,
+       "zoom": 0.64
+      }
+     }
+    }
    }
   },
   {
@@ -223,7 +270,16 @@
      "praise": "game.7.praise"
     },
     "start": "Wake the stove! Match logs to the firebox, pine cones to the grate, and berries to the samovar.",
-    "praise": "All set to kindle! Dry birch logs, pine cones, and sweet berries fill the stove and samovar!"
+    "praise": "All set to kindle! Dry birch logs, pine cones, and sweet berries fill the stove and samovar!",
+    "phone": {
+     "view": {
+      "landscape": {
+       "pitch": 34,
+       "low": 0.88,
+       "zoom": 0.8
+      }
+     }
+    }
    }
   },
   {
@@ -252,7 +308,20 @@
      "praise": "game.8.praise"
     },
     "start": "Light Vasilissa's brass lantern with Baba Yaga's sun-ember! Tap three times when the ring glows green.",
-    "praise": "Three golden bursts! Vasilissa's brass lantern shines like a warm little sun!"
+    "praise": "Three golden bursts! Vasilissa's brass lantern shines like a warm little sun!",
+    "phone": {
+     "view": {
+      "portrait": {
+       "pitch": 36,
+       "zoom": 0.66
+      },
+      "landscape": {
+       "pitch": 34,
+       "low": 0.84,
+       "zoom": 0.62
+      }
+     }
+    }
    }
   },
   {
@@ -282,7 +351,9 @@
     },
     "start": "Share the lantern's warm golden light! Tap all four frost-stars along the silver-birch branches to wake them.",
     "praise": "Twinkle and shine! Four golden frost-stars light the snowy path right toward home!",
-    "phone": {"fan":62}
+    "phone": {
+     "fan": 62
+    }
    }
   },
   {
@@ -318,7 +389,12 @@
     },
     "start": "Share the feast! Match cakes to the platter, the teapot to the cup, and pine nuts to the bowl.",
     "praise": "Warmth for all! Honey cakes, hot berry tea, and laughter fill the cosy Russian cottage!",
-    "phone": {"fan":{"gap":60,"flat":true}}
+    "phone": {
+     "fan": {
+      "gap": 60,
+      "flat": true
+     }
+    }
    }
   },
   {

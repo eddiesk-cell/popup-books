@@ -172,9 +172,9 @@
   {
    "file": "toad-skyking-lo.glb",
    "phone": "toad-skyking-lo.phone.glb",
-   "fullKB": 2285,
+   "fullKB": 2290,
    "phoneKB": 630,
-   "ssim": 0.9894
+   "ssim": 0.99
   },
   {
    "file": "toad-skyking.glb",

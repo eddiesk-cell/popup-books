@@ -4,7 +4,6 @@
   "village-night",
   "sky-court",
   "forest-stream",
-  "forest-rain",
   "forest-night"
  ],
  "shots": [],
@@ -27,7 +26,6 @@
   "bird-chirp": 2,
   "crowd-cheer": 2,
   "child-giggle": 2,
-  "fire-crackle": 1,
   "steps-grass": 2
  }
 }

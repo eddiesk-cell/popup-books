@@ -32,6 +32,26 @@
      "start": "game.1.start",
      "praise": "game.1.praise"
     },
+    "phone": {
+     "view": {
+      "targets": [
+       "anansi",
+       "web-rung-1",
+       "web-rung-2",
+       "web-rung-3"
+      ],
+      "portrait": {
+       "top": 148,
+       "low": 0.84,
+       "xm": 0.1
+      },
+      "landscape": {
+       "top": 108,
+       "low": 0.82,
+       "xm": 0.1
+      }
+     }
+    },
     "start": "Help Anansi climb his shimmering silver web to the clouds! Tap the three silver web-rungs from bottom to top.",
     "praise": "Up and up! Clever Anansi climbs high toward the fluffy morning clouds!"
    }
@@ -49,6 +69,7 @@
    "game": {
     "type": "collect",
     "tap": "light",
+    "lit_glow": 0.45,
     "before": "2.5",
     "targets": [
      "golden-banner-1",
@@ -59,6 +80,10 @@
     "voice": {
      "start": "game.2.start",
      "praise": "game.2.praise"
+    },
+    "halo": false,
+    "phone": {
+     "halo": false
     },
     "start": "Accept Sky God Nyame's task with Anansi! Tap all four golden banners around the cloud court.",
     "praise": "Four bright golden banners! Brave little Anansi is ready for his big quest!"
@@ -95,6 +120,15 @@
      "start": "game.3.start",
      "praise": "game.3.praise"
     },
+    "phone": {
+     "view": {
+      "landscape": {
+       "top": 108,
+       "low": 0.82,
+       "xm": 0.1
+      }
+     }
+    },
     "start": "Help pack! Match the bamboo pole to Anansi, the vine cord to Aso, and the gourd to the woven bag.",
     "praise": "All packed and ready! Wise Aso and clever Anansi make a marvellous team!"
    }
@@ -121,6 +155,27 @@
     "voice": {
      "start": "game.4.start",
      "praise": "game.4.praise"
+    },
+    "phone": {
+     "view": {
+      "targets": [
+       "anansi",
+       "onini-straight",
+       "vine-loop-1",
+       "vine-loop-2",
+       "vine-loop-3"
+      ],
+      "portrait": {
+       "top": 148,
+       "low": 0.84,
+       "xm": 0.1
+      },
+      "landscape": {
+       "top": 108,
+       "low": 0.82,
+       "xm": 0.1
+      }
+     }
     },
     "start": "Help Anansi tie proud Onini snugly to the bamboo pole! Tap the three soft vine loops from tail to nose.",
     "praise": "Snug and gentle! Three soft vine loops hold proud Onini safely on the bamboo pole!"
@@ -178,6 +233,20 @@
      "start": "game.6.start",
      "praise": "game.6.praise"
     },
+    "phone": {
+     "view": {
+      "targets": [
+       "spring-branch",
+       "anansi",
+       "osebo-pit"
+      ],
+      "landscape": {
+       "top": 108,
+       "low": 0.8,
+       "xm": 0.12
+      }
+     }
+    },
     "start": "Weave a strong silver web hammock to lift Osebo gently up! Tap when the ring glows green!",
     "praise": "Three strong silver weaves! The shimmering silk hammock glows bright and ready to lift Osebo!"
    }
@@ -213,9 +282,24 @@
      "start": "game.7.start",
      "praise": "game.7.praise"
     },
+    "phone": {
+     "fan": {
+      "gap": 60,
+      "flat": true,
+      "pin": [
+       "anansi"
+      ]
+     },
+     "view": {
+      "landscape": {
+       "top": 108,
+       "low": 0.82,
+       "xm": 0.1
+      }
+     }
+    },
     "start": "Pack the gifts! Match sweet yams to the bowl, the doll to the basket, and the drum to Anansi.",
-    "praise": "Everything is ready! Sweet golden yams, a smiling doll, and a joyful little drum!",
-    "phone": {"fan":{"gap":60,"flat":true,"pin":["anansi"]}}
+    "praise": "Everything is ready! Sweet golden yams, a smiling doll, and a joyful little drum!"
    }
   },
   {
@@ -243,6 +327,20 @@
      "start": "game.8.start",
      "praise": "game.8.praise"
     },
+    "phone": {
+     "view": {
+      "targets": [
+       "little-drum",
+       "yam-bowl-full",
+       "wooden-doll"
+      ],
+      "landscape": {
+       "top": 108,
+       "low": 0.8,
+       "xm": 0.12
+      }
+     }
+    },
     "start": "Play a gentle welcome beat on the little drum! Tap three times when the ring glows green.",
     "praise": "Three sweet drumbeats! Warm golden music sparkles beside the wiggling green fern!"
    }
@@ -260,7 +358,7 @@
    "game": {
     "type": "collect",
     "tap": "light",
-    "lit_glow": 1,
+    "lit_glow": 0.45,
     "before": "9.5",
     "targets": [
      "star-seal-1",
@@ -271,6 +369,29 @@
     "voice": {
      "start": "game.9.start",
      "praise": "game.9.praise"
+    },
+    "halo": false,
+    "phone": {
+     "halo": false,
+     "view": {
+      "targets": [
+       "star-seal-1",
+       "star-seal-2",
+       "star-seal-3",
+       "star-seal-4"
+      ],
+      "portrait": {
+       "top": 148,
+       "low": 0.84,
+       "xm": 0.1
+      },
+      "landscape": {
+       "top": 112,
+       "low": 0.8,
+       "xm": 0.12,
+       "pitch": 28
+      }
+     }
     },
     "start": "Wake the Golden Story Box with Sky God Nyame's blessing! Tap all four golden star-seals to light them.",
     "praise": "Shining gold! All four star-seals sparkle around the gleaming Golden Story Box!"
@@ -307,9 +428,25 @@
      "start": "game.10.start",
      "praise": "game.10.praise"
     },
+    "phone": {
+     "fan": {
+      "gap": 62,
+      "pin": [
+       "aso",
+       "boy",
+       "girl"
+      ]
+     },
+     "view": {
+      "landscape": {
+       "top": 108,
+       "low": 0.78,
+       "xm": 0.12
+      }
+     }
+    },
     "start": "Share the tales! Match the python scroll to Aso, leopard scroll to the boy, and fairy scroll to the girl.",
-    "praise": "Wonderful sharing! Laughter and warm magic fill the lantern-lit Ashanti courtyard!",
-    "phone": {"fan":{"gap":62,"pin":["aso","boy","girl"]}}
+    "praise": "Wonderful sharing! Laughter and warm magic fill the lantern-lit Ashanti courtyard!"
    }
   },
   {
